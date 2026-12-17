@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noroi / Iwai — Frame ledger</title>
+<style>@@STYLE@@</style></head><body>
+<header><div class="top"><span class="brand">Noroi <i>/</i> Iwai</span><span class="caps">Frame ledger</span></div><div id="counter">Loading measurements</div><a id="movieLink" href="Noroi.mp4">Open film ↗</a></header>
+<main><div class="stage">
+<div class="meta"><select aria-label="Cut" id="scene"></select>
+<div class="bar"><button id="before">First exposure</button><button class="active" id="after">Final print</button><button title="D" id="marks">Hide marks</button></div></div>
+<div id="picture"><video playsinline preload="auto" id="film"></video><video muted playsinline preload="auto" id="proof"></video><canvas id="overlay" width="1920" height="1080"></canvas><div id="status">Opening the ledger…</div></div>
+<div class="transport"><input type="range" id="track" aria-label="Seek" min="0" max="7199" value="0" step="1"><span id="time"></span></div>
+<div class="tools"><div class="bar"><button aria-label="Previous frame" title="Left arrow" id="prev">←</button><button id="play">Play</button><button aria-label="Next frame" title="Right arrow" id="next">→</button>
+<select aria-label="Playback speed" id="speed"><option value="0.25">¼×</option><option value="0.5">½×</option><option value="1" selected>1×</option></select>
+</div><div class="bar"><label class="caps" for="frame">Frame</label><input id="frame" type="number" min="0" max="7199" step="1" value="0"></div></div>
+<div id="readout"></div><div id="contact"></div>
+<p id="more">Each first exposure uses the revised geometry at this exact pose. The left button shows the 640 × 360 metering copy <em>before</em> the lighting, shutter and print corrections. It is not an older version of the film. Switch to the final print for sound.</p>
+<details><summary>How to read this</summary><p>Each numbered field covers 120 × 120 pixels on a 3840 × 2160 gate. The point within it follows the measured local detail. Names indicate nearby projected landmarks, not hand-traced object masks. The first tab compares ten selected sites across the same exposure. The second tab ranks the strongest remaining cues. Lower risk means less of that particular signal, not automatically a better drawing. Deliberate flashes and black tails stay intact.</p><p>Times are at 60 frames per second. ← / → step one frame; Shift adds one second. Space plays. B switches exposures. D hides the marks. Click any row to locate it. The initial exposure plays muted. Mechanical readings come from the 3D rig, not an image estimate.</p><div id="letter"></div></details>
+</div>
+<div class="right"><div id="tabs"><button id="original" class="active">Ten checks</button><button id="remaining">Ten remaining</button><button id="retry" hidden>Extra print</button></div>
+<div id="sites"></div>
+<article id="finding"><h3 id="name"></h3><div id="where"></div><p id="camera"></p><p id="action"></p><p id="measure"></p></article></div></main>
+<footer>Single-frame review · automated measurements, with separate visual and mechanical checks. All coordinates start at the upper left. Keep both video files beside this page.</footer>
+<script id="payload" type="application/octet-stream">@@DATA@@</script>
+<script>@@SCRIPT@@</script>
+</body></html>

@@ -1,0 +1,10 @@
+lab/
+node_modules/
+build/
+*.mp4
+*.h264
+*.png
+*.jpg
+*.zip
+*.wav
+.DS_Store

@@ -1,0 +1,27 @@
+{
+  "name": "noroi-iwai-threejs",
+  "version": "1.0.0",
+  "description": "A two-minute 60 fps anime fan film in pure three.js: every body, face, fight, set and sound is code.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "node render.mjs frame",
+    "probe": "node render.mjs probe",
+    "movie": "node render.mjs film",
+    "build": "node render.mjs html && node render.mjs studio",
+    "test": "node check/suite.mjs",
+    "cloth": "node check/outside.mjs",
+    "verify": "node verify.mjs",
+    "score": "python3 -B score.py",
+    "audit": "node check/journalQA.mjs lab/master && node check/imageQA.mjs lab/master build/Noroi.mp4 && node check/impulse.mjs lab/master build/Noroi.mp4",
+    "ledger": "node ledger.mjs lab/master build && node check/ledgerQA.mjs build",
+    "compact": "node deliver.mjs compact"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
