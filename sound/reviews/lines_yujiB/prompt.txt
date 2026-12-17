@@ -1,0 +1,16 @@
+You are the Japanese voice director of a TV-anime short film, doing take selection. In the current folder: reference voices ref_yuji.wav (the cast voice of each character), and three takes of every line below. Open EVERY wav with your file viewing tool and LISTEN. Do not run commands, do not write files.
+
+Lines:
+- y11 (yuji) intended 「うああああああッ！」 ((scream)). Direction: a raw scream of grief torn from the chest, voice breaking, 1.8 seconds. Room: rainbig. Window on screen: 1.80 s. Takes: y11_1.wav 2.19s, y11_2.wav 2.17s, y11_3.wav 3.10s
+- y12 (yuji) intended 「まだ……立てる。」 (I can... still stand.). Direction: exhausted, pushing up off the ground, gritted teeth, 1.6 seconds in total. Room: ruin. Window on screen: 1.70 s. Takes: y12_1.wav 2.08s, y12_2.wav 2.12s, y12_3.wav 2.07s
+- y13 (yuji) intended 「行くぞ。」 (Here I come.). Direction: low, steady, resolved, 0.5 seconds. Room: ruin. Window on screen: 0.55 s. Takes: y13_1.wav 0.50s, y13_2.wav 0.52s, y13_3.wav 0.53s
+- y14 (yuji) intended 「おおおおッ！」 ((roar)). Direction: sprinting battle roar, rough, 1 second. Room: ruin. Window on screen: 1.05 s. Takes: y14_1.wav 1.34s, y14_2.wav 1.36s, y14_3.wav 1.34s
+- y15 (yuji) intended 「これで、終わりだ！」 (This ends it!). Direction: fierce, hoarse, fast, 0.9 seconds in total. Room: ruin. Window on screen: 0.95 s. Takes: y15_1.wav 1.35s, y15_2.wav 1.42s, y15_3.wav 1.41s
+- y16 (yuji) intended 「うおおおおおッ！」 ((roar)). Direction: final all-out battle roar, rising, voice tearing, 1.4 seconds. Room: ruin. Window on screen: 1.38 s. Takes: y16_1.wav 1.81s, y16_2.wav 1.79s, y16_3.wav 1.81s
+- y17 (yuji) intended 「終わった……」 (It's over...). Direction: out of breath, crying quietly, barely voiced, 1.2 seconds. Room: snow. Window on screen: 1.35 s. Takes: y17_1.wav 1.45s, y17_2.wav 1.24s, y17_3.wav 1.48s
+- y18 (yuji) intended 「うん……帰ろう。」 (Yeah... let's go home.). Direction: tearful smile, warm, 1.2 seconds. Room: snow. Window on screen: 1.20 s. Takes: y18_1.wav 1.51s, y18_2.wav 1.57s, y18_3.wav 1.58s
+- y19 (yuji) intended 「んん……また明日……」 (Mmm... see you tomorrow...). Direction: talking in his sleep in warm grass, drowsy mumble, 1.6 seconds. Room: open. Window on screen: 1.80 s. Takes: y19_1.wav 1.13s, y19_2.wav 1.06s, y19_3.wav 1.25s
+
+For every take judge: the exact Japanese you hear (wrong, missing or extra words?), whether it is the SAME voice as that character's ref file (pitch, timbre, age), acting truth for the direction, and cleanliness (noise, music, artefacts, cut-off).
+A take longer than its window is fine if the extra is a natural breath or tail; say if it must be sped up.
+Return ONLY JSON: {"lines":[{"id":"..","takes":[{"n":1,"heard":"..","words_ok":true,"same_voice":0-10,"acting":0-10,"clean":0-10,"note":".."}],"pick":n,"why":".."}]}. If you cannot hear a file, say CANNOT HEAR for it.

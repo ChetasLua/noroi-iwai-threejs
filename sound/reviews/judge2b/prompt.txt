@@ -1,0 +1,39 @@
+You are the supervising sound editor and a strict critic for a 120-second Japanese anime fan film (pure 3D animation, cut on a 160 BPM grid). In the current folder: film.mp4, film seconds 30-60 WITH the REVISED soundtrack (second mix, after a first review asked for: no lines across picture cuts, louder foley, quieter battle music, the music fading out under Gojo's blindfold reveal, and a gentler ending) (music, effects, ambience, Japanese dialogue). The number burned into the top-left corner is the film time; always use it. Also ref_*.wav: each character's cast voice, used for every line of that character in the whole film.
+Open film.mp4 with your file viewing tool, WATCH and LISTEN to all of it at least twice, and open every ref wav. Do not run commands, do not write files.
+
+What happens on screen:
+- 30.0-31.25 Nobara: Nobara glares intensely forward in the rainy Shibuya street as umbrella-carrying pedestrians pass behind her.
+- 31.25-33.0 Megumi: Megumi lowers his brow and glares upward in the rain, his eyes glowing faintly cyan as he quietly invokes his summon.
+- 33.0-36.0 Divine Dog (wolf shikigami): Megumi's large dark wolf shikigami crouches in the rain-soaked intersection, bares its fangs snarling, and lunges straight toward camera.
+- 36.0-38.0 Divine Dog, Sukuna: Divine Dog sprints across the flooded Shibuya crosswalk and leaps jaws-first at Sukuna, who whips both tattooed forearms up into a tight guard.
+- 38.0-39.0 Nobara: Nobara snaps her arm forward in the rainy Shibuya street, pointing as a glowing cyan cursed-energy streak shoots off to the right.
+- 39.0-45.0 Yuji, Sukuna: In a burning, ember-filled crimson ruin with shallow puddles, Yuji shouts, then trades rapid close-quarters punches and blocks with Sukuna before landing a heavy right cr
+- 45.0-48.0 Yuji, Sukuna: Yuji speaks defiantly in close-up, smirks as crimson cursed-energy sparks curl around his raised fists, and blasts Sukuna flying backward across the flooded ruins.
+- 48.0-51.0 Gojo: Back on the rainy Shibuya street, Gojo smiles confidently while floating glowing Red and Blue energy spheres over his palms, then merges them into a violently swirling vi
+- 51.0-54.0 Gojo: An extreme close-up of Gojo's glowing crystalline Six Eyes pulls back to reveal him floating weightlessly in a cosmic void before a massive glowing black hole while formi
+- 54.0-57.0 Gojo, Prison Realm: Back in rainy Shibuya, the multi-eyed Prison Realm cube hovers before a shocked Gojo, unfolds into eye-studded plates and crimson tendrils around his head, and slams seal
+- 57.0-59.0 Nanami Kento: Wounded and exhausted, Nanami staggers forward through dark red burning ruins filled with drifting embers before transitioning into a daydream.
+- 59.0-63.0 Nanami Kento: Nanami walks onto a bright sunlit tropical beach, smiles peacefully, lifts his green glasses off his face, and lets them fall toward the sand.
+
+Dialogue as placed (film time, speaker, line):
+- 30.75-31.41 NOBARA: 「そこッ！」 (There!)
+- 32.10-32.76 MEGUMI: 「玉犬。」 (Divine Dogs.)
+- 38.18-38.60 NOBARA: 「今ッ！」 (Now!)
+- 39.00-40.58 YUJI: 「うおおおおッ！」 ((roar))
+- 45.05-46.28 YUJI: 「みんなを……」 (Give them...)
+- 46.42-47.26 YUJI: 「返せッ！」 (...back!)
+- 48.15-49.64 GOJO: 「よくやった、悠仁。」 (You did well, Yuji.)
+- 50.00-50.80 GOJO: 「茈。」 (Purple.)
+- 54.40-55.05 GOJO: 「なっ……」 (What--)
+- 55.10-56.91 GOJO: 「みんな……頼んだよ。」 (Everyone... it's up to you now.)
+- 59.70-61.35 NANAMI: 「……海が、見たかった。」 (...I wanted to see the sea.)
+
+Music cuts at: 30.0, 33.0, 51.0, 54.0, 57.0
+
+Judge strictly, from what you actually see and hear:
+1. Music: does each music section fit the scene's mood and energy, do music changes land on the picture cuts, any jarring edits, wrong key, or clashes?
+2. Effects: every visible action that should make a sound: is there one, does it match the material and weight, is it in sync (say early/late and by how many seconds), anything missing or fake-sounding?
+3. Dialogue: for each line, is it the character whose mouth moves or who is on screen, is the lip timing believable for anime (say early/late), does the voice match that character's ref voice exactly, is the emotion right for the picture, and is it intelligible over music and effects?
+4. Mix: loudness balance between dialogue, music, effects and ambience; anything too loud, too quiet, harsh, or muddy.
+Return ONLY JSON: {"score_music":0-10,"score_effects":0-10,"score_dialogue":0-10,"score_voice_consistency":0-10,"score_mix":0-10,"good":["..."],"fixes":[{"t":film_seconds,"what":"exact problem","fix":"exact fix with numbers (seconds, dB)","severity":1-3}]}
+List at most 12 fixes, most severe first. If you cannot open or hear the video, say CANNOT HEAR.

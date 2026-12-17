@@ -1,0 +1,56 @@
+[
+ {
+  "out": "gen/voice/lines/g07_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: cheerful, silly, bright, every word clearly spoken, 1.3 seconds in total. Line: 「はーい、みんな、わらって〜！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g07_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: cheerful, silly, bright, every word clearly spoken, 1.3 seconds in total. Line: 「はーい、みんな、わらって〜！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g07_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: cheerful, silly, bright, every word clearly spoken, 1.3 seconds in total. Line: 「はーい、みんな、わらって〜！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y19_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: sleepy and soft, half asleep in warm grass, but every word clearly spoken, 1.6 seconds. Line: 「……また、あした……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y19_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: sleepy and soft, half asleep in warm grass, but every word clearly spoken, 1.6 seconds. Line: 「……また、あした……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y19_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: sleepy and soft, half asleep in warm grass, but every word clearly spoken, 1.6 seconds. Line: 「……また、あした……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ }
+]

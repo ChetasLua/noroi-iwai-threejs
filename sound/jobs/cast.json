@@ -1,0 +1,304 @@
+[
+ {
+  "out": "gen/voice/cast/yuji_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 15-year-old athletic boy, warm, bright, slightly husky chest voice, big-hearted and loud. First he chats excitedly: 「なあ、晩メシ何にする？ 俺、肉がいい！」 Pause. Then, breaking down in tears, voice cracking: 「なんで……俺だけ……」 Pause. Then a furious shout: 「みんなを、返せ！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/yuji_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 15-year-old athletic boy, warm, bright, slightly husky chest voice, big-hearted and loud. First he chats excitedly: 「なあ、晩メシ何にする？ 俺、肉がいい！」 Pause. Then, breaking down in tears, voice cracking: 「なんで……俺だけ……」 Pause. Then a furious shout: 「みんなを、返せ！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/yuji_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 15-year-old athletic boy, warm, bright, slightly husky chest voice, big-hearted and loud. First he chats excitedly: 「なあ、晩メシ何にする？ 俺、肉がいい！」 Pause. Then, breaking down in tears, voice cracking: 「なんで……俺だけ……」 Pause. Then a furious shout: 「みんなを、返せ！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/yuji_4.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 15-year-old athletic boy, warm, bright, slightly husky chest voice, big-hearted and loud. First he chats excitedly: 「なあ、晩メシ何にする？ 俺、肉がいい！」 Pause. Then, breaking down in tears, voice cracking: 「なんで……俺だけ……」 Pause. Then a furious shout: 「みんなを、返せ！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/megumi_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 15-year-old boy, cool, low, quiet, flat and serious, slightly tired voice. He says calmly: 「うるさい。前を見て歩け。」 Pause. Then, focused and sharp, a command: 「行け。」 Pause. Then quietly kind: 「……立てるか。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/megumi_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 15-year-old boy, cool, low, quiet, flat and serious, slightly tired voice. He says calmly: 「うるさい。前を見て歩け。」 Pause. Then, focused and sharp, a command: 「行け。」 Pause. Then quietly kind: 「……立てるか。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/megumi_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 15-year-old boy, cool, low, quiet, flat and serious, slightly tired voice. He says calmly: 「うるさい。前を見て歩け。」 Pause. Then, focused and sharp, a command: 「行け。」 Pause. Then quietly kind: 「……立てるか。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/megumi_4.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 15-year-old boy, cool, low, quiet, flat and serious, slightly tired voice. He says calmly: 「うるさい。前を見て歩け。」 Pause. Then, focused and sharp, a command: 「行け。」 Pause. Then quietly kind: 「……立てるか。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/nobara_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is a woman. Character: a 16-year-old girl, confident, sharp-tongued, mid-low bright voice with attitude. She snaps: 「昨日も肉だったでしょ！」 Pause. Then disgusted: 「うわ、キモッ！」 Pause. Then soft, with a smile in her voice: 「何泣いてんのよ、バカ。帰るわよ。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/nobara_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is a woman. Character: a 16-year-old girl, confident, sharp-tongued, mid-low bright voice with attitude. She snaps: 「昨日も肉だったでしょ！」 Pause. Then disgusted: 「うわ、キモッ！」 Pause. Then soft, with a smile in her voice: 「何泣いてんのよ、バカ。帰るわよ。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/nobara_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is a woman. Character: a 16-year-old girl, confident, sharp-tongued, mid-low bright voice with attitude. She snaps: 「昨日も肉だったでしょ！」 Pause. Then disgusted: 「うわ、キモッ！」 Pause. Then soft, with a smile in her voice: 「何泣いてんのよ、バカ。帰るわよ。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/nobara_4.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is a woman. Character: a 16-year-old girl, confident, sharp-tongued, mid-low bright voice with attitude. She snaps: 「昨日も肉だったでしょ！」 Pause. Then disgusted: 「うわ、キモッ！」 Pause. Then soft, with a smile in her voice: 「何泣いてんのよ、バカ。帰るわよ。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/gojo_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 28-year-old man, playful, silky, relaxed light tenor, a supremely confident teacher. He says lazily with a smile: 「下がってて。僕がやる。」 Pause. Then low, gentle and calm: 「よく頑張ったね。」 Pause. Then cheerful and silly: 「はーい、みんな笑って〜！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/gojo_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 28-year-old man, playful, silky, relaxed light tenor, a supremely confident teacher. He says lazily with a smile: 「下がってて。僕がやる。」 Pause. Then low, gentle and calm: 「よく頑張ったね。」 Pause. Then cheerful and silly: 「はーい、みんな笑って〜！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/gojo_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 28-year-old man, playful, silky, relaxed light tenor, a supremely confident teacher. He says lazily with a smile: 「下がってて。僕がやる。」 Pause. Then low, gentle and calm: 「よく頑張ったね。」 Pause. Then cheerful and silly: 「はーい、みんな笑って〜！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/gojo_4.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 28-year-old man, playful, silky, relaxed light tenor, a supremely confident teacher. He says lazily with a smile: 「下がってて。僕がやる。」 Pause. Then low, gentle and calm: 「よく頑張ったね。」 Pause. Then cheerful and silly: 「はーい、みんな笑って〜！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/nanami_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 27-year-old former office worker, deep calm baritone, dry, polite, precise and tired. He says flatly: 「残業ですね。」 Pause. Then, badly wounded, almost a whisper, at peace: 「ああ……海が、見たかった。」 Pause. Then gently: 「あとは、頼みます。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/nanami_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 27-year-old former office worker, deep calm baritone, dry, polite, precise and tired. He says flatly: 「残業ですね。」 Pause. Then, badly wounded, almost a whisper, at peace: 「ああ……海が、見たかった。」 Pause. Then gently: 「あとは、頼みます。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/nanami_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 27-year-old former office worker, deep calm baritone, dry, polite, precise and tired. He says flatly: 「残業ですね。」 Pause. Then, badly wounded, almost a whisper, at peace: 「ああ……海が、見たかった。」 Pause. Then gently: 「あとは、頼みます。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/nanami_4.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: a 27-year-old former office worker, deep calm baritone, dry, polite, precise and tired. He says flatly: 「残業ですね。」 Pause. Then, badly wounded, almost a whisper, at peace: 「ああ……海が、見たかった。」 Pause. Then gently: 「あとは、頼みます。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/sukuna_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: an ancient demon king, very deep, rich, gravelly bass voice, arrogant, slow, amused and cruel. A low closed-mouth chuckle, then: 「いい声で哭く。」 Pause. Then commanding: 「代われ、小僧。」 Pause. Then a booming villain laugh: 「ハハハハハッ！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/sukuna_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: an ancient demon king, very deep, rich, gravelly bass voice, arrogant, slow, amused and cruel. A low closed-mouth chuckle, then: 「いい声で哭く。」 Pause. Then commanding: 「代われ、小僧。」 Pause. Then a booming villain laugh: 「ハハハハハッ！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/sukuna_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: an ancient demon king, very deep, rich, gravelly bass voice, arrogant, slow, amused and cruel. A low closed-mouth chuckle, then: 「いい声で哭く。」 Pause. Then commanding: 「代われ、小僧。」 Pause. Then a booming villain laugh: 「ハハハハハッ！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/sukuna_4.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. Character: an ancient demon king, very deep, rich, gravelly bass voice, arrogant, slow, amused and cruel. A low closed-mouth chuckle, then: 「いい声で哭く。」 Pause. Then commanding: 「代われ、小僧。」 Pause. Then a booming villain laugh: 「ハハハハハッ！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/utahime_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is a woman. Character: a 31-year-old woman, gentle, warm, mature mezzo voice, a little shy and stubborn. She says softly: 「もう、遅いわよ。」 Pause. Then whispers tenderly, close to the microphone: 「……おかえり。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/utahime_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is a woman. Character: a 31-year-old woman, gentle, warm, mature mezzo voice, a little shy and stubborn. She says softly: 「もう、遅いわよ。」 Pause. Then whispers tenderly, close to the microphone: 「……おかえり。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/utahime_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is a woman. Character: a 31-year-old woman, gentle, warm, mature mezzo voice, a little shy and stubborn. She says softly: 「もう、遅いわよ。」 Pause. Then whispers tenderly, close to the microphone: 「……おかえり。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/utahime_4.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is a woman. Character: a 31-year-old woman, gentle, warm, mature mezzo voice, a little shy and stubborn. She says softly: 「もう、遅いわよ。」 Pause. Then whispers tenderly, close to the microphone: 「……おかえり。」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/yuji_el_miles.mp3",
+  "model": "elevenlabs_v4",
+  "params": {
+   "dialogue": [
+    {
+     "text": "[excited] なあ、晩メシ何にする？ 俺、肉がいい！ [crying, voice breaking] なんで……俺だけ…… [shouting] みんなを、返せ！",
+     "voice_type": "preset",
+     "voice_id": "e18664a7-ee4f-5273-acf8-533eb24cd366"
+    }
+   ]
+  }
+ },
+ {
+  "out": "gen/voice/cast/yuji_el_benji.mp3",
+  "model": "elevenlabs_v4",
+  "params": {
+   "dialogue": [
+    {
+     "text": "[excited] なあ、晩メシ何にする？ 俺、肉がいい！ [crying, voice breaking] なんで……俺だけ…… [shouting] みんなを、返せ！",
+     "voice_type": "preset",
+     "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1"
+    }
+   ]
+  }
+ },
+ {
+  "out": "gen/voice/cast/sukuna_el_onyx.mp3",
+  "model": "elevenlabs_v4",
+  "params": {
+   "dialogue": [
+    {
+     "text": "[low chuckle] いい声で哭く。 [commanding] 代われ、小僧。 [booming evil laugh] ハハハハハッ！",
+     "voice_type": "preset",
+     "voice_id": "8911390e-4b59-459b-ba84-19010917e1df"
+    }
+   ]
+  }
+ },
+ {
+  "out": "gen/voice/cast/sukuna_el_knox.mp3",
+  "model": "elevenlabs_v4",
+  "params": {
+   "dialogue": [
+    {
+     "text": "[low chuckle] いい声で哭く。 [commanding] 代われ、小僧。 [booming evil laugh] ハハハハハッ！",
+     "voice_type": "preset",
+     "voice_id": "195e386a-cb61-5c1b-a53b-0e2f0669c408"
+    }
+   ]
+  }
+ },
+ {
+  "out": "gen/voice/cast/gojo_el_caspian.mp3",
+  "model": "elevenlabs_v4",
+  "params": {
+   "dialogue": [
+    {
+     "text": "[lazily, smiling] 下がってて。僕がやる。 [softly] よく頑張ったね。 [cheerful] はーい、みんな笑って〜！",
+     "voice_type": "preset",
+     "voice_id": "ef70cc83-3015-4bad-9359-0ea968c43ec0"
+    }
+   ]
+  }
+ },
+ {
+  "out": "gen/voice/cast/nobara_el_hana.mp3",
+  "model": "elevenlabs_v4",
+  "params": {
+   "dialogue": [
+    {
+     "text": "[annoyed] 昨日も肉だったでしょ！ [disgusted] うわ、キモッ！ [softly, smiling] 何泣いてんのよ、バカ。帰るわよ。",
+     "voice_type": "preset",
+     "voice_id": "c25f78a0-714e-42af-8da3-a399cef94968"
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,14 @@
+You are a sound-effects supervisor for a cinematic anime film. The current folder has two takes (name_1.mp3, name_2.mp3) of each effect below. Open EVERY file with your file viewing tool and LISTEN. Do not run commands, do not write files.
+Effects and what each must sound like:
+- wheel: A colossal ancient golden wheel slowly rotating with heavy stone-on-metal grinding, then locking with a deep metallic clunk and long resonant bell tail, dark cavern
+- butterfly: Very close delicate papery butterfly wing flutters, soft and airy, quiet
+- shards_float: Slow floating glass shards gently tinkling in mid-air, sparse, crystalline, magical
+- heartbeat: Two deep slow human heartbeats, muffled and close, inside the body
+- energy_charge: Crimson energy charging around a clenched fist, electric crackle rising in pitch and intensity
+- void: Sudden vacuum silence, then an endless soft shimmering cosmic hum with deep gravity rumble
+- candle_paper: Quiet dark temple: candle flames fluttering and dry paper talismans rustling softly, hollow room tone
+- claw: Giant claw swiping through air and tearing through concrete, huge whoosh and rip
+- clash: Two supreme fists colliding: instant of silence, then thunderous shockwave, black lightning crackle, ground splitting, long tail
+- sand_glasses: Small metal glasses falling softly onto dry beach sand, dull tiny thud with a light hinge click
+Return ONLY JSON: {"fx":[{"name":"..","pick":1|2,"fit":0-10,"quality":0-10,"main_hit_at":seconds_of_the_biggest_transient_in_the_picked_take_or_null,"best_part":[t0,t1],"problem":"music, hiss, speech, cheap synth, wrong sound, or none"}]}
+Be strict: fit below 6 means it must be replaced.

@@ -1,0 +1,1668 @@
+{
+ "g01": {
+  "id": "g01",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "下がってて。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Matches ref_gojo closely; calm, steady, confident delivery. 0.99s vs 0.95s window is just natural end tail, no speedup needed."
+   },
+   {
+    "n": 2,
+    "heard": "下がってて。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Spot-on ref_gojo timbre and effortless smiling confidence. 1.00s vs 0.95s window is just natural tail, fits cleanly without speedup."
+   },
+   {
+    "n": 3,
+    "heard": "下がってて。",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 7,
+    "clean": 9,
+    "note": "Clean and calm, but slightly softer/flatter with less smiling poise than takes 1 and 2; slightly slower pacing."
+   }
+  ],
+  "pick": 2,
+  "why": "Take 2 best captures Gojo's calm, smiling, utterly confident poise while matching ref_gojo cleanly and fitting the 0.95s window with only a brief natural tail."
+ },
+ "g02": {
+  "id": "g02",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "うん。また明日。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Warm, soft, fond, genuinely smiling tone matching ref_gojo's gentle register. At 1.70s vs 1.15s window, must tighten the pause between うん and また明日 and/or slightly speed up (~1.15-1.2x)."
+   },
+   {
+    "n": 2,
+    "heard": "うん。また明日。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Soft and matching ref_gojo, but slower with less smiling lift on また明日; at 1.86s it needs more pause trimming and speedup to fit 1.15s."
+   },
+   {
+    "n": 3,
+    "heard": "うん。また明日。",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 7,
+    "clean": 9,
+    "note": "Clean and quiet, but overly drawn-out and slightly flat/subdued rather than fond and smiling; longest at 1.91s, must be trimmed and sped up."
+   }
+  ],
+  "pick": 1,
+  "why": "Take 1 has the warmest soft, fond, smiling delivery and is the tightest of the three (1.70s), requiring the least pause tightening/speedup to fit the 1.15s window."
+ },
+ "g03": {
+  "id": "g03",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "よくやった、悠仁。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Strong ref_gojo match, calm and proud, slightly firmer/more direct on よくやった. Extra ~0.22s over 1.30s is mostly comma pause and tail; minor pause trim or slight speedup (~1.1x) if strict."
+   },
+   {
+    "n": 2,
+    "heard": "よくやった、悠仁。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Very close to ref_gojo's warm gentle register; genuinely proud, gentle, and calm. Extra ~0.25s over 1.30s is comma pause plus natural tail; light pause trim or ~1.1x speedup fits cleanly."
+   },
+   {
+    "n": 3,
+    "heard": "よくやった、悠仁。",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 7,
+    "clean": 9,
+    "note": "Clean and gentle, but flatter with less proud warmth and slightly muted ending; pause and tail push it to 1.54s."
+   }
+  ],
+  "pick": 2,
+  "why": "Take 2 nails the gentle, proud, calm emotional truth with the closest warmth to ref_gojo; only a tiny comma-pause trim or slight speedup is needed for the 1.30s window."
+ },
+ "g04": {
+  "id": "g04",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "むらさき。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Very soft, deadly calm, almost whispered, matching ref_gojo in close hushed register. 0.85s fits the 0.84s window naturally with tail, no speedup needed."
+   },
+   {
+    "n": 2,
+    "heard": "むらさき。",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 8,
+    "clean": 8,
+    "note": "Hushed and deadly calm, slightly quicker (0.69s) and thinner with a very soft devoiced き; fits window cleanly."
+   },
+   {
+    "n": 3,
+    "heard": "むらさき。",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 7,
+    "clean": 9,
+    "note": "Clean pronunciation and fits window (0.66s), but slightly more voiced and faster with less chilling whispered poise than take 1."
+   }
+  ],
+  "pick": 1,
+  "why": "Take 1 delivers the exact very soft, deadly calm, almost whispered reading right at the 0.8s target (0.85s fits the 0.84s window with natural decay)."
+ },
+ "g05": {
+  "id": "g05",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "はっ（息を呑む音のみ）",
+    "words_ok": false,
+    "same_voice": 7,
+    "acting": 5,
+    "clean": 8,
+    "note": "Only a short shocked gasp/caught breath (0.34s); completely missing the half-word なっ."
+   },
+   {
+    "n": 2,
+    "heard": "はっ……なっ！",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 8,
+    "clean": 8,
+    "note": "Only take containing both the shocked caught breath and the cut-off half-word なっ, matching ref_gojo under shock. A long dead pause between the gasp and なっ makes it 1.16s; must cut the mid-gap (and/or slightly speed up) to fit 0.55s."
+   },
+   {
+    "n": 3,
+    "heard": "はっ（息のみ）",
+    "words_ok": false,
+    "same_voice": 7,
+    "acting": 5,
+    "clean": 8,
+    "note": "Only a brief startled breath/gasp (0.32s); missing the half-word なっ."
+   }
+  ],
+  "pick": 2,
+  "why": "Take 2 is the only take with the required words (both caught breath and shocked なっ); takes 1 and 3 omit なっ completely. Trimming the dead silence between the gasp and なっ will easily bring it into the 0.55s window."
+ },
+ "g06": {
+  "id": "g06",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "みんな……頼んだよ。",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 9,
+    "clean": 8,
+    "note": "Convincing physical strain and breath as if being dragged away, with warm urgent 頼んだよ. At 2.14s vs 1.60s window, must trim the mid-pause and/or speed up (~1.2x)."
+   },
+   {
+    "n": 2,
+    "heard": "みんな……頼んだよ。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Best ref_gojo voice consistency under physical strain, balancing tense dragged-away effort with genuine warmth and trust. Shortest at 1.98s, though still needs mid-pause trim and/or slight speedup (~1.15x) to fit 1.60s."
+   },
+   {
+    "n": 3,
+    "heard": "みんな……頼んだよ。",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 7,
+    "clean": 8,
+    "note": "Strained, but pushes slightly too desperate/panicked and less warm and trusting; longest at 2.15s, must trim pause and speed up."
+   }
+  ],
+  "pick": 2,
+  "why": "Take 2 preserves ref_gojo's timbre best under strain, nails the warm trusting emotional core while sounding dragged away, and is the closest to the 1.60s window (easiest to tighten via pause edit/light speedup)."
+ },
+ "g07": {
+  "id": "g07",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "はーい、笑ってー！",
+    "words_ok": false,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Missing 「みんな」. Matches ref_gojo closely in pitch, timbre, and age. Cheerful, bright, upbeat selfie delivery, slightly compact pacing; clean audio with no noise, music, artefacts, or cut-off. No speedup needed."
+   },
+   {
+    "n": 2,
+    "heard": "はーい！笑ってー！",
+    "words_ok": false,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Missing 「みんな」. Matches ref_gojo closely in pitch, bright playful timbre, and age. Very lively, silly, cheerful energy with a natural beat between 「はーい！」 and 「笑ってー！」 that sells taking a group selfie. Clean recording and tail; no speedup needed."
+   },
+   {
+    "n": 3,
+    "heard": "はーい、みんなー！",
+    "words_ok": false,
+    "same_voice": 9,
+    "acting": 5,
+    "clean": 8,
+    "note": "Missing 「笑って」 completely (ends after 「みんなー！」). Same voice as ref_gojo and clean audio with no background noise or artefacts, but fails the direction because the smile cue is absent. No speedup needed."
+   }
+  ],
+  "pick": 2,
+  "why": "All three takes omit a word (takes 1 and 2 drop 「みんな」; take 3 drops 「笑って」), so a retake is strongly recommended. Among these three, take 2 is the best fallback: it keeps the essential 「笑って」 cue, matches ref_gojo accurately, is completely clean, and has the brightest, most playful group-selfie energy and timing (take 1 is also clean but slightly flatter/quicker; take 3 is unusable without 「笑って」)."
+ },
+ "g08": {
+  "id": "g08",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "た、ただいま。",
+    "words_ok": false,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Very bashful, soft, and real in ref_gojo's close voice, but adds an unscripted stammered syllable た、. 1.22s vs 1.20s window is just tail."
+   },
+   {
+    "n": 2,
+    "heard": "ただいま。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Exact scripted words with no stutter; soft, quiet, real, and clean in ref_gojo's voice. At 0.68s it fits the 1.20s window easily (add a short leading beat of silence for ……; no speedup needed)."
+   },
+   {
+    "n": 3,
+    "heard": "た、ただいま。",
+    "words_ok": false,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Intimate, bashful, soft, and real at 1.09s (inside 1.20s window), but adds a soft unscripted stammer た、 before ただいま."
+   }
+  ],
+  "pick": 2,
+  "why": "Take 2 is the only take that delivers the exact scripted words without an unscripted stammer while staying soft, real, and faithful to ref_gojo (leaving clean room for the leading …… beat; take 3 is the best backup if a shy stammer is explicitly desired)."
+ },
+ "a01": {
+  "id": "a01",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "残業ですね。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 7,
+    "clean": 9,
+    "note": "Matches ref_nanami pitch/timbre/age well. Flat, dry, crisp delivery, slightly more businesslike with less sigh. Clean studio audio; extra 0.20s over 1.25s window is trailing silence/tail, no speedup needed."
+   },
+   {
+    "n": 2,
+    "heard": "残業ですね。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Very close voice match to ref_nanami. Deeper, heavier, slightly drawn out on 「ね」 with weary resignation. Clean audio; extra 0.28s over 1.25s window is mostly final vowel/exhale tail, fits with tail trim or minimal speedup."
+   },
+   {
+    "n": 3,
+    "heard": "残業ですね。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Strong voice match to ref_nanami. Flat, dry, genuinely tired delivery ending in an audible exhausted exhale/sigh. Clean audio; spoken line fits inside 1.25s window and extra 0.24s is natural breath tail, no speedup needed."
+   }
+  ],
+  "pick": 3,
+  "why": "Best captures the flat, dry sigh of a tired office worker with a natural trailing exhale, matches ref_nanami closely, is clean, and fits the 1.25s window without speeding up."
+ },
+ "a02": {
+  "id": "a02",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "渋谷に、帳が降りました。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Exact words and readings (とばり/おりました). Matches ref_nanami baritone timbre cleanly. Level, grave, composed phone-report cadence with a natural pause after 「渋谷に、」. Clean audio; 2.00s fits inside 2.15s window without speedup."
+   },
+   {
+    "n": 2,
+    "heard": "渋谷に、帳が降りました。",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 8,
+    "clean": 9,
+    "note": "Exact words. Same voice, slightly tighter/crisper articulation. Clear and level with natural phrasing, slightly brisker and a touch less grave than take 1. Clean audio; 1.89s fits easily inside 2.15s window."
+   },
+   {
+    "n": 3,
+    "heard": "渋谷に帳が、降りました。",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 6,
+    "clean": 9,
+    "note": "Words are correct, but phrasing breaks unnaturally after 「帳が」 instead of 「渋谷に」, sounding stilted. Clean audio; 2.23s exceeds 2.15s window due to the awkward mid-clause pause and would need pause trimming or slight speedup."
+   }
+  ],
+  "pick": 1,
+  "why": "Most level, grave, and natural phrasing for reporting into a phone, matches ref_nanami well, is clean, and lands right at 2.00s inside the 2.15s window."
+ },
+ "a03": {
+  "id": "a03",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "（ため息）海が、見たかった。",
+    "words_ok": false,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Missing voiced 「ああ」; opens with an unvoiced tired sigh/exhale instead, then 「海が、見たかった。」. Closest voice match to ref_nanami's dying whisper-gravel. Deeply peaceful, exhausted near-whisper. Clean audio; 2.45s fits inside 2.60s window."
+   },
+   {
+    "n": 2,
+    "heard": "海が、見たかった。",
+    "words_ok": false,
+    "same_voice": 8,
+    "acting": 8,
+    "clean": 9,
+    "note": "Missing 「ああ」 entirely; starts directly on 「海が」 without an opening sigh. Very soft, frail, peaceful whisper with slightly thinner low end on 「海が」. Clean audio; 2.40s fits inside 2.60s window."
+   },
+   {
+    "n": 3,
+    "heard": "海が、見たかった。",
+    "words_ok": false,
+    "same_voice": 8,
+    "acting": 7,
+    "clean": 9,
+    "note": "Missing 「ああ」 entirely. Hushed baritone matching ref_nanami, slightly clearer/less frail than takes 1 and 2 and starts abruptly without 「ああ」 or sigh. Clean audio; 2.29s fits inside 2.60s window."
+   }
+  ],
+  "pick": 1,
+  "why": "All three takes omit the voiced 「ああ」, so a pickup is needed if spoken 「ああ」 is mandatory; among available takes, take 1 is best because its opening exhale naturally fills the 「ああ……」 beat, matches ref_nanami best, delivers the strongest dying peaceful whisper, and fits the 2.60s window cleanly."
+ },
+ "a04": {
+  "id": "a04",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "虎杖君。あとは、頼みます。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Exact words and reading (いたどりくん). Strong ref_nanami match. Gentle, sincere farewell with clear pauses, leaning slightly more solemn than smiling. Clean audio; 2.87s is 0.57s over 2.30s window with late speech, so mid-pause must be tightened or take sped up (~1.2x)."
+   },
+   {
+    "n": 2,
+    "heard": "虎杖君。あとは、頼みます。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Exact words. Strong ref_nanami match. Warmest, gentlest delivery with a soft tender lilt on 「虎杖君」 conveying a faint smile, flowing smoothly into 「あとは、頼みます。」. Clean audio; 2.82s is 0.52s over 2.30s window, so mid-pause must be tightened or take sped up (~1.15-1.2x)."
+   },
+   {
+    "n": 3,
+    "heard": "虎杖君。あとは、頼みます。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Exact words. Strong ref_nanami match. Soft and gentle farewell, slightly lower and more subdued/resigned with less faint-smile warmth than take 2. Clean audio; 2.82s is 0.52s over 2.30s window, so mid-pause must be tightened or take sped up (~1.15-1.2x)."
+   }
+  ],
+  "pick": 2,
+  "why": "Best conveys the gentle farewell with a faint smile—especially the warm inflection on 「虎杖君」—with an accurate voice match and clean audio; note that all three takes exceed the 2.30s window by ~0.5s and need mid-pause tightening or ~1.15-1.2x speedup."
+ },
+ "u01": {
+  "id": "u01",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "おかえり。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Exact word. Matches ref_utahime's warm adult female timbre, pitch, and whisper quality closely. Tender, intimate, close whisper with natural warmth. Clean audio; 0.87s fits inside 0.95s window without speedup."
+   },
+   {
+    "n": 2,
+    "heard": "おかえり。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Exact word. Close match to ref_utahime. Very tender, slightly airier and more drawn-out whisper with soft breathy tail. Clean audio; 0.91s fits inside 0.95s window without speedup."
+   },
+   {
+    "n": 3,
+    "heard": "おかえり。",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 8,
+    "clean": 9,
+    "note": "Exact word. Same voice, slightly crisper/more voiced onset on 「お」 and a bit less intimate-close than takes 1 and 2. Clean audio; 0.87s fits inside 0.95s window without speedup."
+   }
+  ],
+  "pick": 1,
+  "why": "Most balanced, natural, tender close whisper matching ref_utahime's voice and age cleanly at 0.87s inside the 0.95s window (take 2 is a close runner-up for an airier read)."
+ },
+ "n01": {
+  "id": "n01",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "うわ、キッ",
+    "words_ok": false,
+    "same_voice": 8,
+    "acting": 6,
+    "clean": 2,
+    "note": "Hard cut-off mid-word after 「キ」, missing 「モッ」. Voice timbre matches ref_nobara, but unusable due to truncation."
+   },
+   {
+    "n": 2,
+    "heard": "うわ、キモッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 8,
+    "note": "Complete words and strong Nobara timbre with clear disgust, but pacing is slightly stretched (1.05s vs 0.90s window); trimming silence/tail helps, otherwise needs slight speedup (~1.08x)."
+   },
+   {
+    "n": 3,
+    "heard": "うわ、キモッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Exact words, spot-on ref_nobara pitch and punchy disgusted recoil; extra 0.05s over the 0.90s window is just natural tail, no speedup needed."
+   }
+  ],
+  "pick": 3,
+  "why": "Take 1 is cut off mid-word; take 3 is cleaner, tighter to the 0.8s fast-recoil direction than take 2, and fits the 0.90s window naturally without speedup."
+ },
+ "n02": {
+  "id": "n02",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "そこッ！",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 6,
+    "clean": 7,
+    "note": "Heavy audible pre-gasp and drawn-out vowel shout (1.26s vs 0.55s window); even after trimming the lead-in breath, the shout itself is too long and must be sped up."
+   },
+   {
+    "n": 2,
+    "heard": "そッ",
+    "words_ok": false,
+    "same_voice": 7,
+    "acting": 4,
+    "clean": 3,
+    "note": "Awkward strained pre-breath/choke followed by a hard cut-off that drops 「こ」; unusable."
+   },
+   {
+    "n": 3,
+    "heard": "そこッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 8,
+    "note": "Spot-on Nobara voice with a crisp, sharp attack shout. At 0.88s, the extra length over 0.55s is lead-in breath and natural tail; trimming the pre-breath fits the window without speedup."
+   }
+  ],
+  "pick": 3,
+  "why": "Take 2 cuts off 「こ」 and take 1 is over-sustained; take 3 delivers the sharp short attack shout in Nobara's exact voice and fits the 0.55s window once the lead-in breath is trimmed."
+ },
+ "m01": {
+  "id": "m01",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "玉犬。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 7,
+    "clean": 9,
+    "note": "Exact pronunciation (ぎょくけん) and faithful ref_megumi timbre, cleanly within the 0.90s window (0.63s), but slightly too soft and understated for a beast-summoning command."
+   },
+   {
+    "n": 2,
+    "heard": "玉犬。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Exact words, deep focused cold authority matching ref_megumi's low-mid register; 0.75s hits the 0.8s target and fits the 0.90s window cleanly with no speedup needed."
+   },
+   {
+    "n": 3,
+    "heard": "玉犬。",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 7,
+    "clean": 7,
+    "note": "Exact words and fits the 0.90s window (0.69s), but has a rougher, breathier, more strained onset that feels tense rather than cool and focused."
+   }
+  ],
+  "pick": 2,
+  "why": "Take 2 best nails the low, cold, commanding summon delivery while staying clean and right on timing (0.75s), whereas take 1 is slightly too flat and take 3 sounds strained."
+ },
+ "n03": {
+  "id": "n03",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "今ッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Instant, razor-sharp urgent shout matching ref_nobara cleanly with no cutoff; 0.48s is virtually an exact fit for the 0.47s window (no speedup needed)."
+   },
+   {
+    "n": 2,
+    "heard": "今ッ！",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 8,
+    "clean": 8,
+    "note": "Good urgent shout in Nobara's voice, but preceded by a noticeable intake breath (0.78s vs 0.47s window); trimming the pre-breath and tail brings it into window without speedup."
+   },
+   {
+    "n": 3,
+    "heard": "今ッ！",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 8,
+    "clean": 8,
+    "note": "Clear urgent shout with a short pre-breath (0.62s vs 0.47s window; extra is breath/tail, no speedup needed), though slightly thinner and less punchy than take 1."
+   }
+  ],
+  "pick": 1,
+  "why": "Take 1 has the punchiest urgent attack, cleanest Nobara voice match, and fits the 0.47s window out of the box without needing pre-breath edits."
+ },
+ "m02": {
+  "id": "m02",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "虎杖。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Exact words, spot-on ref_megumi timbre with genuine quiet relief and soft vocal warmth; 0.77s vs 0.75s window is purely natural tail, no speedup needed."
+   },
+   {
+    "n": 2,
+    "heard": "虎杖。",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 7,
+    "clean": 9,
+    "note": "Clean articulation and fits the 0.75s window (0.73s), matching Megumi's voice well, but delivery feels slightly flatter and more neutral than relieved."
+   },
+   {
+    "n": 3,
+    "heard": "虎杖。",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 8,
+    "clean": 8,
+    "note": "Quiet and relieved with natural tail (0.76s fits 0.75s window without speedup), though slightly more breathy and less crisp in timbre than take 1."
+   }
+  ],
+  "pick": 1,
+  "why": "Take 1 captures the quiet, relieved emotional truth most naturally in Megumi's exact voice while remaining crisp and clean right at the 0.75s window."
+ },
+ "n04": {
+  "id": "n04",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "何泣いてんのよ。",
+    "words_ok": false,
+    "same_voice": 9,
+    "acting": 6,
+    "clean": 6,
+    "note": "Good soft Nobara voice, but completely omits 「バカ。」; unusable."
+   },
+   {
+    "n": 2,
+    "heard": "何泣いてんのよ、バカ。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 8,
+    "note": "Complete line with authentic ref_nobara timbre and warm, tearful smiling delivery. At 1.77s vs 1.50s window, the extra 0.27s is mainly breath/mid-pause/tail; tightening the pause or a gentle ~1.08x speedup fits cleanly."
+   },
+   {
+    "n": 3,
+    "heard": "何泣いてんのよ、バカ。",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 7,
+    "clean": 7,
+    "note": "Complete line, but starts with a heavy sigh and runs slow at 1.96s (0.46s over window); requires trimming the opening sigh and noticeable speedup (~1.15-1.2x), and 「バカ。」 lands less warmly than take 2."
+   }
+  ],
+  "pick": 2,
+  "why": "Take 1 drops 「バカ。」 and take 3 is dragged out by a heavy opening sigh and slower pacing; take 2 delivers the exact soft, tearful-smiling warmth in Nobara's voice and needs minimal timing adjustment."
+ },
+ "m03": {
+  "id": "m03",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "たたてるか。",
+    "words_ok": false,
+    "same_voice": 8,
+    "acting": 5,
+    "clean": 4,
+    "note": "Stutters on the first syllable (「たたてるか」); unusable despite matching Megumi's quiet tone."
+   },
+   {
+    "n": 2,
+    "heard": "立てるか。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Exact words, spot-on match to ref_megumi's quiet gentle timbre, warm and kind delivery, clean recording, and exact 0.75s fit for the 0.75s window with no speedup needed."
+   },
+   {
+    "n": 3,
+    "heard": "立てるか。",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 7,
+    "clean": 9,
+    "note": "Clean and well within the 0.75s window (0.62s) with exact words, but slightly brisker and less tender/kind than take 2."
+   }
+  ],
+  "pick": 2,
+  "why": "Take 1 stutters on the opening syllable; take 2 has warmer, kinder acting truth than the slightly brisk take 3 and hits the 0.75s window cleanly."
+ },
+ "s01": {
+  "id": "s01",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "ククク……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Low, closed-mouth amused chuckle matching ref_sukuna timbre; clean recording; fits 1.28s window exactly with no speedup needed."
+   },
+   {
+    "n": 2,
+    "heard": "フッ、ククク……",
+    "words_ok": true,
+    "same_voice": 7,
+    "acting": 7,
+    "clean": 8,
+    "note": "Breathier onset and slightly lighter/higher laugh quality toward the end; 1.56s exceeds 1.28s window and needs tail trim or slight speedup."
+   },
+   {
+    "n": 3,
+    "heard": "ククク……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Deep resonant chuckle very close to ref voice, slightly more open-voiced than take 1; 1.58s exceeds 1.28s window (needs tail trim or slight speedup)."
+   }
+  ],
+  "pick": 1,
+  "why": "Best closed-mouth low amused chuckle matching Sukuna's reference timbre and fitting the 1.28s window cleanly without editing."
+ },
+ "s02": {
+  "id": "s02",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "俺にも食わせろ、小僧。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "All words accurate with authentic low, greedy, mocking Sukuna timbre and clean audio, but pacing is slow at 2.10s vs 1.22s window and must be sped up / pause tightened."
+   },
+   {
+    "n": 2,
+    "heard": "俺にも食わせろ。",
+    "words_ok": false,
+    "same_voice": 8,
+    "acting": 7,
+    "clean": 8,
+    "note": "Missing 小僧 completely; also longer than the 1.22s window (1.65s)."
+   },
+   {
+    "n": 3,
+    "heard": "俺にも食わす、小僧。",
+    "words_ok": false,
+    "same_voice": 8,
+    "acting": 7,
+    "clean": 8,
+    "note": "Wrong verb ending: says 食わす instead of 食わせろ; 1.55s would also need slight speedup for 1.22s window."
+   }
+  ],
+  "pick": 1,
+  "why": "Only take with all words spoken accurately and strong Sukuna voice match; requires speedup and tightening the pause before 小僧 to fit the 1.22s window."
+ },
+ "s03": {
+  "id": "s03",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "代われ、小僧。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Close, dark, hushed tempting delivery matching ref_sukuna closely; clean audio; 1.35s vs 1.10s window is mostly natural tail/pause (mild trim or slight ~1.15x speedup fits cleanly)."
+   },
+   {
+    "n": 2,
+    "heard": "代われ、小僧。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 7,
+    "clean": 9,
+    "note": "All words clear and authentic voice, but delivered in a firmer spoken tone rather than a close dark whisper; 1.32s needs slight trim or speedup."
+   },
+   {
+    "n": 3,
+    "heard": "代われ、小僧。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Dark, gravelly, tempting close delivery matching ref voice cleanly, but slower at 1.42s vs 1.10s window and must be sped up moderately (~1.25x)."
+   }
+  ],
+  "pick": 1,
+  "why": "Best balance of hushed dark tempting inner-head acting, reference voice fidelity, cleanliness, and tightest whisper timing for the 1.10s window."
+ },
+ "s04": {
+  "id": "s04",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "いい声で鳴く。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "All words clear; quiet, deeply savouring, cruel delivery matching ref_sukuna timbre closely; clean audio; 1.63s vs 1.40s is mostly savouring pause and natural tail (optional slight ~1.1x speedup if strict)."
+   },
+   {
+    "n": 2,
+    "heard": "いい声鳴く。",
+    "words_ok": false,
+    "same_voice": 8,
+    "acting": 7,
+    "clean": 8,
+    "note": "Missing the particle で (says いい声鳴く instead of いい声で鳴く); 1.63s."
+   },
+   {
+    "n": 3,
+    "heard": "いい声で鳴く。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "All words clear, quiet and cruel with strong ref voice match and clean audio; 1.50s fits 1.40s window naturally via tail with no speedup needed, slightly less languidly savouring than take 1."
+   }
+  ],
+  "pick": 1,
+  "why": "Accurate words, authentic voice, and the strongest quiet savouring cruelty; the extra 0.23s is mostly natural release/pause (take 3 is a clean tighter backup)."
+ },
+ "s05": {
+  "id": "s05",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "さあ、ひれ伏せ。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "All words accurate, low and commanding, clean audio, fits 1.35s window easily at 1.16s; slightly brisker than take 2."
+   },
+   {
+    "n": 2,
+    "heard": "さあ、ひれ伏せ。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "All words accurate, deepest and most solemn/terrible commanding weight matching ref_sukuna closely; clean audio; fits 1.35s window cleanly at 1.23s."
+   },
+   {
+    "n": 3,
+    "heard": "ひれ伏せ。",
+    "words_ok": false,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Missing さあ、 completely; only speaks ひれ伏せ。"
+   }
+  ],
+  "pick": 2,
+  "why": "Complete line with the heaviest, most solemn and terrible low authority matching the reference voice and fitting comfortably inside the 1.35s window."
+ },
+ "s06": {
+  "id": "s06",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "伏魔御廚子。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Correct reading (ふくまみずし), deep and clean, fits 2.15s window at 2.05s, slightly less massive/ritual than takes 2 and 3."
+   },
+   {
+    "n": 2,
+    "heard": "伏魔御廚子。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Correct reading (ふくまみずし), slow, immense, very low ritual authority matching ref_sukuna cleanly; fits within 2.15s window at 2.08s with no speedup needed."
+   },
+   {
+    "n": 3,
+    "heard": "伏魔御廚子。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 8,
+    "note": "Correct reading (ふくまみずし), extremely low and immense with heavier breath onset; 2.19s is just 0.04s natural tail over 2.15s window."
+   }
+  ],
+  "pick": 2,
+  "why": "Immense, slow, very low ritual presence with pristine articulation, exact reference timbre, and clean fit inside the 2.15s window."
+ },
+ "s07": {
+  "id": "s07",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "ハッハッ、ハハハ、ハーッ！",
+    "words_ok": true,
+    "same_voice": 7,
+    "acting": 6,
+    "clean": 7,
+    "note": "Fragmented multi-burst laugh that turns strained/screechy at the end with slight peak harshness; 3.85s is more than double the 1.65s window and cannot fit without heavy cutting or unnatural speedup."
+   },
+   {
+    "n": 2,
+    "heard": "ハーッハッハッハッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Wild, deep, booming belly laugh closely matching the laugh in ref_sukuna; clean audio; 1.96s vs 1.65s is largely natural laugh tail (trim tail or apply slight ~1.1x speedup)."
+   },
+   {
+    "n": 3,
+    "heard": "フハッハッハッハーッ！",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 8,
+    "clean": 8,
+    "note": "Energetic wild laugh with audible snort onset and slightly higher/cacklier pitch than take 2; 1.94s vs 1.65s needs tail trim or slight speedup."
+   }
+  ],
+  "pick": 2,
+  "why": "Most authentic booming Sukuna belly laugh matching ref_sukuna's laugh timbre, clean dynamics, and easily fits 1.65s via tail trim or light speedup."
+ },
+ "s08": {
+  "id": "s08",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "面白い。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Correct words, low amused tone matching ref voice cleanly, but drawn out at 1.34s vs 0.90s window and must be noticeably sped up."
+   },
+   {
+    "n": 2,
+    "heard": "面白い。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Correct words, low gravelly delighted growl matching ref voice cleanly; 1.17s vs 0.90s window (tail trim or mild ~1.15-1.2x speedup)."
+   },
+   {
+    "n": 3,
+    "heard": "面白い。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Correct words, crisp low delighted growl with wicked amusement matching ref voice cleanly; tightest duration at 1.13s vs 0.90s window (extra is mostly decay/tail; minimal speedup if needed)."
+   }
+  ],
+  "pick": 3,
+  "why": "Nails the low delighted growl with authentic Sukuna voice, clean recording, and the closest timing to the 0.90s window."
+ },
+ "s09": {
+  "id": "s09",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "小僧！",
+    "words_ok": false,
+    "same_voice": 8,
+    "acting": 7,
+    "clean": 8,
+    "note": "Missing 来い、 completely; only shouts 小僧！"
+   },
+   {
+    "n": 2,
+    "heard": "小僧！",
+    "words_ok": false,
+    "same_voice": 8,
+    "acting": 7,
+    "clean": 8,
+    "note": "Missing 来い、 completely; only shouts 小僧！"
+   },
+   {
+    "n": 3,
+    "heard": "来い、小僧！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Only take containing both 来い and 小僧; fast, roaring with joy, authentic Sukuna voice and clean audio; 1.08s vs 0.90s window is mostly shout decay/tail (optional slight ~1.1x speedup or tail trim)."
+   }
+  ],
+  "pick": 3,
+  "why": "Only take that actually includes 来い、小僧！ (takes 1 and 2 omit 来い), and delivers strong joyous roaring energy matching the reference voice."
+ },
+ "s10": {
+  "id": "s10",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "つまらん。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Correct words, quiet hollow breathy delivery matching ref voice cleanly; fits 1.25s window at 1.12s."
+   },
+   {
+    "n": 2,
+    "heard": "つまらん。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Correct words, best fading-to-ash hollow breath and subtle almost-amused detachment while preserving ref_sukuna low timbre; clean audio; fits 1.25s window at 1.19s."
+   },
+   {
+    "n": 3,
+    "heard": "つまらん。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Correct words, quiet deep tone matching ref voice cleanly; 1.31s is just 0.06s natural breath tail over 1.25s, slightly more grounded/voiced than take 2's fading hollow breath."
+   }
+  ],
+  "pick": 2,
+  "why": "Best captures the hollow fading-to-ash breath and faint amusement while staying true to Sukuna's voice and fitting cleanly inside the 1.25s window."
+ },
+ "y01": {
+  "id": "y01",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "先生ー！ 起きてー！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Warm, sunny, playful far-field call matching ref_yuji well; 2.54s exceeds the 1.80s window due to the middle pause and long vowels, so tighten the gap or apply mild speedup (~1.3x)."
+   },
+   {
+    "n": 2,
+    "heard": "先生ー！ 起きてー！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Bright and cheerful with a slightly higher, marginally more urgent lift on 起きてー; clean distant tone, but at 2.43s still needs gap tightening or mild speedup to fit 1.80s."
+   },
+   {
+    "n": 3,
+    "heard": "先生ー！ 起きてー！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Loud and clear projection across a field, slightly sharper and more forceful than playful; clean audio, needs gap trim or mild speedup from 2.47s to fit 1.80s."
+   }
+  ],
+  "pick": 1,
+  "why": "Take 1 has the sunniest, most naturally playful open-field call and closest Yuji timbre; all three takes run ~2.43-2.54s and need middle-gap tightening or mild speedup to fit 1.80s."
+ },
+ "y02": {
+  "id": "y02",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "今日も肉食おうぜ、肉！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Exact ref_yuji tone and clear diction, upbeat and cheerful, but slower with a pause before the final 肉; at 2.14s vs 1.76s it would need trimming or speedup."
+   },
+   {
+    "n": 2,
+    "heard": "今日もにくおうぜ、肉！",
+    "words_ok": false,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Very quick and energetic and fits inside 1.76s at 1.47s, but rushes 肉食おうぜ and swallows one く syllable (sounds like にくおうぜ)."
+   },
+   {
+    "n": 3,
+    "heard": "今日も肉食おうぜ、肉！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Quick, excited, grinning street-walk energy with every mora of 肉食おうぜ articulated cleanly; fits natively inside the 1.76s window at 1.71s with no speedup needed."
+   }
+  ],
+  "pick": 3,
+  "why": "Take 3 nails the brisk, excited, laughing delivery and fits the 1.76s window natively at 1.71s while keeping 肉食おうぜ clear (unlike Take 2, which swallows a く, and Take 1, which is too slow)."
+ },
+ "y03": {
+  "id": "y03",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "（笑い声）わりぃ、わりぃ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Natural, genuinely sheepish chuckle into a light quick わりぃ、わりぃ！; clean audio, but 1.40s vs 0.80s window means the lead-in chuckle/tail must be trimmed or slightly sped up."
+   },
+   {
+    "n": 2,
+    "heard": "（息交じりの笑い）わりぃ、わりぃ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Complete line with laughing apology energy, though the sharp inhale-laugh sounds slightly rougher and less relaxed than Take 1; at 1.30s also needs lead-in trim or speedup for 0.80s."
+   },
+   {
+    "n": 3,
+    "heard": "（笑い声）わりぃ！",
+    "words_ok": false,
+    "same_voice": 9,
+    "acting": 5,
+    "clean": 9,
+    "note": "Hits 0.80s cleanly with a quick chuckle, but drops the second わりぃ entirely (only says it once)."
+   }
+  ],
+  "pick": 1,
+  "why": "Take 3 omits the second わりぃ; between the two complete takes, Take 1 has the warmest, most genuinely sheepish laughing delivery (trim the lead-in chuckle or mildly speed up to fit 0.80s)."
+ },
+ "y04": {
+  "id": "y04",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "またさ、みんなで来ような！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Warm, upbeat Yuji tone, slightly wider pause after またさ and a bit brighter on 来ような; at 2.05s vs 1.75s would need minor gap trim or slight speedup."
+   },
+   {
+    "n": 2,
+    "heard": "またさ、みんなで来ような！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Very warm, gentle, heartfelt sunset delivery with natural smile; clean audio, 2.02s vs 1.75s is mostly pause/tail so mild trim or slight speedup fits easily."
+   },
+   {
+    "n": 3,
+    "heard": "またさ、みんなで来ような！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Warm, happy, relaxed sunset tone with natural phrasing; at 1.88s vs 1.75s the extra 0.13s is just natural tail, requiring no speedup."
+   }
+  ],
+  "pick": 3,
+  "why": "Take 3 delivers genuine warm sunset affection while landing closest to the 1.6s pacing and 1.75s window (1.88s with only natural tail, no speedup needed)."
+ },
+ "y05": {
+  "id": "y05",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "（震える息）なんだよ、これ……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Hushed, shaky breath into trembling disbelief; clean recording, extra 0.26s over 1.35s is natural leading shaky breath and tail (no speedup needed)."
+   },
+   {
+    "n": 2,
+    "heard": "（息）なんだよ、これ……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Deeply hushed, fragile, shaken horror with tight restraint; clean and closest to the 1.35s window at 1.52s (only 0.17s natural breath/tail, no speedup needed)."
+   },
+   {
+    "n": 3,
+    "heard": "（息）なんだよ、これ……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Hushed and shaken with a slightly more gravelly throat catch on これ; clean audio, extra 0.23s over 1.35s is natural breath/tail."
+   }
+  ],
+  "pick": 2,
+  "why": "Take 2 best captures quiet, shaken horror staring at something awful and fits the 1.35s window most naturally (1.52s, extra is just breath and tail)."
+ },
+ "y06": {
+  "id": "y06",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "うおおおおッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Rough, chest-driven running battle roar matching ref_yuji's gritty shout timbre with strong forward momentum; clean peak, extra 0.23s over 1.40s is natural breath/tail (no speedup needed)."
+   },
+   {
+    "n": 2,
+    "heard": "うおおおおッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Rough chest roar, slightly more strained and raspy toward the end with a bit less charging momentum than Take 1; clean, extra 0.22s is natural breath/tail."
+   },
+   {
+    "n": 3,
+    "heard": "うおおおおッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Deep, visceral, explosive chest roar with strong grit; clean recording, extra 0.26s over 1.40s is natural breath/tail (no speedup needed)."
+   }
+  ],
+  "pick": 1,
+  "why": "Take 1 has the most cohesive, rough, chest-powered forward-charging roar with clean vocal weight and fits the 1.40s window with only natural breath and tail."
+ },
+ "y07": {
+  "id": "y07",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "みんなを……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Low, clenched-teeth fury fitting well inside the 1.20s window at 0.96s; controlled and clean, though slightly less trembling than Take 3."
+   },
+   {
+    "n": 2,
+    "heard": "みんなを……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Low, tight, clenched teeth with a sharp angry bite on を; clean and compact at 0.94s inside the 1.20s window."
+   },
+   {
+    "n": 3,
+    "heard": "みんなを……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Deep, low, audibly trembling with rage through clenched teeth, closely matching ref_yuji's enraged timbre; clean audio, extra 0.17s over 1.20s is natural tail (no speedup needed)."
+   }
+  ],
+  "pick": 3,
+  "why": "Take 3 conveys the clearest low, clenched-teeth trembling rage building into 返せッ！ while staying within 0.17s of the 1.20s window via natural vocal decay."
+ },
+ "y08": {
+  "id": "y08",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "返せッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Immediate, explosive, rough shout matching ref_yuji; clean without distortion, and at 0.88s vs 0.73s the extra 0.15s is just natural tail (no speedup needed)."
+   },
+   {
+    "n": 2,
+    "heard": "返せーッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Raw, tearing, intensely rough scream, but sustains the final vowel much longer (1.17s vs 0.73s window), so it would need noticeable speedup or cutting off the sustain."
+   },
+   {
+    "n": 3,
+    "heard": "（短い吸気）返せッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Explosive rough shout preceded by a sharp intake gasp; clean audio, 0.93s vs 0.73s is mostly the pre-breath and short tail (no speedup needed if breath overlaps/trims)."
+   }
+  ],
+  "pick": 1,
+  "why": "Take 1 hits instantaneously with a crisp, explosive rough bark that chains cleanly off y07 and fits the 0.73s window with just a short natural tail."
+ },
+ "y09": {
+  "id": "y09",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "（荒い息遣い）ナナミン……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Convincing ragged gasps before the name breaks painfully in the throat; clean audio, but at 2.94s vs 2.00s runs nearly a second over due to extended lead-in breaths (must trim early gasps or speed up)."
+   },
+   {
+    "n": 2,
+    "heard": "（荒い息）ナナミン……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Ragged gasp straight into ナナミン…… genuinely breaking in the throat; devastating, clean, and lands natively at 1.96s inside the 2.00s window with no speedup or trimming needed."
+   },
+   {
+    "n": 3,
+    "heard": "（荒い息・嗚咽）ナナミン……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Raw ragged gasping into a strained, tearful ナナミン……; clean and emotional, but 2.94s vs 2.00s needs trimming of the early breaths or speedup."
+   }
+  ],
+  "pick": 2,
+  "why": "Take 2 nails both the ragged breath and the throat-breaking delivery of ナナミン…… while fitting the 2.00s window natively at 1.96s without cutting breaths or speeding up."
+ },
+ "y10": {
+  "id": "y10",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "（小さな嗚咽）なんで……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Tiny, fragile, quivering sob with voice cracking, closely matching ref_yuji's crying tone; clean, extra 0.20s over 1.05s is natural breath/tail (no speedup needed)."
+   },
+   {
+    "n": 2,
+    "heard": "（しゃくり上げ）なんで……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Tiny, unmistakable hitching sob directly into a delicate cracking なんで……; clean, extra 0.21s over 1.05s is natural sob/breath/tail (no speedup needed)."
+   },
+   {
+    "n": 3,
+    "heard": "（息・嗚咽）なんで……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Soft sobbing なんで…… with slightly fuller chest tone and less fragile crack than Takes 1 and 2; clean, extra 0.17s over 1.05s is natural breath/tail."
+   }
+  ],
+  "pick": 2,
+  "why": "Take 2 delivers the most poignant hitching sob, tiny vulnerable volume, and genuine voice crack while needing no speedup (only 0.21s of natural sob/tail over the 1.05s window)."
+ },
+ "y11": {
+  "id": "y11",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "うああああああッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Opens with a choked sobbing gasp into a raw, chest-torn grief scream that breaks vulnerably mid-cry; matches ref_yuji crying timbre closely. Clean capture; extra length over 1.80s is mostly the inhale and soft fade tail, so a light head/tail trim suffices without speedup."
+   },
+   {
+    "n": 2,
+    "heard": "うああああああッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 8,
+    "note": "Sharp sobbing inhale into a fierce, raspy grief scream with strong voice break near the end; very faithful to ref_yuji. Slight peak harshness/grit on the loudest part; extra length over 1.80s is inhale/tail and can be trimmed without speedup."
+   },
+   {
+    "n": 3,
+    "heard": "うあああああああああッ！",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 8,
+    "clean": 8,
+    "note": "Choked sob into a very long drawn-out wail that thins slightly before breaking into rasp. At 3.10s for a 1.80s window, the scream body itself is far too long and would require heavy speedup or an unnatural mid-scream cut."
+   }
+  ],
+  "pick": 1,
+  "why": "Best balance of genuine grief-stricken voice break, faithful Yuji timbre, clean recording without peak harshness, and natural fit via minor head/tail trim."
+ },
+ "y12": {
+  "id": "y12",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "まだ……立てる。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Pained exhale into a quiet 'mada' and firmer 'tateru'; exact ref_yuji voice and very clean, though 'tateru' is slightly less gritted than take 2. Extra duration over 1.70s is breath/pause; tightening the pause avoids speedup."
+   },
+   {
+    "n": 2,
+    "heard": "まだ……立てる。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Heavy exhausted breath, strained shaky 'mada', exertion grunt, then a determined gritted-teeth 'tateru' that truly sounds like pushing off the ground. Matches ref_yuji cleanly; extra time over 1.70s is breath/mid-pause, so tightening the pause (or slight ~1.1x speedup if kept intact) fits 1.70s."
+   },
+   {
+    "n": 3,
+    "heard": "まだ……立てる。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Breathless, ragged 'mada' followed by a sharp exertion breath and gravelly 'tateru'; very physical and authentic Yuji, clean audio. At 2.07s the excess over 1.70s is breath/pause and trims cleanly without speedup."
+   }
+  ],
+  "pick": 2,
+  "why": "Nails the exhausted push-up physicality and gritted-teeth weight on '立てる' with spot-on Yuji timbre and clean delivery."
+ },
+ "y13": {
+  "id": "y13",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "行くぞ。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Low, steady, locked-in resolve with natural pacing and unmistakable lower-register Yuji timbre. Clean capture; fits natively inside the 0.55s window at 0.50s with no speedup needed."
+   },
+   {
+    "n": 2,
+    "heard": "行くぞ。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Firm and resolved, matches ref_yuji cleanly, slightly brighter/punchier and a touch less low than take 1. Fits natively at 0.52s."
+   },
+   {
+    "n": 3,
+    "heard": "行くぞ。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Low and steady, faithful to ref_yuji and clean, with a slightly heavier/stiffer attack on 'i'. Fits natively at 0.53s."
+   }
+  ],
+  "pick": 1,
+  "why": "Best low, calm, resolved delivery with the most natural cadence and crisp 0.50s fit."
+ },
+ "y14": {
+  "id": "y14",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "おおおああッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Gravelly sprinting roar starting on 'oo' and opening naturally into 'aa' at the burst; matches ref_yuji battle grit cleanly. At 1.34s vs 1.05s, trimming the brief pre-breath/tail plus a very mild ~1.1x speedup fits strictly."
+   },
+   {
+    "n": 2,
+    "heard": "おおおおああッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Rough, guttural onset holding the 'oo' vowel longer before surging explosively forward; very visceral sprinting momentum and faithful Yuji roar. Clean capture; trim lead/tail or apply mild ~1.15x speedup if strictly bounded to 1.05s."
+   },
+   {
+    "n": 3,
+    "heard": "おおああッ！",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 8,
+    "clean": 8,
+    "note": "Rough and throaty, but ends with a sharp choked glottal cutoff that feels more like straining or bracing than sprinting forward. Mild ~1.1x speedup needed if strictly cut to 1.05s."
+   }
+  ],
+  "pick": 2,
+  "why": "Most rough, surging sprinting battle roar that stays truest to the 'おおおおッ！' vowel before exploding cleanly."
+ },
+ "y15": {
+  "id": "y15",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "これで、終わりだ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Fierce, hoarse, punchy attack with crisp bite on 'owari da!' and exact Yuji shout timbre. Clean capture, tightest of the three at 1.35s, but the spoken phrase itself exceeds 0.95s so it must be sped up (~1.25x-1.3x) to fit the window."
+   },
+   {
+    "n": 2,
+    "heard": "これで、終わりだ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Very fierce and slightly hoarser on 'owari da!', accurate ref_yuji voice and clean, but has a slightly wider comma break at 1.42s and must be sped up (~1.35x) to fit 0.95s."
+   },
+   {
+    "n": 3,
+    "heard": "これで、終わりだ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Fierce and gravelly, matches ref_yuji cleanly, but heavier/slower phrasing with a longer 'da' sustain; at 1.41s it must be sped up (~1.35x) and feels less nimble than 'fast'."
+   }
+  ],
+  "pick": 1,
+  "why": "Sharpest, fastest fierce-and-hoarse delivery and shortest raw duration (1.35s), requiring the least speedup to fit the 0.95s window."
+ },
+ "y16": {
+  "id": "y16",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "うおおおおああッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Strong rising all-out battle roar with authentic throat tear at the top; matches ref_yuji max-effort scream cleanly. At 1.81s vs 1.38s, trim lead-in/decay tail or lightly speed up (~1.15x) if strictly bounded."
+   },
+   {
+    "n": 2,
+    "heard": "うおおおおああッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 10,
+    "clean": 9,
+    "note": "Ferocious, climbing all-out climax roar where the voice genuinely shreds and tears at peak without losing energy; exact ref_yuji timbre and clean capture (only organic vocal grit). Shortest at 1.79s; trim ends or lightly speed up (~1.15x) to hit 1.38s."
+   },
+   {
+    "n": 3,
+    "heard": "うおおおおああッ！",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Solid rising battle shout matching ref_yuji cleanly, though slightly flatter peak and less raw voice tearing than take 2. At 1.81s, needs end-trim or light ~1.15x speedup."
+   }
+  ],
+  "pick": 2,
+  "why": "Most electrifying rising arc and genuine voice-tearing climax, cleanest vocal grit, and tightest length of the three."
+ },
+ "y17": {
+  "id": "y17",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "終わった……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Fragile, breathy, quiet tearful whisper matching ref_yuji's crying tone; very clean. At 1.45s vs 1.35s, the extra 0.10s is purely a soft exhale tail so no speedup is needed."
+   },
+   {
+    "n": 2,
+    "heard": "終わった……",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Out-of-breath, quietly sobbing, barely voiced yet clearly intelligible, matching ref_yuji closely. Very clean, zero artifacts, and fits natively inside the 1.35s window at 1.24s without any edit."
+   },
+   {
+    "n": 3,
+    "heard": "終わった……",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 8,
+    "clean": 9,
+    "note": "Very soft, trembling whispered crying, though the opening 'o' is slightly swallowed/thin making timbre slightly less anchored. Clean; extra 0.13s over 1.35s is breath lead/tail, no speedup needed."
+   }
+  ],
+  "pick": 2,
+  "why": "Nails the fragile, out-of-breath barely-voiced quiet cry while remaining clearly intelligible and fitting the 1.35s window natively at 1.24s."
+ },
+ "y18": {
+  "id": "y18",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "うん……帰ろう。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Soft tearful 'un' into a gentle, warm, smiling 'kaerou'; genuinely sounds like a tearful smile and matches ref_yuji closely. Clean audio; at 1.51s vs 1.20s, the excess is the mid-pause and soft tail, so tightening the pause ~0.25s avoids speedup."
+   },
+   {
+    "n": 2,
+    "heard": "うん……帰ろう。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 8,
+    "clean": 9,
+    "note": "Warm and emotional with ref_yuji timbre, slightly brighter/more upbeat on 'kaerou' and slightly less fragile than take 1. Clean; at 1.57s vs 1.20s, tighten the mid-pause or apply slight ~1.15x speedup."
+   },
+   {
+    "n": 3,
+    "heard": "うん……帰ろう。",
+    "words_ok": true,
+    "same_voice": 9,
+    "acting": 9,
+    "clean": 9,
+    "note": "Tender, tearful warm delivery closely matching ref_yuji and very clean; slightly longer pause and softer tail at 1.58s, requiring a slightly bigger pause trim than take 1."
+   }
+  ],
+  "pick": 1,
+  "why": "Most heartfelt tearful smile with warm Yuji timbre and the tightest timing (1.51s), needing only a light mid-pause trim to sit in the 1.20s window."
+ },
+ "y19": {
+  "id": "y19",
+  "takes": [
+   {
+    "n": 1,
+    "heard": "また、明日",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 9,
+    "clean": 9,
+    "note": "All words present and clearly spoken with a gentle drowsy pause. Matches ref_yuji's youthful male timbre in a soft, quiet register. Warm, genuinely sleepy, relaxed half-asleep delivery with natural soft breath and clean tail; no noise, music, artefacts, or cut-off. No speedup needed."
+   },
+   {
+    "n": 2,
+    "heard": "また、明日",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 6,
+    "clean": 9,
+    "note": "All words present and clearly spoken. Matches ref_yuji's youthful voice and husky texture, and recording is clean with no noise or artefacts, but the breathy delivery feels slightly tense/melancholic rather than peacefully half-asleep in warm grass. No speedup needed."
+   },
+   {
+    "n": 3,
+    "heard": "また、明日",
+    "words_ok": true,
+    "same_voice": 8,
+    "acting": 5,
+    "clean": 9,
+    "note": "All words present and clearly spoken. Matches ref_yuji's youthful voice and recording is clean with no noise, artefacts, or cut-off, but pacing is brisker and delivery has a slightly strained/anxious undertone rather than warm sleepiness. No speedup needed."
+   }
+  ],
+  "pick": 1,
+  "why": "Take 1 is the only take that truly nails the warm, peaceful, half-asleep-in-grass direction while keeping both 「また」 and 「明日」 clearly spoken, with a natural soft breath/tail, clean audio, and faithful Yuji voice timbre. Takes 2 and 3 have correct words and clean audio but carry slight tension/melancholy (take 2) or hurried anxiety (take 3) rather than relaxed drowsiness."
+ }
+}

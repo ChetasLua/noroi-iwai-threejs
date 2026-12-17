@@ -1,0 +1,410 @@
+{
+  "scenes": [
+    {
+      "t0": 27.45,
+      "t1": 30.0,
+      "who": "Yuji",
+      "what_happens": "Yuji stands in the rainy neon Shibuya street surrounded by floating cursed eyes, speaks in close-up, then his watery amber eyes widen sharply.",
+      "emotion": "unease, shock, growing dread",
+      "music": "Tense 160 BPM build with pulsing low synth bass eighths, tremolando dark strings, and a muted heartbeat kick rising toward the cut (intensity 5).",
+      "ambience": "Steady night rain on Shibuya asphalt, distant city traffic hush, faint neon sign hum, eerie low supernatural air pressure.",
+      "dialogue_fit": "Yuji on-screen (27.57-29.42 s, max open 0.50); fits 6-9 syllables expressing stunned realization or an urgent question about the cursed eyes surrounding him."
+    },
+    {
+      "t0": 30.0,
+      "t1": 31.25,
+      "who": "Nobara",
+      "what_happens": "Nobara glares intensely forward in the rainy Shibuya street as umbrella-carrying pedestrians pass behind her.",
+      "emotion": "fierce focus, grit, combat readiness",
+      "music": "Taut rhythmic drive adding crisp hi-hat ticks, staccato cellos, and muted overdriven guitar chugs on the 160 BPM grid (intensity 6).",
+      "ambience": "Steady rain pattering on pavement and distant nylon umbrellas, wet Shibuya street wash.",
+      "dialogue_fit": "Nobara on-screen (31.05-31.17 s, max open 0.20); fits 1 brief clipped syllable or sharp scoff/breath showing defiance before engaging."
+    },
+    {
+      "t0": 31.25,
+      "t1": 33.0,
+      "who": "Megumi",
+      "what_happens": "Megumi lowers his brow and glares upward in the rain, his eyes glowing faintly cyan as he quietly invokes his summon.",
+      "emotion": "cold concentration, resolve",
+      "music": "Dark low brass swell over driving sub-bass pulse and a tight synth/string riser building straight into the bar drop at 33.0 s (intensity 7).",
+      "ambience": "Steady Shibuya night rain on wet pavement and distant pedestrian rain patter.",
+      "dialogue_fit": "Megumi on-screen (32.13-32.48 s, max open 0.14); fits 1-3 quiet, low-aperture syllables to calmly summon Divine Dog."
+    },
+    {
+      "t0": 33.0,
+      "t1": 36.0,
+      "who": "Divine Dog (wolf shikigami)",
+      "what_happens": "Megumi's large dark wolf shikigami crouches in the rain-soaked intersection, bares its fangs snarling, and lunges straight toward camera.",
+      "emotion": "ferocity, predatory threat",
+      "music": "Heavy 160 BPM anime rock drop with pounding drums, distorted bass guitar, slashing brass stabs, and frantic string ostinato (intensity 8).",
+      "ambience": "Heavy night rain splashing across the open wet Shibuya intersection.",
+      "dialogue_fit": "none"
+    },
+    {
+      "t0": 36.0,
+      "t1": 38.0,
+      "who": "Divine Dog, Sukuna",
+      "what_happens": "Divine Dog sprints across the flooded Shibuya crosswalk and leaps jaws-first at Sukuna, who whips both tattooed forearms up into a tight guard.",
+      "emotion": "explosive aggression, high-stakes clash",
+      "music": "Full-speed 160 BPM punk/rock drums, crunchy palm-muted electric guitars, and sharp brass hits accenting the leap and block (intensity 8).",
+      "ambience": "Heavy rain on the wide crosswalk asphalt and distant rainy urban echo.",
+      "dialogue_fit": "none"
+    },
+    {
+      "t0": 38.0,
+      "t1": 39.0,
+      "who": "Nobara",
+      "what_happens": "Nobara snaps her arm forward in the rainy Shibuya street, pointing as a glowing cyan cursed-energy streak shoots off to the right.",
+      "emotion": "sharp precision, aggressive follow-up",
+      "music": "Punchy drum fill with piercing high electric guitar/synth lead flourish launching into the next 2-bar section at 39.0 s (intensity 8).",
+      "ambience": "Steady night rain on Shibuya street.",
+      "dialogue_fit": "Nobara on-screen (38.30-38.40 s, max open 0.16); fits 1 crisp shouted syllable or attack kiai timed with her finger flick."
+    },
+    {
+      "t0": 39.0,
+      "t1": 45.0,
+      "who": "Yuji, Sukuna",
+      "what_happens": "In a burning, ember-filled crimson ruin with shallow puddles, Yuji shouts, then trades rapid close-quarters punches and blocks with Sukuna before landing a heavy right cross to Sukuna's jaw.",
+      "emotion": "furious determination, visceral combat intensity",
+      "music": "Relentless peak 160 BPM battle score with double-kick rock drums, aggressive distorted guitars, slapping bass, and forceful orchestral brass tracking every strike (intensity 9).",
+      "ambience": "Roaring distant fire crackle, hot wind rushing through ruined concrete rubble, drifting embers, shallow pooled water in a cavernous shattered street.",
+      "dialogue_fit": "Yuji on-screen (39.00-39.58 s, max open 0.49); fits 2-3 fierce shouted syllables (a battle cry or calling out Sukuna) as the fight erupts."
+    },
+    {
+      "t0": 45.0,
+      "t1": 48.0,
+      "who": "Yuji, Sukuna",
+      "what_happens": "Yuji speaks defiantly in close-up, smirks as crimson cursed-energy sparks curl around his raised fists, and blasts Sukuna flying backward across the flooded ruins.",
+      "emotion": "defiant triumph, surging power",
+      "music": "Half-time pullback with palm-muted guitars and rising snare roll under Yuji's speech (intensity 7), detonating into a massive full-band brass and sub-bass crash at 47.3 s (intensity 10).",
+      "ambience": "Crackling embers, low burning rubble rumble, hot swirling ash wind across the flooded ruins.",
+      "dialogue_fit": "Yuji on-screen (45.00-46.98 s, max open 0.58); fits 6-10 emphatic, defiant syllables declaring his resolve or taunting Sukuna right before unleashing the knockback strike."
+    },
+    {
+      "t0": 48.0,
+      "t1": 51.0,
+      "who": "Gojo",
+      "what_happens": "Back on the rainy Shibuya street, Gojo smiles confidently while floating glowing Red and Blue energy spheres over his palms, then merges them into a violently swirling violet Hollow Purple orb.",
+      "emotion": "effortless confidence, overwhelming power",
+      "music": "Slick, commanding shift with tight 160 BPM trap-orchestral groove, deep gliding synth bass, and shimmering strings surging into a towering choir-and-brass crescendo as Hollow Purple forms (intensity 7 rising to 9).",
+      "ambience": "Steady Shibuya night rain partially drowned out by rising atmospheric pressure around Gojo.",
+      "dialogue_fit": "Gojo on-screen (48.42-49.55 s, max open 0.21); fits 4-6 calm, smug syllables naming Red and Blue or announcing the fusion into Hollow Purple."
+    },
+    {
+      "t0": 51.0,
+      "t1": 54.0,
+      "who": "Gojo",
+      "what_happens": "An extreme close-up of Gojo's glowing crystalline Six Eyes pulls back to reveal him floating weightlessly in a cosmic void before a massive glowing black hole while forming his crossed-finger hand sign.",
+      "emotion": "transcendent awe, eerie cosmic serenity",
+      "music": "Abrupt rhythmic drop-out into weightless ambient expanse: ethereal high choir pads, sustained violin harmonics, crystalline celesta shimmer, and a vast sub-bass drone (intensity 4).",
+      "ambience": "Deep vacuum-like cosmic stillness with a subtle shimmering spatial resonance.",
+      "dialogue_fit": "Gojo off-screen/voiceover only (no on-screen mouth open); could fit a calm 4-8 syllable domain invocation echoed across the void, or none."
+    },
+    {
+      "t0": 54.0,
+      "t1": 57.0,
+      "who": "Gojo, Prison Realm",
+      "what_happens": "Back in rainy Shibuya, the multi-eyed Prison Realm cube hovers before a shocked Gojo, unfolds into eye-studded plates and crimson tendrils around his head, and slams sealed onto the wet crosswalk radiating red energy streaks.",
+      "emotion": "sudden horror, shock, claustrophobic entrapment",
+      "music": "Violent dissonance interruption with screeching brass clusters, erratic pounding taiko hits, and detuned alarm synths collapsing into a dead-stop heavy sub-boom at 56.3 s (intensity 8 spiking to 10 then cutting out).",
+      "ambience": "Cold rainy Shibuya street abruptly intruding back in, wet asphalt rain patter.",
+      "dialogue_fit": "Gojo on-screen (54.60-55.92 s, max open 0.53: fits 4-6 shocked syllables of sudden disbelief; 55.95-56.28 s, max open 0.93: fits 1-2 wide-open panicked/strained syllables as tendrils close in) and off-screen/muffled inside the sealed cube (56.53-56.98 s, max open 0.44: fits 1-2 cut-off muffled syllables from inside Prison Realm)."
+    }
+  ],
+  "events": [
+    {
+      "t": 27.5,
+      "dur": 2.4,
+      "sound": "Low eerie supernatural hum with subtle wet leathery air-flutter of cursed objects hovering in rain",
+      "on_screen": "Dark cursed eyes with glowing red-orange irises floating in midair around Yuji",
+      "importance": 2
+    },
+    {
+      "t": 27.55,
+      "dur": 0.4,
+      "sound": "Damp heavy wool-cotton jacket and red scarf rustle",
+      "on_screen": "Yuji shifting his shoulders and lifting his head in the rain",
+      "importance": 1
+    },
+    {
+      "t": 28.5,
+      "dur": 0.5,
+      "sound": "Soft ghostly midair whoosh passing behind the camera",
+      "on_screen": "Floating cursed eyes drifting across the blurred background behind Yuji's face",
+      "importance": 1
+    },
+    {
+      "t": 29.45,
+      "dur": 0.45,
+      "sound": "Tight psychological low-end swell with subtle wet blink and sharp inhaled breath",
+      "on_screen": "Extreme close-up of Yuji's watery amber eyes widening sharply",
+      "importance": 2
+    },
+    {
+      "t": 30.45,
+      "dur": 0.4,
+      "sound": "Crisp damp uniform collar fabric shift",
+      "on_screen": "Nobara squaring her stance and glaring forward in the rain",
+      "importance": 1
+    },
+    {
+      "t": 30.5,
+      "dur": 1.2,
+      "sound": "Distant light shoe steps on wet asphalt and soft rain patter on nylon umbrellas",
+      "on_screen": "Background pedestrians walking with umbrellas across the rainy Shibuya street",
+      "importance": 1
+    },
+    {
+      "t": 31.45,
+      "dur": 0.35,
+      "sound": "Subtle heavy dark cotton collar and shoulder cloth rustle",
+      "on_screen": "Megumi tilting his head slightly downward while locking eyes ahead",
+      "importance": 1
+    },
+    {
+      "t": 32.45,
+      "dur": 0.55,
+      "sound": "Low resonant crystalline-shadow cursed energy hum rising gently",
+      "on_screen": "Megumi's eyes glowing faintly cyan in close-up as he summons",
+      "importance": 2
+    },
+    {
+      "t": 33.1,
+      "dur": 0.4,
+      "sound": "Heavy four-pawed animal weight planting in shallow puddles with wet asphalt splash",
+      "on_screen": "Divine Dog braced on the rain-soaked Shibuya intersection",
+      "importance": 2
+    },
+    {
+      "t": 33.45,
+      "dur": 0.95,
+      "sound": "Deep guttural large-wolf growl and wet snarl layered with faint dark shikigami resonance",
+      "on_screen": "Divine Dog baring its fangs and snarling to the right in the rain",
+      "importance": 3
+    },
+    {
+      "t": 34.45,
+      "dur": 0.85,
+      "sound": "Escalating throaty wolf roar-snarl with wet claw scrape on slick wet pavement",
+      "on_screen": "Divine Dog pivoting its head with jaws gaping wide and saliva/rain glistening",
+      "importance": 3
+    },
+    {
+      "t": 35.3,
+      "dur": 0.7,
+      "sound": "Ferocious full-throated charging wolf snarl-bark with heavy splashing paw strides and rush of wet fur wind",
+      "on_screen": "Divine Dog lunging straight toward camera with mouth wide open",
+      "importance": 3
+    },
+    {
+      "t": 36.2,
+      "dur": 0.8,
+      "sound": "Rapid heavy bounding paw splashes spraying shallow water across wet crosswalk asphalt",
+      "on_screen": "Divine Dog sprinting from left across the Shibuya crosswalk toward Sukuna",
+      "importance": 2
+    },
+    {
+      "t": 37.1,
+      "dur": 0.35,
+      "sound": "Explosive wet takeoff splash and heavy furry body whoosh through rainy air",
+      "on_screen": "Divine Dog launching airborne toward Sukuna",
+      "importance": 2
+    },
+    {
+      "t": 37.45,
+      "dur": 0.45,
+      "sound": "Hard snapping wolf jaws and close snarl meeting the sharp bare-skin-and-cloth snap of raised forearms plus wet foot scuff on asphalt",
+      "on_screen": "Divine Dog lunging jaws-open as Sukuna whips his tattooed forearms up into a defensive guard",
+      "importance": 3
+    },
+    {
+      "t": 38.25,
+      "dur": 0.25,
+      "sound": "Crisp heavy uniform sleeve whip",
+      "on_screen": "Nobara snapping her right arm forward to point",
+      "importance": 1
+    },
+    {
+      "t": 38.45,
+      "dur": 0.55,
+      "sound": "Bright metallic-crackling cyan cursed energy launch whoosh with high resonant zing",
+      "on_screen": "Glowing blue-cyan wispy energy streak firing off past Nobara's outstretched pointing hand",
+      "importance": 3
+    },
+    {
+      "t": 39.0,
+      "dur": 0.6,
+      "sound": "Hard hot-air wind rush and snapping ember burst on scene transition",
+      "on_screen": "Speed lines and glowing orange embers streaking past Yuji's face in the ruined crimson battlefield",
+      "importance": 2
+    },
+    {
+      "t": 40.3,
+      "dur": 0.2,
+      "sound": "Fast dense fist-and-sleeve air whoosh",
+      "on_screen": "Yuji driving a straight right punch toward Sukuna",
+      "importance": 2
+    },
+    {
+      "t": 40.45,
+      "dur": 0.3,
+      "sound": "Solid heavy flesh-and-bone forearm block thud paired with wet rubber-sole puddle ripple splash",
+      "on_screen": "Yuji's right fist colliding with Sukuna's raised left forearm as water rings spread around Yuji's red sneakers",
+      "importance": 3
+    },
+    {
+      "t": 41.4,
+      "dur": 0.45,
+      "sound": "Quick shuffling wet sneaker and bare-foot splashes in shallow puddles with tight cloth friction",
+      "on_screen": "Yuji and Sukuna resetting guards and trading tight footwork in the flooded ruined street",
+      "importance": 2
+    },
+    {
+      "t": 42.45,
+      "dur": 0.45,
+      "sound": "Sharp twin shallow-water stomps and gritty wet splashes",
+      "on_screen": "Prominent white water-splash rings erupting around both Yuji's red shoes and Sukuna's feet as they drive forward",
+      "importance": 2
+    },
+    {
+      "t": 43.35,
+      "dur": 0.15,
+      "sound": "Sharp whip-fast punch air cut",
+      "on_screen": "Yuji swinging a heavy right cross into Sukuna",
+      "importance": 2
+    },
+    {
+      "t": 43.45,
+      "dur": 0.4,
+      "sound": "Visceral heavy bare-knuckle jaw impact crack with deep sub-bass body punch weight and wet foot slide",
+      "on_screen": "Yuji's right fist landing cleanly on Sukuna's face, snapping Sukuna's head back",
+      "importance": 3
+    },
+    {
+      "t": 44.45,
+      "dur": 0.4,
+      "sound": "Wet sneaker pivot splash and snappy heavy uniform cloth rustle",
+      "on_screen": "Yuji dropping into a coiled low guard crouch while Sukuna steps back in amid smoke",
+      "importance": 2
+    },
+    {
+      "t": 45.05,
+      "dur": 0.3,
+      "sound": "Subtle heavy cotton hoodie collar rustle",
+      "on_screen": "Yuji leaning slightly forward speaking intensely in close-up",
+      "importance": 1
+    },
+    {
+      "t": 46.4,
+      "dur": 0.6,
+      "sound": "Sharp electric crimson cursed-energy spark crackle and condensed power hum with clenched-cloth tension",
+      "on_screen": "Glowing red-pink energy wisps crackling around Yuji's raised clenched fists and red collar as he smirks",
+      "importance": 3
+    },
+    {
+      "t": 47.3,
+      "dur": 0.5,
+      "sound": "Massive shockwave strike boom with violent crimson cursed-energy discharge crack",
+      "on_screen": "Yuji's follow-through blast launching Sukuna backward with a bright crimson streak trailing off Sukuna's leg and torso",
+      "importance": 3
+    },
+    {
+      "t": 47.55,
+      "dur": 0.45,
+      "sound": "Heavy airborne body whoosh and wide wet water-spray wake",
+      "on_screen": "Sukuna reeling backward airborne with arms flung wide across the flooded ruined arena",
+      "importance": 2
+    },
+    {
+      "t": 48.1,
+      "dur": 1.8,
+      "sound": "Dual contrasting supernatural energy drones: tight high-pressure crackling hum on right paired with a deep swirling gravitational vacuum hum on left",
+      "on_screen": "Glowing Red sphere hovering over Gojo's right palm and swirling dark-core Blue sphere hovering over his left palm",
+      "importance": 3
+    },
+    {
+      "t": 49.45,
+      "dur": 0.55,
+      "sound": "Rising harmonic electromagnetic tension swell and subtle crisp uniform sleeve shift",
+      "on_screen": "Gojo lifting and holding the glowing Red and Blue spheres wide before converging them",
+      "importance": 2
+    },
+    {
+      "t": 50.25,
+      "dur": 0.75,
+      "sound": "Deep sub-bass fusion surge erupting into a roaring violet plasma vortex crackle and radiant high-frequency hum",
+      "on_screen": "Gojo bringing both hands together as Red and Blue merge into a massive swirling glowing magenta-purple orb",
+      "importance": 3
+    },
+    {
+      "t": 51.0,
+      "dur": 0.9,
+      "sound": "Sudden vacuum silence cutoff whoosh dissolving into a pure crystalline glassy shimmer",
+      "on_screen": "Extreme close-up of Gojo's glowing icy-blue Six Eyes against deep black cosmic space",
+      "importance": 3
+    },
+    {
+      "t": 52.35,
+      "dur": 0.25,
+      "sound": "Crisp quiet finger-crossing brush and light uniform sleeve shift in silence",
+      "on_screen": "Gojo raising his right hand into the crossed-finger Domain Expansion gesture",
+      "importance": 2
+    },
+    {
+      "t": 52.45,
+      "dur": 1.55,
+      "sound": "Colossal deep cosmic gravity rumble and shimmering ethereal accretion-disk drone",
+      "on_screen": "Massive luminous blue-ringed black hole swirling behind Gojo as he floats in the void",
+      "importance": 3
+    },
+    {
+      "t": 53.45,
+      "dur": 0.55,
+      "sound": "Expansive weightless sub-harmonic void swell",
+      "on_screen": "Camera pulling back wide on Gojo suspended beside the vast black hole",
+      "importance": 2
+    },
+    {
+      "t": 54.1,
+      "dur": 0.5,
+      "sound": "Abrupt reality-snap thud and dense weathered stone-iron floating clack",
+      "on_screen": "Multi-eyed dark metallic-stone Prison Realm cube appearing right in front of Gojo in the rainy street",
+      "importance": 3
+    },
+    {
+      "t": 54.5,
+      "dur": 0.85,
+      "sound": "Unsettling wet organic eye-swivel squelch and low cursed-artifact metallic groan",
+      "on_screen": "Large orange-amber eyes embedded in the hovering Prison Realm cube staring at Gojo",
+      "importance": 2
+    },
+    {
+      "t": 55.2,
+      "dur": 0.6,
+      "sound": "Heavy mechanical-stone unfolding clack blended with wet tearing organic stretch",
+      "on_screen": "Prison Realm cube split open into massive eye-covered plates flanking both sides of Gojo's head",
+      "importance": 3
+    },
+    {
+      "t": 55.45,
+      "dur": 0.85,
+      "sound": "Wet slithering fleshy tendril whip and taut visceral binding constriction",
+      "on_screen": "Thick crimson fleshy tendrils writhing and wrapping around behind Gojo's neck and head",
+      "importance": 3
+    },
+    {
+      "t": 56.3,
+      "dur": 0.35,
+      "sound": "Heavy solid stone-and-iron cube slamming down onto wet asphalt with sharp puddle splash",
+      "on_screen": "Sealed glowing-red Prison Realm cube landing heavily on the rainy Shibuya crosswalk",
+      "importance": 3
+    },
+    {
+      "t": 56.45,
+      "dur": 0.55,
+      "sound": "Sharp high-voltage crimson sealing-pulse snap and reverberating metallic lock resonance",
+      "on_screen": "Sharp red energy shockwave streaks bursting radially outward from the sealed Prison Realm cube",
+      "importance": 3
+    }
+  ]
+}

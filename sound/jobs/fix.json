@@ -1,0 +1,56 @@
+[
+ {
+  "out": "gen/voice/lines/s05_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: solemn, terrible, low, 1.2 seconds in total. Line: 「さあ、ひれふせ。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s05_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: solemn, terrible, low, 1.2 seconds in total. Line: 「さあ、ひれふせ。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s05_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: solemn, terrible, low, 1.2 seconds in total. Line: 「さあ、ひれふせ。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y12_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: exhausted, pushing up off the ground, gritted teeth, 1.6 seconds in total. Line: 「まだ……たてる。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y12_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: exhausted, pushing up off the ground, gritted teeth, 1.6 seconds in total. Line: 「まだ……たてる。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y12_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: exhausted, pushing up off the ground, gritted teeth, 1.6 seconds in total. Line: 「まだ……たてる。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ }
+]

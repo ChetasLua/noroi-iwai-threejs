@@ -1,0 +1,3 @@
+You are a Japanese music director. In the current folder is score.mp3, a 48-second Japanese anime rock song at 160 BPM. Open it with your file viewing tool and LISTEN to all of it twice. Do not run commands, do not write files.
+Intended lyric: 呪いをほどいて 祝いに変えて / 君の名前を 呼ぶよ / 朝が来るまで もう一度 / 君の手が あたたかい / ただいま おかえり / また明日
+Return ONLY JSON: {"lines":[{"t0":s,"t1":s,"heard":"exact words sung"}],"sections":[{"t0":s,"t1":s,"what":"..","energy":0-10}],"diction":0-10,"singer":0-10,"production":0-10,"emotion":0-10,"note":".."}

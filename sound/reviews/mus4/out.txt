@@ -1,0 +1,148 @@
+{
+  "sections": [
+    {
+      "t0": 0.0,
+      "t1": 6.0,
+      "instruments": "cinematic taiko/sub-bass boom, metallic reverb tail, reverse cymbal swell",
+      "mood": "dramatic, suspenseful, anticipatory",
+      "energy": 2,
+      "quality": 7,
+      "note": "Heavy cinematic boom at 0.0 s decays into near-silence from 2.6 s to 5.4 s before a crisp reverse riser at 5.4-6.0 s launches the track."
+    },
+    {
+      "t0": 6.0,
+      "t1": 30.0,
+      "instruments": "bright staccato piano, strummed acoustic guitar, handclaps, shaker, electric bass, light pop-rock drums",
+      "mood": "bright, energetic, optimistic, adventurous",
+      "energy": 7,
+      "quality": 7,
+      "note": "Catchy syncopated main theme enters sharply at 6.0 s; groove feels slightly looped and mechanical across all 16 bars with minimal melodic variation before cutting off at 30.0 s."
+    },
+    {
+      "t0": 30.0,
+      "t1": 33.0,
+      "instruments": "cinematic bass drum/taiko impact, sub-bass tail, cymbal/synth riser",
+      "mood": "tense, transitional, dramatic pause",
+      "energy": 3,
+      "quality": 7,
+      "note": "Abrupt stop into a deep impact at 30.0 s echoing the intro hit, followed by a tight swell at 32.0-33.0 s."
+    },
+    {
+      "t0": 33.0,
+      "t1": 45.0,
+      "instruments": "distorted electric guitars, orchestral violins/strings, full rock drum kit, bass guitar, piano, handclaps",
+      "mood": "heroic, exhilarating, driving",
+      "energy": 9,
+      "quality": 8,
+      "note": "Strong anime-opening style payoff at 33.0 s as distorted guitars and strings restate the main theme at full band intensity."
+    },
+    {
+      "t0": 45.0,
+      "t1": 57.0,
+      "instruments": "soaring high-register orchestral strings, distorted electric guitars, crashing rock drums, bass, piano",
+      "mood": "triumphant, soaring, urgent",
+      "energy": 9,
+      "quality": 8,
+      "note": "High violins lift the melody an octave at 45.0 s for a strong emotional peak; mild bus-compression pumping appears in the densest peaks around 51.0-56.4 s."
+    },
+    {
+      "t0": 57.0,
+      "t1": 69.0,
+      "instruments": "bright acoustic piano, light muted bass pulse, subtle ticking percussion",
+      "mood": "reflective, airy, hopeful, restrained",
+      "energy": 4,
+      "quality": 8,
+      "note": "Clean dynamic drop-out at 57.0 s strips the track back to a crisp rhythmic piano motif, providing well-earned breathing room."
+    },
+    {
+      "t0": 69.0,
+      "t1": 80.0,
+      "instruments": "piano, cinematic stomping drums/toms, handclaps, swelling orchestral strings, brass, snare rolls",
+      "mood": "building, urgent, cinematic, expectant",
+      "energy": 7,
+      "quality": 8,
+      "note": "Driving toms and strings enter at 69.0 s and accelerate into an intense snare and orchestral crescendo from 75.0 s to 80.0 s."
+    },
+    {
+      "t0": 80.0,
+      "t1": 81.2,
+      "instruments": "synthetic glitch arpeggio, electronic bleep/stutter FX",
+      "mood": "jarring, mechanical, disorienting",
+      "energy": 5,
+      "quality": 3,
+      "note": "Jarring electronic glitch/bleep stutter artefact from 80.0 s to 81.2 s clashes heavily with the orchestral-rock anime sound palette right before the climax."
+    },
+    {
+      "t0": 81.2,
+      "t1": 93.0,
+      "instruments": "wordless epic choir vocals, distorted electric guitars, full orchestral strings and brass, pounding cinematic/rock drums",
+      "mood": "epic, intense, cathartic, grandiose",
+      "energy": 10,
+      "quality": 6,
+      "note": "Vocals enter at 81.2 s as a loud wordless choir (unexpected in a supposedly instrumental score); heavy limiting creates a dense, slightly muddy upper-mid wall of sound."
+    },
+    {
+      "t0": 93.0,
+      "t1": 102.2,
+      "instruments": "prominent soaring wordless choir vocals, distorted electric guitars, orchestral brass and strings, heavy crashing cymbals and drums",
+      "mood": "climactic, overwhelming, triumphant",
+      "energy": 10,
+      "quality": 6,
+      "note": "Wordless choir vocals surge forward louder and higher at 93.0 s; metallic cymbal/choir wash and heavy brickwall compression blur detail around 95.0-102.0 s."
+    },
+    {
+      "t0": 102.2,
+      "t1": 105.0,
+      "instruments": "orchestral/cymbal crash decay, delicate solo piano",
+      "mood": "releasing, tender, fragile",
+      "energy": 3,
+      "quality": 8,
+      "note": "Final climactic crash hits at 102.2 s and rings out cleanly into tender solo piano pickup notes at 104.0 s."
+    },
+    {
+      "t0": 105.0,
+      "t1": 120.0,
+      "instruments": "warm strummed acoustic guitar, bright plucked acoustic/mandolin-like lead, soft piano, gentle string pad",
+      "mood": "warm, nostalgic, bittersweet, peaceful",
+      "energy": 3,
+      "quality": 9,
+      "note": "Clean, emotionally resonant acoustic coda enters at 105.0 s and resolves gracefully on a sustained chord fading naturally from 118.4 s to 120.0 s."
+    }
+  ],
+  "melody_recurs": "The core recurring material is an upbeat, syncopated major-key chordal/melodic hook introduced by bright piano and strummed acoustic guitar at 6.0-30.0 s. It returns in full symphonic-rock form with soaring strings and distorted guitars at 33.0-57.0 s (lifted an octave at 45.0 s), reappears stripped back on solo-led piano during the 57.0-69.0 s breakdown, underpins the 69.0-80.0 s orchestral crescendo, is expanded into a heavy anthemic choir-and-guitar climax at 81.2-102.2 s, and finally resolves as a gentle nostalgic acoustic echo at 105.0-120.0 s.",
+  "best_moments": [
+    {
+      "t0": 33.0,
+      "t1": 57.0,
+      "why": "Explosive symphonic-rock payoff of the main theme with tight rhythm, crisp guitars, and a genuinely exciting high-string lift at 45.0 s."
+    },
+    {
+      "t0": 57.0,
+      "t1": 80.0,
+      "why": "Well-structured dynamic contrast: the sudden drop to crisp piano at 57.0 s and the steady percussion-and-string crescendo from 69.0 s build authentic theatrical tension."
+    },
+    {
+      "t0": 102.2,
+      "t1": 120.0,
+      "why": "Effective emotional comedown from the climax crash into delicate solo piano (104.0 s) and a warm, clean acoustic guitar/plucked-string resolution."
+    }
+  ],
+  "weak_moments": [
+    {
+      "t0": 80.0,
+      "t1": 81.2,
+      "why": "Bizarre, out-of-genre electronic glitch/bleep stutter breaks immersion right at the climax transition and sounds like a digital/AI artefact."
+    },
+    {
+      "t0": 81.2,
+      "t1": 102.2,
+      "why": "Introduces prominent wordless choir vocals despite being billed as an instrumental score, and suffers from brickwall compression, muddy midrange stacking, and metallic cymbal/choir wash."
+    },
+    {
+      "t0": 0.0,
+      "t1": 6.0,
+      "why": "Generic trailer-style boom followed by nearly three seconds of empty decay feels disconnected from the lively acoustic opening."
+    }
+  ],
+  "overall": 7
+}

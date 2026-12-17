@@ -1,0 +1,1271 @@
+[
+ {
+  "out": "gen/voice/lines/s01_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: a low, closed-mouth, amused chuckle only, no words, about 1.2 seconds. Sound: 「ククク……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s01_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: a low, closed-mouth, amused chuckle only, no words, about 1.2 seconds. Sound: 「ククク……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s01_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: a low, closed-mouth, amused chuckle only, no words, about 1.2 seconds. Sound: 「ククク……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y01_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: calling loudly and cheerfully to someone far across a field, sunny and playful. Line: 「せんせー！ おきてー！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y01_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: calling loudly and cheerfully to someone far across a field, sunny and playful. Line: 「せんせー！ おきてー！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y01_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: calling loudly and cheerfully to someone far across a field, sunny and playful. Line: 「せんせー！ おきてー！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y02_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: very quick, excited, laughing while walking with friends, 1.6 seconds in total. Line: 「きょうも肉くおうぜ、肉！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y02_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: very quick, excited, laughing while walking with friends, 1.6 seconds in total. Line: 「きょうも肉くおうぜ、肉！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y02_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: very quick, excited, laughing while walking with friends, 1.6 seconds in total. Line: 「きょうも肉くおうぜ、肉！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s02_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: quick, low, greedy and mocking, 1.1 seconds in total. Line: 「おれにもくわせろ、こぞう。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s02_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: quick, low, greedy and mocking, 1.1 seconds in total. Line: 「おれにもくわせろ、こぞう。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s02_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: quick, low, greedy and mocking, 1.1 seconds in total. Line: 「おれにもくわせろ、こぞう。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/n01_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: fast, disgusted recoil, 0.8 seconds in total. Line: 「うわ、キモッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nobara_2.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/n01_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: fast, disgusted recoil, 0.8 seconds in total. Line: 「うわ、キモッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nobara_2.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/n01_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: fast, disgusted recoil, 0.8 seconds in total. Line: 「うわ、キモッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nobara_2.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y03_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: quick sheepish laughing apology, 0.7 seconds in total. Line: 「わりぃ、わりぃ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y03_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: quick sheepish laughing apology, 0.7 seconds in total. Line: 「わりぃ、わりぃ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y03_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: quick sheepish laughing apology, 0.7 seconds in total. Line: 「わりぃ、わりぃ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g01_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: calm, smiling, utterly confident, 0.8 seconds in total. Line: 「さがってて。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g01_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: calm, smiling, utterly confident, 0.8 seconds in total. Line: 「さがってて。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g01_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: calm, smiling, utterly confident, 0.8 seconds in total. Line: 「さがってて。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/a01_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: flat, dry sigh of a tired office worker, 1.1 seconds in total. Line: 「ざんぎょうですね。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nanami_4.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/a01_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: flat, dry sigh of a tired office worker, 1.1 seconds in total. Line: 「ざんぎょうですね。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nanami_4.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/a01_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: flat, dry sigh of a tired office worker, 1.1 seconds in total. Line: 「ざんぎょうですね。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nanami_4.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y04_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: warm, happy, watching a sunset with friends, 1.6 seconds in total. Line: 「またさ、みんなでこような！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y04_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: warm, happy, watching a sunset with friends, 1.6 seconds in total. Line: 「またさ、みんなでこような！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y04_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: warm, happy, watching a sunset with friends, 1.6 seconds in total. Line: 「またさ、みんなでこような！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g02_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: soft, fond, quiet, smiling, 1.1 seconds in total. Line: 「うん。またあした。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g02_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: soft, fond, quiet, smiling, 1.1 seconds in total. Line: 「うん。またあした。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g02_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: soft, fond, quiet, smiling, 1.1 seconds in total. Line: 「うん。またあした。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/a02_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: reporting into a phone, level, grave, 2 seconds in total. Line: 「しぶやに、とばりが、おりました。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nanami_4.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/a02_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: reporting into a phone, level, grave, 2 seconds in total. Line: 「しぶやに、とばりが、おりました。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nanami_4.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/a02_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: reporting into a phone, level, grave, 2 seconds in total. Line: 「しぶやに、とばりが、おりました。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nanami_4.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y05_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: hushed, shaken, staring at something horrible, 1.2 seconds in total. Line: 「なんだよ、これ……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y05_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: hushed, shaken, staring at something horrible, 1.2 seconds in total. Line: 「なんだよ、これ……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y05_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: hushed, shaken, staring at something horrible, 1.2 seconds in total. Line: 「なんだよ、これ……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s03_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: a close dark whisper inside someone's head, tempting, 1.1 seconds in total. Line: 「かわれ、こぞう。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s03_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: a close dark whisper inside someone's head, tempting, 1.1 seconds in total. Line: 「かわれ、こぞう。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s03_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: a close dark whisper inside someone's head, tempting, 1.1 seconds in total. Line: 「かわれ、こぞう。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/n02_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: one sharp short attack shout, 0.4 seconds. Line: 「そこッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nobara_2.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/n02_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: one sharp short attack shout, 0.4 seconds. Line: 「そこッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nobara_2.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/n02_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: one sharp short attack shout, 0.4 seconds. Line: 「そこッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nobara_2.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/m01_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: low, focused, cold command to summon a beast, 0.8 seconds in total. Line: 「ぎょくけん。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/megumi_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/m01_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: low, focused, cold command to summon a beast, 0.8 seconds in total. Line: 「ぎょくけん。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/megumi_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/m01_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: low, focused, cold command to summon a beast, 0.8 seconds in total. Line: 「ぎょくけん。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/megumi_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/n03_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: one sharp urgent shout, 0.4 seconds. Line: 「いまッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nobara_2.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/n03_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: one sharp urgent shout, 0.4 seconds. Line: 「いまッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nobara_2.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/n03_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: one sharp urgent shout, 0.4 seconds. Line: 「いまッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nobara_2.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y06_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: running battle roar, rough, from the chest, 1.3 seconds. Line: 「うおおおおッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y06_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: running battle roar, rough, from the chest, 1.3 seconds. Line: 「うおおおおッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y06_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: running battle roar, rough, from the chest, 1.3 seconds. Line: 「うおおおおッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y07_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: through clenched teeth, trembling with rage, low, 1 second. Line: 「みんなを……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y07_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: through clenched teeth, trembling with rage, low, 1 second. Line: 「みんなを……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y07_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: through clenched teeth, trembling with rage, low, 1 second. Line: 「みんなを……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y08_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: explosive rough shout, 0.6 seconds. Line: 「かえせッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y08_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: explosive rough shout, 0.6 seconds. Line: 「かえせッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y08_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: explosive rough shout, 0.6 seconds. Line: 「かえせッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g03_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: gentle, proud, calm, 1.2 seconds in total. Line: 「よくやった、ゆうじ。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g03_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: gentle, proud, calm, 1.2 seconds in total. Line: 「よくやった、ゆうじ。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g03_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: gentle, proud, calm, 1.2 seconds in total. Line: 「よくやった、ゆうじ。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g04_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: very soft, deadly calm, almost whispered, 0.8 seconds. Line: 「むらさき。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g04_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: very soft, deadly calm, almost whispered, 0.8 seconds. Line: 「むらさき。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g04_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: very soft, deadly calm, almost whispered, 0.8 seconds. Line: 「むらさき。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g05_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: a short shocked caught breath and half-word, 0.4 seconds. Line: 「なっ……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g05_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: a short shocked caught breath and half-word, 0.4 seconds. Line: 「なっ……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g05_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: a short shocked caught breath and half-word, 0.4 seconds. Line: 「なっ……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g06_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: being dragged away, strained but still warm and trusting, 1.5 seconds in total. Line: 「みんな……たのんだよ。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g06_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: being dragged away, strained but still warm and trusting, 1.5 seconds in total. Line: 「みんな……たのんだよ。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g06_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: being dragged away, strained but still warm and trusting, 1.5 seconds in total. Line: 「みんな……たのんだよ。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/a03_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: dying, completely at peace, almost whispering, 2.4 seconds. Line: 「ああ……うみが、みたかった。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nanami_4.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/a03_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: dying, completely at peace, almost whispering, 2.4 seconds. Line: 「ああ……うみが、みたかった。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nanami_4.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/a03_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: dying, completely at peace, almost whispering, 2.4 seconds. Line: 「ああ……うみが、みたかった。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nanami_4.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/a04_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: gentle farewell, faint smile, 2.2 seconds. Line: 「いたどりくん。あとは、たのみます。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nanami_4.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/a04_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: gentle farewell, faint smile, 2.2 seconds. Line: 「いたどりくん。あとは、たのみます。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nanami_4.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/a04_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: gentle farewell, faint smile, 2.2 seconds. Line: 「いたどりくん。あとは、たのみます。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nanami_4.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y09_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: gasping ragged breaths in the rain, then the name breaks in the throat, 1.9 seconds. Line: 「はぁ……はぁ……ナナミン……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y09_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: gasping ragged breaths in the rain, then the name breaks in the throat, 1.9 seconds. Line: 「はぁ……はぁ……ナナミン……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y09_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: gasping ragged breaths in the rain, then the name breaks in the throat, 1.9 seconds. Line: 「はぁ……はぁ……ナナミン……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y10_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: tiny, sobbing, voice cracking, 0.9 seconds. Line: 「なんで……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y10_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: tiny, sobbing, voice cracking, 0.9 seconds. Line: 「なんで……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y10_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: tiny, sobbing, voice cracking, 0.9 seconds. Line: 「なんで……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y11_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: a raw scream of grief torn from the chest, voice breaking, 1.8 seconds. Line: 「うああああああッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y11_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: a raw scream of grief torn from the chest, voice breaking, 1.8 seconds. Line: 「うああああああッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y11_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: a raw scream of grief torn from the chest, voice breaking, 1.8 seconds. Line: 「うああああああッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s04_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: quiet, savouring, cruel, 1.3 seconds in total. Line: 「いいこえで、なく。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s04_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: quiet, savouring, cruel, 1.3 seconds in total. Line: 「いいこえで、なく。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s04_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: quiet, savouring, cruel, 1.3 seconds in total. Line: 「いいこえで、なく。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s06_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: slow, immense, ritual, very low, 1.9 seconds in total. Line: 「ふくま、みづし。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s06_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: slow, immense, ritual, very low, 1.9 seconds in total. Line: 「ふくま、みづし。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s06_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: slow, immense, ritual, very low, 1.9 seconds in total. Line: 「ふくま、みづし。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s07_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: a wild booming belly laugh, 1.6 seconds. Line: 「ハーッハッハッハッハ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s07_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: a wild booming belly laugh, 1.6 seconds. Line: 「ハーッハッハッハッハ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s07_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: a wild booming belly laugh, 1.6 seconds. Line: 「ハーッハッハッハッハ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s08_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: low, delighted growl, 0.8 seconds. Line: 「おもしろい。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s08_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: low, delighted growl, 0.8 seconds. Line: 「おもしろい。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s08_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: low, delighted growl, 0.8 seconds. Line: 「おもしろい。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y13_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: low, steady, resolved, 0.5 seconds. Line: 「いくぞ。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y13_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: low, steady, resolved, 0.5 seconds. Line: 「いくぞ。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y13_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: low, steady, resolved, 0.5 seconds. Line: 「いくぞ。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y14_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: sprinting battle roar, rough, 1 second. Line: 「おおおおッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y14_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: sprinting battle roar, rough, 1 second. Line: 「おおおおッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y14_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: sprinting battle roar, rough, 1 second. Line: 「おおおおッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y15_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: fierce, hoarse, fast, 0.9 seconds in total. Line: 「これで、おわりだ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y15_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: fierce, hoarse, fast, 0.9 seconds in total. Line: 「これで、おわりだ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y15_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: fierce, hoarse, fast, 0.9 seconds in total. Line: 「これで、おわりだ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s09_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: roaring with joy, fast, 0.8 seconds in total. Line: 「こい、こぞう！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s09_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: roaring with joy, fast, 0.8 seconds in total. Line: 「こい、こぞう！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s09_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: roaring with joy, fast, 0.8 seconds in total. Line: 「こい、こぞう！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y16_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: final all-out battle roar, rising, voice tearing, 1.4 seconds. Line: 「うおおおおおッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y16_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: final all-out battle roar, rising, voice tearing, 1.4 seconds. Line: 「うおおおおおッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y16_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: final all-out battle roar, rising, voice tearing, 1.4 seconds. Line: 「うおおおおおッ！」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s10_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: fading to ash, hollow breath, almost amused, 1.1 seconds. Line: 「……つまらん。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s10_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: fading to ash, hollow breath, almost amused, 1.1 seconds. Line: 「……つまらん。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/s10_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: fading to ash, hollow breath, almost amused, 1.1 seconds. Line: 「……つまらん。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y17_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: out of breath, crying quietly, barely voiced, 1.2 seconds. Line: 「おわった……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y17_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: out of breath, crying quietly, barely voiced, 1.2 seconds. Line: 「おわった……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y17_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: out of breath, crying quietly, barely voiced, 1.2 seconds. Line: 「おわった……」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/m02_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: quiet, relieved, 0.6 seconds. Line: 「いたどり。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/megumi_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/m02_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: quiet, relieved, 0.6 seconds. Line: 「いたどり。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/megumi_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/m02_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: quiet, relieved, 0.6 seconds. Line: 「いたどり。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/megumi_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/n04_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: soft, close to tears herself, smiling, 1.4 seconds in total. Line: 「なに泣いてんのよ、バカ。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nobara_2.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/n04_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: soft, close to tears herself, smiling, 1.4 seconds in total. Line: 「なに泣いてんのよ、バカ。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nobara_2.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/n04_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: soft, close to tears herself, smiling, 1.4 seconds in total. Line: 「なに泣いてんのよ、バカ。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/nobara_2.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/m03_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: quiet and kind, 0.7 seconds. Line: 「たてるか。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/megumi_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/m03_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: quiet and kind, 0.7 seconds. Line: 「たてるか。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/megumi_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/m03_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: quiet and kind, 0.7 seconds. Line: 「たてるか。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/megumi_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y18_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: tearful smile, warm, 1.2 seconds. Line: 「うん……かえろう。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y18_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: tearful smile, warm, 1.2 seconds. Line: 「うん……かえろう。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/y18_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: tearful smile, warm, 1.2 seconds. Line: 「うん……かえろう。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/u01_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: tender, close, whispered, 0.8 seconds. Line: 「おかえり。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/utahime_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/u01_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: tender, close, whispered, 0.8 seconds. Line: 「おかえり。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/utahime_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/u01_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: tender, close, whispered, 0.8 seconds. Line: 「おかえり。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/utahime_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g08_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: bashful, soft, real, 0.9 seconds. Line: 「……ただいま。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g08_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: bashful, soft, real, 0.9 seconds. Line: 「……ただいま。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/g08_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice, pitch range and timbre, performing one line of a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no background noise, no reverb, no extra words. Delivery: bashful, soft, real, 0.9 seconds. Line: 「……ただいま。」",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/gojo_1.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/eff_yuji_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice and timbre, recording fight efforts for a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no impacts, no reverb, no words. Twelve separate short combat efforts with one full second of silence between each: short punching shouts 「ハッ！」「ダァッ！」「ラァッ！」「フッ！」「オラァッ！」「セイッ！」, then pained grunts when struck 「グッ！」「ガハッ！」「クッ……！」「ウグッ！」, then two hard exhausted breaths.",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/eff_yuji_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice and timbre, recording fight efforts for a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no impacts, no reverb, no words. Twelve separate short combat efforts with one full second of silence between each: short punching shouts 「ハッ！」「ダァッ！」「ラァッ！」「フッ！」「オラァッ！」「セイッ！」, then pained grunts when struck 「グッ！」「ガハッ！」「クッ……！」「ウグッ！」, then two hard exhausted breaths.",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/eff_yuji_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice and timbre, recording fight efforts for a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no impacts, no reverb, no words. Twelve separate short combat efforts with one full second of silence between each: short punching shouts 「ハッ！」「ダァッ！」「ラァッ！」「フッ！」「オラァッ！」「セイッ！」, then pained grunts when struck 「グッ！」「ガハッ！」「クッ……！」「ウグッ！」, then two hard exhausted breaths.",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/yujiB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/eff_sukuna_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice and timbre, recording fight efforts for a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no impacts, no reverb, no words. Twelve separate short combat efforts with one full second of silence between each: short punching shouts 「ハッ！」「ダァッ！」「ラァッ！」「フッ！」「オラァッ！」「セイッ！」, then pained grunts when struck 「グッ！」「ガハッ！」「クッ……！」「ウグッ！」, then two hard exhausted breaths.",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/eff_sukuna_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice and timbre, recording fight efforts for a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no impacts, no reverb, no words. Twelve separate short combat efforts with one full second of silence between each: short punching shouts 「ハッ！」「ダァッ！」「ラァッ！」「フッ！」「オラァッ！」「セイッ！」, then pained grunts when struck 「グッ！」「ガハッ！」「クッ……！」「ウグッ！」, then two hard exhausted breaths.",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ },
+ {
+  "out": "gen/voice/lines/eff_sukuna_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "The same speaker as the reference audio, identical voice and timbre, recording fight efforts for a Japanese TV anime. Clean dry studio voice only: no music, no sound effects, no impacts, no reverb, no words. Twelve separate short combat efforts with one full second of silence between each: short punching shouts 「ハッ！」「ダァッ！」「ラァッ！」「フッ！」「オラァッ！」「セイッ！」, then pained grunts when struck 「グッ！」「ガハッ！」「クッ……！」「ウグッ！」, then two hard exhausted breaths.",
+   "sample_rate": "48000",
+   "audio_references": "gen/voice/cast/sukunaB_3.wav"
+  }
+ }
+]

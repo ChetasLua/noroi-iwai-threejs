@@ -1,0 +1,194 @@
+[
+ {
+  "out": "gen/sfx/nail_shot_3.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "single hammer hit on a steel nail, bright metallic clang followed by a quick flying whoosh, sound effect",
+   "duration": "1.5"
+  }
+ },
+ {
+  "out": "gen/sfx/nail_shot_4.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "single hammer hit on a steel nail, bright metallic clang followed by a quick flying whoosh, sound effect",
+   "duration": "1.5"
+  }
+ },
+ {
+  "out": "gen/sfx/nail_shot_5.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "single hammer hit on a steel nail, bright metallic clang followed by a quick flying whoosh, sound effect",
+   "duration": "1.5"
+  }
+ },
+ {
+  "out": "gen/sfx/box_open_3.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "old stone puzzle box mechanism unfolding, heavy stone blocks sliding and clacking, then leather straps whipping and snapping tight, sound effect",
+   "duration": "2.5"
+  }
+ },
+ {
+  "out": "gen/sfx/box_open_4.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "old stone puzzle box mechanism unfolding, heavy stone blocks sliding and clacking, then leather straps whipping and snapping tight, sound effect",
+   "duration": "2.5"
+  }
+ },
+ {
+  "out": "gen/sfx/box_open_5.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "old stone puzzle box mechanism unfolding, heavy stone blocks sliding and clacking, then leather straps whipping and snapping tight, sound effect",
+   "duration": "2.5"
+  }
+ },
+ {
+  "out": "gen/sfx/redblue_3.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "low electric plasma hum with deep swirling bass energy, sci-fi energy orb hovering, rising in pitch, sound effect",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/redblue_4.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "low electric plasma hum with deep swirling bass energy, sci-fi energy orb hovering, rising in pitch, sound effect",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/redblue_5.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "low electric plasma hum with deep swirling bass energy, sci-fi energy orb hovering, rising in pitch, sound effect",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/slash_3.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "two very fast katana sword slashes through air with a clean metallic ring, sound effect",
+   "duration": "1.5"
+  }
+ },
+ {
+  "out": "gen/sfx/slash_4.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "two very fast katana sword slashes through air with a clean metallic ring, sound effect",
+   "duration": "1.5"
+  }
+ },
+ {
+  "out": "gen/sfx/slash_5.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "two very fast katana sword slashes through air with a clean metallic ring, sound effect",
+   "duration": "1.5"
+  }
+ },
+ {
+  "out": "gen/sfx/warm_shimmer_3.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "soft magical sparkle chimes rising, gentle wind chimes glissando upward, fairy dust, sound effect",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/warm_shimmer_4.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "soft magical sparkle chimes rising, gentle wind chimes glissando upward, fairy dust, sound effect",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/warm_shimmer_5.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "soft magical sparkle chimes rising, gentle wind chimes glissando upward, fairy dust, sound effect",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/stamp_3.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "wooden hanko stamp pressed on paper on a desk, single dull thud, sound effect",
+   "duration": "1"
+  }
+ },
+ {
+  "out": "gen/sfx/stamp_4.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "wooden hanko stamp pressed on paper on a desk, single dull thud, sound effect",
+   "duration": "1"
+  }
+ },
+ {
+  "out": "gen/sfx/stamp_5.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "wooden hanko stamp pressed on paper on a desk, single dull thud, sound effect",
+   "duration": "1"
+  }
+ },
+ {
+  "out": "gen/sfx/glass_crack_3.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "ice and glass cracking quickly then a small shatter, crisp, sound effect",
+   "duration": "1.5"
+  }
+ },
+ {
+  "out": "gen/sfx/glass_crack_4.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "ice and glass cracking quickly then a small shatter, crisp, sound effect",
+   "duration": "1.5"
+  }
+ },
+ {
+  "out": "gen/sfx/glass_crack_5.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "ice and glass cracking quickly then a small shatter, crisp, sound effect",
+   "duration": "1.5"
+  }
+ },
+ {
+  "out": "gen/sfx/camera_flash_3.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "old camera flash bulb firing with a soft pop and high capacitor whine recharging, sound effect",
+   "duration": "1.5"
+  }
+ },
+ {
+  "out": "gen/sfx/camera_flash_4.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "old camera flash bulb firing with a soft pop and high capacitor whine recharging, sound effect",
+   "duration": "1.5"
+  }
+ },
+ {
+  "out": "gen/sfx/camera_flash_5.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "old camera flash bulb firing with a soft pop and high capacitor whine recharging, sound effect",
+   "duration": "1.5"
+  }
+ }
+]

@@ -1,0 +1,15 @@
+You are the Japanese voice director of a TV-anime short film, doing take selection. In the current folder: reference voices ref_gojo.wav (the cast voice of each character), and three takes of every line below. Open EVERY wav with your file viewing tool and LISTEN. Do not run commands, do not write files.
+
+Lines:
+- g01 (gojo) intended 「下がってて。」 (Stand back.). Direction: calm, smiling, utterly confident, 0.8 seconds in total. Room: street. Window on screen: 0.95 s. Takes: g01_1.wav 0.99s, g01_2.wav 1.00s, g01_3.wav 1.04s
+- g02 (gojo) intended 「うん。また明日。」 (Yeah. See you tomorrow.). Direction: soft, fond, quiet, smiling, 1.1 seconds in total. Room: open. Window on screen: 1.15 s. Takes: g02_1.wav 1.70s, g02_2.wav 1.86s, g02_3.wav 1.91s
+- g03 (gojo) intended 「よくやった、悠仁。」 (You did well, Yuji.). Direction: gentle, proud, calm, 1.2 seconds in total. Room: rain. Window on screen: 1.30 s. Takes: g03_1.wav 1.52s, g03_2.wav 1.55s, g03_3.wav 1.54s
+- g04 (gojo) intended 「茈。」 (Purple.). Direction: very soft, deadly calm, almost whispered, 0.8 seconds. Room: close. Window on screen: 0.84 s. Takes: g04_1.wav 0.85s, g04_2.wav 0.69s, g04_3.wav 0.66s
+- g05 (gojo) intended 「なっ……」 (What--). Direction: a short shocked caught breath and half-word, 0.4 seconds. Room: rain. Window on screen: 0.55 s. Takes: g05_1.wav 0.34s, g05_2.wav 1.16s, g05_3.wav 0.32s
+- g06 (gojo) intended 「みんな……頼んだよ。」 (Everyone... it's up to you now.). Direction: being dragged away, strained but still warm and trusting, 1.5 seconds in total. Room: rain. Window on screen: 1.60 s. Takes: g06_1.wav 2.14s, g06_2.wav 1.98s, g06_3.wav 2.15s
+- g07 (gojo) intended 「みんな、笑って〜！」 (Everybody, smile!). Direction: cheerful, silly, bright, 1.2 seconds in total. Room: street. Window on screen: 1.25 s. Takes: g07_1.wav 1.01s, g07_2.wav 1.14s, g07_3.wav 1.18s
+- g08 (gojo) intended 「……ただいま。」 (...I'm home.). Direction: bashful, soft, real, 0.9 seconds. Room: close. Window on screen: 1.20 s. Takes: g08_1.wav 1.22s, g08_2.wav 0.68s, g08_3.wav 1.09s
+
+For every take judge: the exact Japanese you hear (wrong, missing or extra words?), whether it is the SAME voice as that character's ref file (pitch, timbre, age), acting truth for the direction, and cleanliness (noise, music, artefacts, cut-off).
+A take longer than its window is fine if the extra is a natural breath or tail; say if it must be sped up.
+Return ONLY JSON: {"lines":[{"id":"..","takes":[{"n":1,"heard":"..","words_ok":true,"same_voice":0-10,"acting":0-10,"clean":0-10,"note":".."}],"pick":n,"why":".."}]}. If you cannot hear a file, say CANNOT HEAR for it.

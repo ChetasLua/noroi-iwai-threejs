@@ -1,0 +1,72 @@
+{
+  "lines": [
+    {
+      "id": "g07",
+      "takes": [
+        {
+          "n": 1,
+          "heard": "はーい、笑ってー！",
+          "words_ok": false,
+          "same_voice": 9,
+          "acting": 8,
+          "clean": 9,
+          "note": "Missing 「みんな」. Matches ref_gojo closely in pitch, timbre, and age. Cheerful, bright, upbeat selfie delivery, slightly compact pacing; clean audio with no noise, music, artefacts, or cut-off. No speedup needed."
+        },
+        {
+          "n": 2,
+          "heard": "はーい！笑ってー！",
+          "words_ok": false,
+          "same_voice": 9,
+          "acting": 9,
+          "clean": 9,
+          "note": "Missing 「みんな」. Matches ref_gojo closely in pitch, bright playful timbre, and age. Very lively, silly, cheerful energy with a natural beat between 「はーい！」 and 「笑ってー！」 that sells taking a group selfie. Clean recording and tail; no speedup needed."
+        },
+        {
+          "n": 3,
+          "heard": "はーい、みんなー！",
+          "words_ok": false,
+          "same_voice": 9,
+          "acting": 5,
+          "clean": 8,
+          "note": "Missing 「笑って」 completely (ends after 「みんなー！」). Same voice as ref_gojo and clean audio with no background noise or artefacts, but fails the direction because the smile cue is absent. No speedup needed."
+        }
+      ],
+      "pick": 2,
+      "why": "All three takes omit a word (takes 1 and 2 drop 「みんな」; take 3 drops 「笑って」), so a retake is strongly recommended. Among these three, take 2 is the best fallback: it keeps the essential 「笑って」 cue, matches ref_gojo accurately, is completely clean, and has the brightest, most playful group-selfie energy and timing (take 1 is also clean but slightly flatter/quicker; take 3 is unusable without 「笑って」)."
+    },
+    {
+      "id": "y19",
+      "takes": [
+        {
+          "n": 1,
+          "heard": "また、明日",
+          "words_ok": true,
+          "same_voice": 8,
+          "acting": 9,
+          "clean": 9,
+          "note": "All words present and clearly spoken with a gentle drowsy pause. Matches ref_yuji's youthful male timbre in a soft, quiet register. Warm, genuinely sleepy, relaxed half-asleep delivery with natural soft breath and clean tail; no noise, music, artefacts, or cut-off. No speedup needed."
+        },
+        {
+          "n": 2,
+          "heard": "また、明日",
+          "words_ok": true,
+          "same_voice": 8,
+          "acting": 6,
+          "clean": 9,
+          "note": "All words present and clearly spoken. Matches ref_yuji's youthful voice and husky texture, and recording is clean with no noise or artefacts, but the breathy delivery feels slightly tense/melancholic rather than peacefully half-asleep in warm grass. No speedup needed."
+        },
+        {
+          "n": 3,
+          "heard": "また、明日",
+          "words_ok": true,
+          "same_voice": 8,
+          "acting": 5,
+          "clean": 9,
+          "note": "All words present and clearly spoken. Matches ref_yuji's youthful voice and recording is clean with no noise, artefacts, or cut-off, but pacing is brisker and delivery has a slightly strained/anxious undertone rather than warm sleepiness. No speedup needed."
+        }
+      ],
+      "pick": 1,
+      "why": "Take 1 is the only take that truly nails the warm, peaceful, half-asleep-in-grass direction while keeping both 「また」 and 「明日」 clearly spoken, with a natural soft breath/tail, clean audio, and faithful Yuji voice timbre. Takes 2 and 3 have correct words and clean audio but carry slight tension/melancholy (take 2) or hurried anxiety (take 3) rather than relaxed drowsiness."
+    }
+  ]
+}

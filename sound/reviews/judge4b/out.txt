@@ -1,0 +1,87 @@
+{
+  "score_music": 6,
+  "score_effects": 5,
+  "score_dialogue": 6,
+  "score_voice_consistency": 8,
+  "score_mix": 5,
+  "good": [
+    "Strong cast voice consistency across all six speakers (Yuji, Sukuna, Megumi, Nobara, Gojo, Utahime) matching their reference WAVs closely, including Gojo's shift from playful at 106.85s to soft and warm at 111.75s.",
+    "The 98.4s-99.0s Black Flash punch clash lands with impactful electrical crackle and sub-weight, and the hard drop from battle music at the 99.0s picture cut into snow works well.",
+    "The bright acoustic/piano cue entering cleanly on the 106.5s picture cut fits the sunlit group photo mood, and the camera shutter click (~109.2s) lands naturally right after Gojo's 'はーい！笑って〜！'.",
+    "Snow footsteps in the 102.0s-103.5s reunion shot are clear and grounded."
+  ],
+  "fixes": [
+    {
+      "t": 115.5,
+      "what": "Title-card sumi-e ink brush SFX is harsh, dry/sandpaper-like, far too loud for a gentle ending, and keeps scraping from 118.2s to 119.8s after the '祝' kanji has completely finished painting while only the blue butterfly flies in and lands; the red '心' seal stamp (~118.2s) also lacks a distinct stamp thud.",
+      "fix": "Replace with softer wet-brush strokes synced strictly to visible ink motion (115.5s-118.1s), cut all brush audio cleanly by 118.2s, drop brush level by -9 dB with a 5 kHz low-pass roll-off, and add a muted wooden seal-stamp thud (-18 dBFS) at 118.15s.",
+      "severity": 3
+    },
+    {
+      "t": 95.8,
+      "what": "Yuji's 'これで、終わりだ！' (95.80s-96.90s) begins 0.20s before the 96.0s picture cut, crossing from the wide skid shot into his close-up glare (violating the no-lines-across-cuts note) and clashing with his clenched mouth in the close-up.",
+      "fix": "Shift the line +0.25s later to start at 96.05s and tighten its internal pause by 0.15s so it finishes cleanly at 96.95s before Sukuna enters at 97.00s.",
+      "severity": 3
+    },
+    {
+      "t": 111.4,
+      "what": "The music edit at 111.4s produces an audible harmonic/melodic seam mid-shot during Gojo and Utahime's kiss (1.1s before the 112.5s cut to the chibi grass shot), breaking musical flow off the picture cut.",
+      "fix": "Remove the 111.4s mid-shot cut: either hold one continuous gentle music-box phrase from 109.5s through 112.5s, or shift the transition +1.10s to land on the 112.5s picture cut with a 0.6s equal-power crossfade.",
+      "severity": 3
+    },
+    {
+      "t": 90.0,
+      "what": "Battle rock music (90.0s-99.0s) still contains prominent female lead vocals sitting directly in the 1-4 kHz presence band, clashing with Yuji and Sukuna's shouted dialogue and masking fight foley.",
+      "fix": "Switch to an instrumental/vocal-free battle stem if available, or pull the 90.0s-99.0s battle track down -4 dB overall with a -3 dB dynamic midrange dip (1.5-4 kHz) sidechained to dialogue and impact hits.",
+      "severity": 3
+    },
+    {
+      "t": 99.35,
+      "what": "Overly loud low-mid wind and disintegration rumble from 99.2s-101.4s contradicts the silent snowy ruin atmosphere and masks both Sukuna's '……つまらん。' (99.35s-100.47s) and Yuji's '終わった……' (100.75s-101.95s), while Yuji's knee drop (~100.3s) sounds like a generic low boom rather than snow.",
+      "fix": "Pull the wind/rumble bed down -6 dB with a 100 Hz high-pass filter across 99.2s-101.8s, boost Sukuna's line +3 dB and Yuji's '終わった……' +2.5 dB, layer delicate ash-dissipation shimmer (-16 dBFS, 99.5s-100.5s), and place a crisp packed-snow knee crunch (-12 dBFS) at 100.35s.",
+      "severity": 3
+    },
+    {
+      "t": 105.1,
+      "what": "Yuji's 'うん……帰ろう。' (105.10s-106.45s) butt-splices 0.02s before Megumi finishes '立てるか。' (105.12s) with zero breathing room and is delivered/mixed 4-5 dB too loud and exuberant for a tearful, exhausted reunion.",
+      "fix": "Attenuate by -4.5 dB, soften 2-4 kHz presence by -2.5 dB (or replace with a gentler tearful take), and shift start to 105.25s while tightening the pause so it ends by 106.35s ahead of the 106.5s cut.",
+      "severity": 2
+    },
+    {
+      "t": 104.4,
+      "what": "Megumi's '立てるか。' (104.40s-105.12s) enters 0.11s early and steps directly onto the end of Nobara's 'バカ。' (104.51s); Nobara's line also jumps ~2-3 dB louder and brighter than Megumi's surrounding dialogue.",
+      "fix": "Delay Megumi's '立てるか。' by +0.20s to 104.60s (tightening Nobara's internal pause by ~0.15s to preserve pacing before 105.25s) and reduce Nobara's line by -2 dB.",
+      "severity": 2
+    },
+    {
+      "t": 94.9,
+      "what": "Sukuna's crash landing and four-limb skid across the burning ruined street (94.8s-95.6s) lacks audible body impact, concrete scrape, and debris skid foley under the battle music.",
+      "fix": "Add a heavy body/hand slam impact (-6 dBFS) at 94.90s followed by a gritty concrete/gravel skid tail (-9 dBFS) spanning 94.95s-95.65s.",
+      "severity": 2
+    },
+    {
+      "t": 91.45,
+      "what": "Yuji's flying high kick blocked by Sukuna's forearm (~91.45s) lacks punchy impact weight, and sprinting/stance-landing footsteps on the wet street (90.2s-92.6s) are buried.",
+      "fix": "Insert a weighty blocked-kick impact (-5 dBFS, 80-150 Hz thud plus 2.5 kHz forearm slap) at 91.45s and raise wet-street sprint and landing footsteps by +4 dB across 90.2s-92.7s.",
+      "severity": 2
+    },
+    {
+      "t": 115.52,
+      "what": "The tail of Yuji's '……また明日……' (113.80s-115.52s) bleeds across the 115.5s picture cut onto the title card, and the gentle music box fades out too early (~117s), leaving the last 3 seconds musically empty.",
+      "fix": "Shift Yuji's line -0.25s earlier (113.55s-115.27s) so it clears the 115.5s cut, and sustain a soft resolving music-box final chord (-14 dBFS decaying smoothly to silence) from 116.5s to 119.6s over the butterfly landing.",
+      "severity": 2
+    },
+    {
+      "t": 100.5,
+      "what": "The somber aftermath cue entering off-cut at 100.5s sits far too quiet under the wind through 102.0s-106.5s, leaving the tearful snowy reunion unsupported before an abrupt snap into the 106.5s sunlit photo cue.",
+      "fix": "Raise the somber piano/pad bed by +4.5 dB across 102.0s-106.0s to support the reunion emotionally, and add a delicate airy white-flash swell (-16 dBFS) from 106.0s-106.5s bridging into the 106.5s cut.",
+      "severity": 2
+    },
+    {
+      "t": 112.5,
+      "what": "Outdoor spring ambience is missing across the sunlit cherry blossom and wildflower meadow shots (109.5s-115.5s), and neither Utahime's cheek kiss (~111.1s) nor the glowing blue butterfly (113.0s-115.2s, 118.4s-119.4s) has subtle foley detail.",
+      "fix": "Add subtle sunlit spring breeze/meadow ambience (-26 dBFS) across 109.5s-115.5s, a barely audible soft cloth/cheek-kiss touch (-22 dBFS) at 111.10s, and a delicate high airy shimmer/wing flutter (-22 dBFS) tracking the butterfly at 113.0s-115.2s and 118.4s-119.4s.",
+      "severity": 1
+    }
+  ]
+}

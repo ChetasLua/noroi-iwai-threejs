@@ -1,0 +1,157 @@
+[
+ {
+  "file": "gen/lib/block.mp3",
+  "id": "epidemic_sound:8c815b05-b0b9-426d-9af5-3f7881c92a45",
+  "title": "Fight, Cloth, Punch, Block, Swoosh"
+ },
+ {
+  "file": "gen/lib/bodyfall.mp3",
+  "id": "epidemic_sound:4c6c238e-b848-4151-8570-aec84a060f49",
+  "title": "Fight, Bodyfall, Body Fall Ground, Impact 02"
+ },
+ {
+  "file": "gen/lib/brush.mp3",
+  "id": "epidemic_sound:bcb7cba8-b4dc-481a-b5c1-26853564d26f",
+  "title": "Tools, Hand, Paint Brush, Water Color, Big Brush, Smooth Paper, Brushing, Long Movements 02"
+ },
+ {
+  "file": "gen/lib/camera.mp3",
+  "id": "epidemic_sound:a96a3418-74a9-4767-bb58-de8dc1ee68cd",
+  "title": "Communications, Camera, SLR, Canon A1, 35mm, Shutter Release, 1 4th"
+ },
+ {
+  "file": "gen/lib/clothFast.mp3",
+  "id": "epidemic_sound:b4c664b4-0d35-4c51-af40-573596004014",
+  "title": "Cloth, Movement, Jacket, Sports Gear, Fast, Single"
+ },
+ {
+  "file": "gen/lib/clothSleeve.mp3",
+  "id": "epidemic_sound:00842817-018f-41d3-8c1a-119490de6881",
+  "title": "Cloth, Movement, Coat, Jacket, Thick, Arm Sleeve"
+ },
+ {
+  "file": "gen/lib/dogBark.mp3",
+  "id": "epidemic_sound:29c7ca89-37bb-4bb1-b27b-b7b6d80c16d9",
+  "title": "Animals, Dog, Greenlandic, Aggressive Growl, Bark"
+ },
+ {
+  "file": "gen/lib/dogSnarl.mp3",
+  "id": "epidemic_sound:2e55d01f-e761-4bd0-bfa2-d5de843a6b11",
+  "title": "Animals, Dog, Snarling, Breaths, Growling"
+ },
+ {
+  "file": "gen/lib/dress.mp3",
+  "id": "epidemic_sound:c2c1b7c6-e53c-4287-a8c4-b1b326c891bc",
+  "title": "Footsteps, Human, Dress Shoes, Pebbles, Scuff, Slow, Close"
+ },
+ {
+  "file": "gen/lib/fire.mp3",
+  "id": "epidemic_sound:550085ad-cf34-4ce6-84a8-d8859b4b2f19",
+  "title": "Fire, Burning, Campfire, Close, Crackle, Roar, Moderate Size 01"
+ },
+ {
+  "file": "gen/lib/kiss.mp3",
+  "id": "epidemic_sound:7ca9b5d6-202c-47a8-9cba-578824f2108e",
+  "title": "Human, Kiss, Soft"
+ },
+ {
+  "file": "gen/lib/meadow.mp3",
+  "id": "epidemic_sound:a6c9a8ed-707d-45a1-b870-a78f5c1ad1a0",
+  "title": "Ambience, Grassland, Countryside, Wheat Field, Meadow, Summer, Wind, Birds, High Insects (3.0)"
+ },
+ {
+  "file": "gen/lib/puddle.mp3",
+  "id": "epidemic_sound:645adfb4-8138-4cd9-a68a-82470e72a6b2",
+  "title": "Footsteps, Human, Layer, Water Puddles, Sprint, Close"
+ },
+ {
+  "file": "gen/lib/punchA.mp3",
+  "id": "epidemic_sound:131d6755-aadd-4242-85af-ab785e113569",
+  "title": "Fight, Impact, Punch, Fist, Hard, Body Impact, Short 02"
+ },
+ {
+  "file": "gen/lib/punchAn1.mp3",
+  "id": "epidemic_sound:dd0aea41-dda2-4ceb-862f-978bf5cb89df",
+  "title": "Fight, Impact, Designed, Anime, Noise, Punch, Boxing 01"
+ },
+ {
+  "file": "gen/lib/punchAn4.mp3",
+  "id": "epidemic_sound:44e2252d-4711-4ea0-907c-e04af7b5aa8f",
+  "title": "Fight, Impact, Designed, Anime, Noise, Punch, Boxing 04"
+ },
+ {
+  "file": "gen/lib/punchAn6.mp3",
+  "id": "epidemic_sound:a8cb9f59-9796-446f-bd63-c969d73a627d",
+  "title": "Fight, Impact, Designed, Anime, Noise, Punch, Boxing 06"
+ },
+ {
+  "file": "gen/lib/punchB.mp3",
+  "id": "epidemic_sound:56d155fd-6a52-41a1-8399-fe2b88309c95",
+  "title": "Fight, Impact, Punch, Fist, Hard, Body Impact, Short 01"
+ },
+ {
+  "file": "gen/lib/punchHeavy.mp3",
+  "id": "epidemic_sound:8e49b75a-541b-42f7-9db8-091b757c0e46",
+  "title": "Fight, Impact, Impact, Punch, Heavy, Swish Attack"
+ },
+ {
+  "file": "gen/lib/rainHeavy.mp3",
+  "id": "epidemic_sound:f90fd9c4-ab9c-4e4c-939c-193cc65c427a",
+  "title": "Rain, General, Intense, Heavy"
+ },
+ {
+  "file": "gen/lib/rainShibuya.mp3",
+  "id": "epidemic_sound:63ee70ad-07a7-4b30-8687-6c219f102bb2",
+  "title": "Rain, General, Busy Street, City Night, Pedestrians, Car Bys, Traffic, Shibuya, Tokyo 01"
+ },
+ {
+  "file": "gen/lib/slap.mp3",
+  "id": "epidemic_sound:1e38eb2d-d409-44a1-9564-95c7a1518e67",
+  "title": "Fight, Impact, Slap, Hard"
+ },
+ {
+  "file": "gen/lib/sneakers.mp3",
+  "id": "epidemic_sound:4a0e032d-92a5-4385-b755-9fbcca7b14cf",
+  "title": "Footsteps, Human, Sneakers, Concrete, Walk, Close"
+ },
+ {
+  "file": "gen/lib/snow.mp3",
+  "id": "epidemic_sound:239b4d3d-0842-477d-a904-05a29c7545de",
+  "title": "Footsteps, Human, Walk In Snow, Slow 03"
+ },
+ {
+  "file": "gen/lib/train.mp3",
+  "id": "epidemic_sound:ee18543c-f99e-4262-83af-0e71a9201724",
+  "title": "Ambience, Urban, City, Skyline, Distant Train 01"
+ },
+ {
+  "file": "gen/lib/watch.mp3",
+  "id": "epidemic_sound:6467596e-741a-487d-8804-e5c2d242321f",
+  "title": "Clocks, Tick, Small Pocket Watch, Ticking"
+ },
+ {
+  "file": "gen/lib/waves.mp3",
+  "id": "epidemic_sound:fa45e86e-daf2-4c7b-8ec8-9b2a93802c87",
+  "title": "Water, Wave, Gentle Waves Splashing On Sandy Beach 01"
+ },
+ {
+  "file": "gen/lib/whoosh.mp3",
+  "id": "epidemic_sound:b12f4766-5c40-4138-8bdf-9613ff6629c9",
+  "title": "Swooshes, Swish, Cloth Movement, Tracksuit, Short, Fast, Arm Swing, Kick 02"
+ },
+ {
+  "file": "gen/lib/whooshAnime.mp3",
+  "id": "epidemic_sound:9a900a4d-1d51-410f-be3f-3085514c386a",
+  "title": "Swooshes, Whoosh, Designed, Anime, Whoosh, Impact"
+ },
+ {
+  "file": "gen/lib/whooshHeavy.mp3",
+  "id": "epidemic_sound:decbc8fc-40ab-4491-9559-53106b948f0f",
+  "title": "Swooshes, Whoosh, Heavy, Hard, Fast, Impact"
+ },
+ {
+  "file": "gen/lib/wind.mp3",
+  "id": "epidemic_sound:740d4729-2720-4868-b216-031e16eb42b3",
+  "title": "Ambience, Forest, Winter, Calm, Light Wind, Oslo, Ostmarka 01"
+ }
+]

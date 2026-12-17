@@ -1,0 +1,470 @@
+{
+ "wheel": {
+  "name": "wheel",
+  "pick": 1,
+  "fit": 8,
+  "quality": 8,
+  "main_hit_at": 2.8,
+  "best_part": [
+   0.0,
+   4.0
+  ],
+  "problem": "none"
+ },
+ "butterfly": {
+  "name": "butterfly",
+  "pick": 2,
+  "fit": 8,
+  "quality": 8,
+  "main_hit_at": null,
+  "best_part": [
+   0.0,
+   3.0
+  ],
+  "problem": "none"
+ },
+ "shards_float": {
+  "name": "shards_float",
+  "pick": 1,
+  "fit": 9,
+  "quality": 9,
+  "main_hit_at": null,
+  "best_part": [
+   0.0,
+   3.0
+  ],
+  "problem": "none"
+ },
+ "heartbeat": {
+  "name": "heartbeat",
+  "pick": 2,
+  "fit": 9,
+  "quality": 8,
+  "main_hit_at": 0.3,
+  "best_part": [
+   0.0,
+   2.8
+  ],
+  "problem": "none"
+ },
+ "energy_charge": {
+  "name": "energy_charge",
+  "pick": 1,
+  "fit": 7,
+  "quality": 8,
+  "main_hit_at": null,
+  "best_part": [
+   0.0,
+   3.0
+  ],
+  "problem": "none"
+ },
+ "void": {
+  "name": "void",
+  "pick": 1,
+  "fit": 8,
+  "quality": 8,
+  "main_hit_at": 0.3,
+  "best_part": [
+   0.0,
+   3.8
+  ],
+  "problem": "none"
+ },
+ "candle_paper": {
+  "name": "candle_paper",
+  "pick": 2,
+  "fit": 8,
+  "quality": 8,
+  "main_hit_at": null,
+  "best_part": [
+   0.0,
+   4.0
+  ],
+  "problem": "none"
+ },
+ "claw": {
+  "name": "claw",
+  "pick": 2,
+  "fit": 9,
+  "quality": 9,
+  "main_hit_at": 0.5,
+  "best_part": [
+   0.0,
+   2.0
+  ],
+  "problem": "none"
+ },
+ "clash": {
+  "name": "clash",
+  "pick": 1,
+  "fit": 9,
+  "quality": 9,
+  "main_hit_at": 1.4,
+  "best_part": [
+   0.0,
+   5.0
+  ],
+  "problem": "none"
+ },
+ "sand_glasses": {
+  "name": "sand_glasses",
+  "pick": 1,
+  "fit": 9,
+  "quality": 9,
+  "main_hit_at": 0.3,
+  "best_part": [
+   0.0,
+   1.3
+  ],
+  "problem": "none"
+ },
+ "mahoraga_roar": {
+  "name": "mahoraga_roar",
+  "pick": 1,
+  "fit": 9,
+  "quality": 8,
+  "main_hit_at": 0.4,
+  "best_part": [
+   0.0,
+   3.4
+  ],
+  "problem": "none"
+ },
+ "cheek_split": {
+  "name": "cheek_split",
+  "pick": 1,
+  "fit": 8,
+  "quality": 8,
+  "main_hit_at": 1.2,
+  "best_part": [
+   0.1,
+   1.8
+  ],
+  "problem": "none"
+ },
+ "lights_out": {
+  "name": "lights_out",
+  "pick": 2,
+  "fit": 9,
+  "quality": 8,
+  "main_hit_at": 3.1,
+  "best_part": [
+   0.0,
+   3.9
+  ],
+  "problem": "none"
+ },
+ "nail_shot": {
+  "name": "nail_shot",
+  "pick": 5,
+  "fit": 8,
+  "quality": 9,
+  "main_hit_at": 0.3,
+  "best_part": [
+   0.1,
+   1.3
+  ],
+  "problem": "none"
+ },
+ "blackflash": {
+  "name": "blackflash",
+  "pick": 2,
+  "fit": 9,
+  "quality": 8,
+  "main_hit_at": 1.2,
+  "best_part": [
+   0.0,
+   2.3
+  ],
+  "problem": "none"
+ },
+ "box_open": {
+  "name": "box_open",
+  "pick": 3,
+  "fit": 7,
+  "quality": 8,
+  "main_hit_at": 2.1,
+  "best_part": [
+   0.0,
+   2.5
+  ],
+  "problem": "none"
+ },
+ "shrine_rise": {
+  "name": "shrine_rise",
+  "pick": 1,
+  "fit": 8,
+  "quality": 8,
+  "main_hit_at": 2.7,
+  "best_part": [
+   0.0,
+   4.3
+  ],
+  "problem": "none"
+ },
+ "giant_hit": {
+  "name": "giant_hit",
+  "pick": 2,
+  "fit": 8,
+  "quality": 8,
+  "main_hit_at": 0.2,
+  "best_part": [
+   0.0,
+   2.2
+  ],
+  "problem": "none"
+ },
+ "ash": {
+  "name": "ash",
+  "pick": 1,
+  "fit": 9,
+  "quality": 8,
+  "main_hit_at": 0.5,
+  "best_part": [
+   0.1,
+   3.2
+  ],
+  "problem": "none"
+ },
+ "red_energy": {
+  "name": "red_energy",
+  "pick": 1,
+  "fit": 8,
+  "quality": 8,
+  "main_hit_at": 1.2,
+  "best_part": [
+   0.2,
+   2.4
+  ],
+  "problem": "none"
+ },
+ "shatter": {
+  "name": "shatter",
+  "pick": 1,
+  "fit": 8,
+  "quality": 8,
+  "main_hit_at": 0.2,
+  "best_part": [
+   0.0,
+   2.8
+  ],
+  "problem": "none"
+ },
+ "veil": {
+  "name": "veil",
+  "pick": 2,
+  "fit": 9,
+  "quality": 9,
+  "main_hit_at": 0.9,
+  "best_part": [
+   0.0,
+   3.6
+  ],
+  "problem": "none"
+ },
+ "nail_hit": {
+  "name": "nail_hit",
+  "pick": 1,
+  "fit": 7,
+  "quality": 7,
+  "main_hit_at": 1.1,
+  "best_part": [
+   0.9,
+   1.6
+  ],
+  "problem": "none"
+ },
+ "redblue": {
+  "name": "redblue",
+  "pick": 5,
+  "fit": 9,
+  "quality": 9,
+  "main_hit_at": null,
+  "best_part": [
+   0.2,
+   2.8
+  ],
+  "problem": "none"
+ },
+ "box_clamp": {
+  "name": "box_clamp",
+  "pick": 1,
+  "fit": 9,
+  "quality": 9,
+  "main_hit_at": 0.2,
+  "best_part": [
+   0.0,
+   2.0
+  ],
+  "problem": "none"
+ },
+ "detonation": {
+  "name": "detonation",
+  "pick": 1,
+  "fit": 8,
+  "quality": 8,
+  "main_hit_at": 2.5,
+  "best_part": [
+   1.5,
+   4.8
+  ],
+  "problem": "none"
+ },
+ "slash": {
+  "name": "slash",
+  "pick": 5,
+  "fit": 9,
+  "quality": 9,
+  "main_hit_at": 0.85,
+  "best_part": [
+   0.1,
+   1.4
+  ],
+  "problem": "none"
+ },
+ "warm_shimmer": {
+  "name": "warm_shimmer",
+  "pick": 3,
+  "fit": 4,
+  "quality": 6,
+  "main_hit_at": null,
+  "best_part": [
+   0.1,
+   2.5
+  ],
+  "problem": "wrong sound"
+ },
+ "title_hit": {
+  "name": "title_hit",
+  "pick": 1,
+  "fit": 9,
+  "quality": 9,
+  "main_hit_at": 0.3,
+  "best_part": [
+   0.1,
+   3.6
+  ],
+  "problem": "none"
+ },
+ "infinity": {
+  "name": "infinity",
+  "pick": 1,
+  "fit": 9,
+  "quality": 9,
+  "main_hit_at": null,
+  "best_part": [
+   0.4,
+   3.8
+  ],
+  "problem": "none"
+ },
+ "eyes_hover": {
+  "name": "eyes_hover",
+  "pick": 1,
+  "fit": 8,
+  "quality": 8,
+  "main_hit_at": null,
+  "best_part": [
+   0.2,
+   3.8
+  ],
+  "problem": "none"
+ },
+ "shadow_summon": {
+  "name": "shadow_summon",
+  "pick": 1,
+  "fit": 9,
+  "quality": 8,
+  "main_hit_at": 2.3,
+  "best_part": [
+   0.2,
+   2.9
+  ],
+  "problem": "none"
+ },
+ "purple_merge": {
+  "name": "purple_merge",
+  "pick": 1,
+  "fit": 8,
+  "quality": 8,
+  "main_hit_at": 2.0,
+  "best_part": [
+   0.0,
+   2.9
+  ],
+  "problem": "none"
+ },
+ "soul_dissolve": {
+  "name": "soul_dissolve",
+  "pick": 1,
+  "fit": 9,
+  "quality": 9,
+  "main_hit_at": null,
+  "best_part": [
+   0.2,
+   3.6
+  ],
+  "problem": "none"
+ },
+ "fire_ignite": {
+  "name": "fire_ignite",
+  "pick": 1,
+  "fit": 9,
+  "quality": 9,
+  "main_hit_at": 0.7,
+  "best_part": [
+   0.1,
+   2.8
+  ],
+  "problem": "none"
+ },
+ "wheel_break": {
+  "name": "wheel_break",
+  "pick": 1,
+  "fit": 9,
+  "quality": 9,
+  "main_hit_at": 1.8,
+  "best_part": [
+   0.2,
+   3.8
+  ],
+  "problem": "none"
+ },
+ "stamp": {
+  "name": "stamp",
+  "pick": 4,
+  "fit": 8,
+  "quality": 8,
+  "main_hit_at": 0.4,
+  "best_part": [
+   0.2,
+   0.9
+  ],
+  "problem": "none"
+ },
+ "glass_crack": {
+  "name": "glass_crack",
+  "pick": 3,
+  "fit": 9,
+  "quality": 9,
+  "main_hit_at": 0.6,
+  "best_part": [
+   0.0,
+   1.6
+  ],
+  "problem": "none"
+ },
+ "camera_flash": {
+  "name": "camera_flash",
+  "pick": 3,
+  "fit": 9,
+  "quality": 8,
+  "main_hit_at": 0.2,
+  "best_part": [
+   0.1,
+   1.8
+  ],
+  "problem": "none"
+ }
+}

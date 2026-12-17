@@ -1,0 +1,12 @@
+You are the Japanese voice director of a TV-anime short film, doing take selection. In the current folder: reference voices ref_nanami.wav, ref_utahime.wav (the cast voice of each character), and three takes of every line below. Open EVERY wav with your file viewing tool and LISTEN. Do not run commands, do not write files.
+
+Lines:
+- a01 (nanami) intended 「残業ですね。」 (Overtime, then.). Direction: flat, dry sigh of a tired office worker, 1.1 seconds in total. Room: rain. Window on screen: 1.25 s. Takes: a01_1.wav 1.45s, a01_2.wav 1.53s, a01_3.wav 1.49s
+- a02 (nanami) intended 「渋谷に、帳が降りました。」 (A veil has come down over Shibuya.). Direction: reporting into a phone, level, grave, 2 seconds in total. Room: phone. Window on screen: 2.15 s. Takes: a02_1.wav 2.00s, a02_2.wav 1.89s, a02_3.wav 2.23s
+- a03 (nanami) intended 「ああ……海が、見たかった。」 (Ah... I wanted to see the sea.). Direction: dying, completely at peace, almost whispering, 2.4 seconds. Room: inner. Window on screen: 2.60 s. Takes: a03_1.wav 2.45s, a03_2.wav 2.40s, a03_3.wav 2.29s
+- a04 (nanami) intended 「虎杖君。あとは、頼みます。」 (Itadori. The rest is yours.). Direction: gentle farewell, faint smile, 2.2 seconds. Room: inner. Window on screen: 2.30 s. Takes: a04_1.wav 2.87s, a04_2.wav 2.82s, a04_3.wav 2.82s
+- u01 (utahime) intended 「おかえり。」 (Welcome home.). Direction: tender, close, whispered, 0.8 seconds. Room: close. Window on screen: 0.95 s. Takes: u01_1.wav 0.87s, u01_2.wav 0.91s, u01_3.wav 0.87s
+
+For every take judge: the exact Japanese you hear (wrong, missing or extra words?), whether it is the SAME voice as that character's ref file (pitch, timbre, age), acting truth for the direction, and cleanliness (noise, music, artefacts, cut-off).
+A take longer than its window is fine if the extra is a natural breath or tail; say if it must be sped up.
+Return ONLY JSON: {"lines":[{"id":"..","takes":[{"n":1,"heard":"..","words_ok":true,"same_voice":0-10,"acting":0-10,"clean":0-10,"note":".."}],"pick":n,"why":".."}]}. If you cannot hear a file, say CANNOT HEAR for it.

@@ -1,0 +1,128 @@
+[
+ {
+  "out": "gen/music/m1.mp3",
+  "model": "elevenlabs_music_v2_5",
+  "params": {
+   "duration": "120",
+   "force_instrumental": "true",
+   "prompt": "Original instrumental score for a 2-minute dark-fantasy anime film. Exactly 160 BPM, 4/4, A minor turning to C major at the end. One simple recurring five-note melody ties everything together: first on music box, later on electric guitar, strings, choir, solo piano. Hard, clean section changes exactly at these times. 0:00-0:06 ominous: sub drone, bowed contrabass, shakuhachi breath, one huge taiko hit at 0:03 and one at 0:04.5. 0:06-0:24 sunny school-days groove: bright clean guitar, pizzicato, glockenspiel, then a light J-rock band with bass and crisp drums, playful and warm. 0:24-0:33 dread: drums drop out, low pulsing synth bass, dark strings rising. 0:33-0:48 full battle: double-kick rock drums, distorted guitars, taiko, brass stabs. 0:48-0:57 awe: sleek half-time trap-orchestral groove, then weightless high choir, then harsh brass collapse. 0:57-1:06 farewell: solo piano, soft strings, acoustic guitar, very tender, almost no rhythm. 1:06-1:12 grief: low cello drone, heartbeat drum, strings swelling to a scream. 1:12-1:18 evil shrine: deep male choir, gongs, biwa. 1:18-1:39 the biggest battle climax: full rock band, orchestra, taiko, choir singing the melody. 1:39-1:46 sudden silence, then fragile solo piano in snow. 1:46-2:00 warm homecoming in C major: acoustic guitar, strings, piano, music box, gentle ritardando and a final resolved chord fading out. Film-mix quality, wide, punchy, no vocals with words."
+  }
+ },
+ {
+  "out": "gen/music/m2.mp3",
+  "model": "elevenlabs_music_v2_5",
+  "params": {
+   "duration": "120",
+   "force_instrumental": "true",
+   "prompt": "Original instrumental score for a 2-minute dark-fantasy anime film. Exactly 160 BPM, 4/4, A minor turning to C major at the end. One simple recurring five-note melody ties everything together: first on music box, later on electric guitar, strings, choir, solo piano. Hard, clean section changes exactly at these times. 0:00-0:06 ominous: sub drone, bowed contrabass, shakuhachi breath, one huge taiko hit at 0:03 and one at 0:04.5. 0:06-0:24 sunny school-days groove: bright clean guitar, pizzicato, glockenspiel, then a light J-rock band with bass and crisp drums, playful and warm. 0:24-0:33 dread: drums drop out, low pulsing synth bass, dark strings rising. 0:33-0:48 full battle: double-kick rock drums, distorted guitars, taiko, brass stabs. 0:48-0:57 awe: sleek half-time trap-orchestral groove, then weightless high choir, then harsh brass collapse. 0:57-1:06 farewell: solo piano, soft strings, acoustic guitar, very tender, almost no rhythm. 1:06-1:12 grief: low cello drone, heartbeat drum, strings swelling to a scream. 1:12-1:18 evil shrine: deep male choir, gongs, biwa. 1:18-1:39 the biggest battle climax: full rock band, orchestra, taiko, choir singing the melody. 1:39-1:46 sudden silence, then fragile solo piano in snow. 1:46-2:00 warm homecoming in C major: acoustic guitar, strings, piano, music box, gentle ritardando and a final resolved chord fading out. Film-mix quality, wide, punchy, no vocals with words."
+  }
+ },
+ {
+  "out": "gen/music/m3.mp3",
+  "model": "elevenlabs_music_v2_5",
+  "params": {
+   "duration": "120",
+   "force_instrumental": "true",
+   "prompt": "Instrumental modern anime soundtrack suite, 160 BPM, A minor, shamisen and koto fused with a live rock band, taiko and full orchestra. One memorable melody returns in every section. Timed structure: intro 6 seconds, dark and hollow, two giant drum hits; 18 seconds of breezy happy slice-of-life band music with clean guitar and handclaps; 9 seconds of night-rain suspense with pulsing bass; 15 seconds of furious fight rock; 9 seconds of cool, confident, glittering wonder ending in a violent stop; 9 seconds of quiet seaside goodbye on piano and acoustic guitar; 6 seconds of heartbreak swelling strings; 6 seconds of demonic temple with low chanting choir and gong; 21 seconds of the largest, fastest battle climax with choir, guitars and taiko; 7 seconds of near silence with lonely piano notes; 14 seconds of warm springtime reunion in major key with acoustic guitar, strings and music box, ending on a peaceful final chord. Precise hard cuts between sections, dynamic contrast, cinematic mix."
+  }
+ },
+ {
+  "out": "gen/music/m4.mp3",
+  "model": "elevenlabs_music_v2_5",
+  "params": {
+   "duration": "120",
+   "force_instrumental": "true",
+   "prompt": "Instrumental modern anime soundtrack suite, 160 BPM, A minor, shamisen and koto fused with a live rock band, taiko and full orchestra. One memorable melody returns in every section. Timed structure: intro 6 seconds, dark and hollow, two giant drum hits; 18 seconds of breezy happy slice-of-life band music with clean guitar and handclaps; 9 seconds of night-rain suspense with pulsing bass; 15 seconds of furious fight rock; 9 seconds of cool, confident, glittering wonder ending in a violent stop; 9 seconds of quiet seaside goodbye on piano and acoustic guitar; 6 seconds of heartbreak swelling strings; 6 seconds of demonic temple with low chanting choir and gong; 21 seconds of the largest, fastest battle climax with choir, guitars and taiko; 7 seconds of near silence with lonely piano notes; 14 seconds of warm springtime reunion in major key with acoustic guitar, strings and music box, ending on a peaceful final chord. Precise hard cuts between sections, dynamic contrast, cinematic mix."
+  }
+ },
+ {
+  "out": "gen/music/m5.mp3",
+  "model": "elevenlabs_music_v2_5",
+  "params": {
+   "duration": "48",
+   "prompt": "Climactic Japanese anime rock anthem chorus, 160 BPM, A minor lifting to C major, powerful emotional young female Japanese vocalist, distorted guitars, fast live drums, taiko, soaring strings. Starts immediately at full energy.",
+   "lyrics": "[Chorus]\n呪いをほどいて 祝いに変えて\n君の名前を 呼ぶよ\n朝が来るまで もう一度\n\n[Outro, soft acoustic guitar and piano, tender]\n君の手が あたたかい\nただいま おかえり\nまた明日"
+  }
+ },
+ {
+  "out": "gen/music/m6.mp3",
+  "model": "elevenlabs_music_v2_5",
+  "params": {
+   "duration": "48",
+   "prompt": "Climactic Japanese anime rock anthem chorus, 160 BPM, A minor lifting to C major, powerful emotional young female Japanese vocalist, distorted guitars, fast live drums, taiko, soaring strings. Starts immediately at full energy.",
+   "lyrics": "[Chorus]\n呪いをほどいて 祝いに変えて\n君の名前を 呼ぶよ\n朝が来るまで もう一度\n\n[Outro, soft acoustic guitar and piano, tender]\n君の手が あたたかい\nただいま おかえり\nまた明日"
+  }
+ },
+ {
+  "out": "gen/music/m11.mp3",
+  "model": "elevenlabs_music_v2_5",
+  "params": {
+   "duration": "12",
+   "force_instrumental": "true",
+   "prompt": "Dark ritual film cue, A minor, 160 BPM half-time. Starts instantly with one enormous temple gong. Very low Japanese monks' throat drone, biwa strikes with bite, deep taiko heartbeat, creaking ancient wood, bowed metal. Evil, sacred, slow and crushing, growing every bar with low brass until a violent swell at 6 seconds, then full savage taiko and low brass. Cinematic, spacious, no melody in major, no pop drums."
+  }
+ },
+ {
+  "out": "gen/music/m12.mp3",
+  "model": "elevenlabs_music_v2_5",
+  "params": {
+   "duration": "12",
+   "force_instrumental": "true",
+   "prompt": "Dark ritual film cue, A minor, 160 BPM half-time. Starts instantly with one enormous temple gong. Very low Japanese monks' throat drone, biwa strikes with bite, deep taiko heartbeat, creaking ancient wood, bowed metal. Evil, sacred, slow and crushing, growing every bar with low brass until a violent swell at 6 seconds, then full savage taiko and low brass. Cinematic, spacious, no melody in major, no pop drums."
+  }
+ },
+ {
+  "out": "gen/music/m13.mp3",
+  "model": "elevenlabs_music_v2_5",
+  "params": {
+   "duration": "9",
+   "force_instrumental": "true",
+   "prompt": "Horror film betrayal cue, A minor, 160 BPM. Starts instantly with a brutal dissonant low brass and string cluster hit, then tightening tremolo strings, detuned metallic pulses like chains locking, pitch sliding down, ending in one huge closing slam at 3 seconds followed by a hollow dark tail. No pop drums, no melody."
+  }
+ },
+ {
+  "out": "gen/music/m14.mp3",
+  "model": "elevenlabs_music_v2_5",
+  "params": {
+   "duration": "9",
+   "force_instrumental": "true",
+   "prompt": "Horror film betrayal cue, A minor, 160 BPM. Starts instantly with a brutal dissonant low brass and string cluster hit, then tightening tremolo strings, detuned metallic pulses like chains locking, pitch sliding down, ending in one huge closing slam at 3 seconds followed by a hollow dark tail. No pop drums, no melody."
+  }
+ },
+ {
+  "out": "gen/music/m15.mp3",
+  "model": "elevenlabs_music_v2_5",
+  "params": {
+   "duration": "9",
+   "force_instrumental": "true",
+   "prompt": "Cool rainy-night noir jazz groove for an anime film, A minor, exactly 160 BPM. Starts instantly on the downbeat: walking upright bass, brushed ride cymbal, soft finger snaps, moody Rhodes chords, one lonely muted trumpet phrase. Stylish, dry, restrained, professional, spacious."
+  }
+ },
+ {
+  "out": "gen/music/m16.mp3",
+  "model": "elevenlabs_music_v2_5",
+  "params": {
+   "duration": "9",
+   "force_instrumental": "true",
+   "prompt": "Cool rainy-night noir jazz groove for an anime film, A minor, exactly 160 BPM. Starts instantly on the downbeat: walking upright bass, brushed ride cymbal, soft finger snaps, moody Rhodes chords, one lonely muted trumpet phrase. Stylish, dry, restrained, professional, spacious."
+  }
+ },
+ {
+  "out": "gen/music/m17.mp3",
+  "model": "elevenlabs_music_v2_5",
+  "params": {
+   "duration": "18",
+   "force_instrumental": "true",
+   "prompt": "Final scene of an anime film, warm and tender, A major, 160 BPM felt in a slow half-time. Solo music box plays a simple lullaby, joined by soft felt piano, nylon guitar and a warm string pad. Sleepy afternoon in a meadow, friends safe at home. Slows gently and ends on one clear, peaceful final chord at 13 seconds that rings out to silence. No drums, no vocals."
+  }
+ },
+ {
+  "out": "gen/music/m18.mp3",
+  "model": "elevenlabs_music_v2_5",
+  "params": {
+   "duration": "18",
+   "force_instrumental": "true",
+   "prompt": "Final scene of an anime film, warm and tender, A major, 160 BPM felt in a slow half-time. Solo music box plays a simple lullaby, joined by soft felt piano, nylon guitar and a warm string pad. Sleepy afternoon in a meadow, friends safe at home. Slows gently and ends on one clear, peaceful final chord at 13 seconds that rings out to silence. No drums, no vocals."
+  }
+ }
+]

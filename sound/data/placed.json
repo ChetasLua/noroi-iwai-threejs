@@ -1,0 +1,2436 @@
+{
+ "music": [
+  {
+   "film": [
+    0.0,
+    6.0
+   ],
+   "take": "m4",
+   "at": 0.0,
+   "gain": -2.4
+  },
+  {
+   "film": [
+    6.0,
+    16.45
+   ],
+   "take": "m4",
+   "at": 6.0,
+   "gain": -5.8
+  },
+  {
+   "film": [
+    18.0,
+    21.0
+   ],
+   "take": "m16",
+   "at": 0.0,
+   "gain": -7.9
+  },
+  {
+   "film": [
+    21.0,
+    24.0
+   ],
+   "take": "m4",
+   "at": 21.0,
+   "gain": -6.5
+  },
+  {
+   "film": [
+    24.0,
+    30.0
+   ],
+   "take": "m1",
+   "at": 30.19,
+   "gain": -0.8
+  },
+  {
+   "film": [
+    30.0,
+    33.0
+   ],
+   "take": "m4",
+   "at": 30.0,
+   "gain": -3.5
+  },
+  {
+   "film": [
+    33.0,
+    51.0
+   ],
+   "take": "m4",
+   "at": 33.0,
+   "gain": -9.1
+  },
+  {
+   "film": [
+    51.0,
+    54.0
+   ],
+   "take": "m1",
+   "at": 78.19,
+   "gain": -3.6
+  },
+  {
+   "film": [
+    54.0,
+    57.0
+   ],
+   "take": "m14",
+   "at": 0.0,
+   "gain": -6.9
+  },
+  {
+   "film": [
+    57.0,
+    66.0
+   ],
+   "take": "m1",
+   "at": 57.19,
+   "gain": 5.1
+  },
+  {
+   "film": [
+    66.0,
+    72.0
+   ],
+   "take": "m1",
+   "at": 66.19,
+   "gain": 0.7
+  },
+  {
+   "film": [
+    72.0,
+    78.0
+   ],
+   "take": "m11",
+   "at": 0.0,
+   "gain": -0.6
+  },
+  {
+   "film": [
+    78.0,
+    87.0
+   ],
+   "take": "m1",
+   "at": 78.19,
+   "gain": -8.6
+  },
+  {
+   "film": [
+    87.0,
+    90.0
+   ],
+   "take": "m1",
+   "at": 105.19,
+   "gain": -3.2
+  },
+  {
+   "film": [
+    90.0,
+    98.27
+   ],
+   "take": "m5",
+   "at": 0.0,
+   "gain": -7.3
+  },
+  {
+   "film": [
+    100.5,
+    106.5
+   ],
+   "take": "m3",
+   "at": 102.0,
+   "gain": -9.8
+  },
+  {
+   "film": [
+    106.5,
+    112.25
+   ],
+   "take": "m4",
+   "at": 105.0,
+   "gain": 9.9
+  },
+  {
+   "film": [
+    112.5,
+    120.0
+   ],
+   "take": "m18",
+   "at": 7.3,
+   "gain": -8.2
+  }
+ ],
+ "lines": [
+  {
+   "id": "s01",
+   "who": "sukuna",
+   "take": 1,
+   "start": 3.22,
+   "end": 4.268,
+   "ja": "ククク……",
+   "en": "(low chuckle)",
+   "pan": null,
+   "gain": 3.1
+  },
+  {
+   "id": "y01",
+   "who": "yuji",
+   "take": 1,
+   "start": 6.45,
+   "end": 8.929,
+   "ja": "先生ー！ 起きてー！",
+   "en": "Sensei! Wake up!",
+   "pan": null,
+   "gain": -5.5
+  },
+  {
+   "id": "y02",
+   "who": "yuji",
+   "take": 3,
+   "start": 10.2,
+   "end": 11.868,
+   "ja": "今日も肉食おうぜ、肉！",
+   "en": "Let's get meat again tonight. Meat!",
+   "pan": -0.0,
+   "gain": -1.7
+  },
+  {
+   "id": "s02",
+   "who": "sukuna",
+   "take": 1,
+   "start": 12.05,
+   "end": 13.312,
+   "ja": "俺にも食わせろ、小僧。",
+   "en": "Feed me too, brat.",
+   "pan": null,
+   "gain": -0.8
+  },
+  {
+   "id": "n01",
+   "who": "nobara",
+   "take": 3,
+   "start": 13.5,
+   "end": 14.4,
+   "ja": "うわ、キモッ！",
+   "en": "Ugh, gross!",
+   "pan": 0.02,
+   "gain": 0.3
+  },
+  {
+   "id": "y03",
+   "who": "yuji",
+   "take": 3,
+   "start": 14.28,
+   "end": 15.0,
+   "ja": "わりぃ！",
+   "en": "My bad!",
+   "pan": -0.01,
+   "gain": -4.5
+  },
+  {
+   "id": "g01",
+   "who": "gojo",
+   "take": 2,
+   "start": 15.95,
+   "end": 16.879,
+   "ja": "下がってて。",
+   "en": "Stand back.",
+   "pan": 0.0,
+   "gain": -2.9
+  },
+  {
+   "id": "a01",
+   "who": "nanami",
+   "take": 3,
+   "start": 19.45,
+   "end": 20.886,
+   "ja": "残業ですね。",
+   "en": "Overtime, then.",
+   "pan": null,
+   "gain": -1.4
+  },
+  {
+   "id": "y04",
+   "who": "yuji",
+   "take": 3,
+   "start": 21.1,
+   "end": 22.906,
+   "ja": "またさ、みんなで来ような！",
+   "en": "Let's all come here again!",
+   "pan": -0.07,
+   "gain": -1.8
+  },
+  {
+   "id": "g02",
+   "who": "gojo",
+   "take": 1,
+   "start": 23.0,
+   "end": 23.68,
+   "ja": "また明日。",
+   "en": "See you tomorrow.",
+   "pan": 0.01,
+   "gain": -3.8
+  },
+  {
+   "id": "a02",
+   "who": "nanami",
+   "take": 1,
+   "start": 24.75,
+   "end": 26.684,
+   "ja": "渋谷に、帳が降りました。",
+   "en": "A veil has come down over Shibuya.",
+   "pan": null,
+   "gain": -1.0
+  },
+  {
+   "id": "y05",
+   "who": "yuji",
+   "take": 2,
+   "start": 27.5,
+   "end": 28.931,
+   "ja": "なんだよ、これ……",
+   "en": "What is this...",
+   "pan": -0.01,
+   "gain": -0.7
+  },
+  {
+   "id": "s03",
+   "who": "sukuna",
+   "take": 1,
+   "start": 28.7,
+   "end": 29.936,
+   "ja": "代われ、小僧。",
+   "en": "Trade with me, brat.",
+   "pan": null,
+   "gain": -4.7
+  },
+  {
+   "id": "n02",
+   "who": "nobara",
+   "take": 3,
+   "start": 30.55,
+   "end": 31.215,
+   "ja": "そこッ！",
+   "en": "There!",
+   "pan": 0.02,
+   "gain": -1.0
+  },
+  {
+   "id": "m01",
+   "who": "megumi",
+   "take": 2,
+   "start": 32.1,
+   "end": 32.759,
+   "ja": "玉犬。",
+   "en": "Divine Dogs.",
+   "pan": 0.01,
+   "gain": -3.8
+  },
+  {
+   "id": "n03",
+   "who": "nobara",
+   "take": 1,
+   "start": 38.18,
+   "end": 38.605,
+   "ja": "今ッ！",
+   "en": "Now!",
+   "pan": 0.04,
+   "gain": -4.2
+  },
+  {
+   "id": "y06",
+   "who": "yuji",
+   "take": 1,
+   "start": 39.0,
+   "end": 40.1,
+   "ja": "うおおおおッ！",
+   "en": "(roar)",
+   "pan": -0.04,
+   "gain": 0.3
+  },
+  {
+   "id": "y07",
+   "who": "yuji",
+   "take": 3,
+   "start": 45.05,
+   "end": 46.281,
+   "ja": "みんなを……",
+   "en": "Give them...",
+   "pan": -0.03,
+   "gain": -2.5
+  },
+  {
+   "id": "y08",
+   "who": "yuji",
+   "take": 1,
+   "start": 46.6,
+   "end": 47.436,
+   "ja": "返せッ！",
+   "en": "...back!",
+   "pan": 0.02,
+   "gain": -0.5
+  },
+  {
+   "id": "g03",
+   "who": "gojo",
+   "take": 2,
+   "start": 48.15,
+   "end": 49.639,
+   "ja": "よくやった、悠仁。",
+   "en": "You did well, Yuji.",
+   "pan": 0.02,
+   "gain": -0.3
+  },
+  {
+   "id": "g04",
+   "who": "gojo",
+   "take": 1,
+   "start": 50.0,
+   "end": 50.799,
+   "ja": "茈。",
+   "en": "Purple.",
+   "pan": -0.01,
+   "gain": 0.0
+  },
+  {
+   "id": "g05",
+   "who": "gojo",
+   "take": 2,
+   "start": 54.4,
+   "end": 55.05,
+   "ja": "なっ……",
+   "en": "What--",
+   "pan": 0.07,
+   "gain": -2.2
+  },
+  {
+   "id": "g06",
+   "who": "gojo",
+   "take": 2,
+   "start": 55.0,
+   "end": 56.805,
+   "ja": "みんな……頼んだよ。",
+   "en": "Everyone... it's up to you now.",
+   "pan": 0.04,
+   "gain": -3.3
+  },
+  {
+   "id": "a03",
+   "who": "nanami",
+   "take": 1,
+   "start": 59.7,
+   "end": 61.346,
+   "ja": "……海が、見たかった。",
+   "en": "...I wanted to see the sea.",
+   "pan": null,
+   "gain": -7.1
+  },
+  {
+   "id": "a04",
+   "who": "nanami",
+   "take": 2,
+   "start": 63.05,
+   "end": 65.833,
+   "ja": "虎杖君。あとは、頼みます。",
+   "en": "Itadori. The rest is yours.",
+   "pan": null,
+   "gain": -5.1
+  },
+  {
+   "id": "y09",
+   "who": "yuji",
+   "take": 2,
+   "start": 66.75,
+   "end": 68.636,
+   "ja": "ナナミン……",
+   "en": "Nanamin...",
+   "pan": 0.01,
+   "gain": -4.6
+  },
+  {
+   "id": "y10",
+   "who": "yuji",
+   "take": 2,
+   "start": 69.1,
+   "end": 70.293,
+   "ja": "なんで……",
+   "en": "Why...",
+   "pan": -0.04,
+   "gain": -5.2
+  },
+  {
+   "id": "y11",
+   "who": "yuji",
+   "take": 1,
+   "start": 70.3,
+   "end": 71.97,
+   "ja": "うああああああッ！",
+   "en": "(scream)",
+   "pan": 0.02,
+   "gain": 1.2
+  },
+  {
+   "id": "s04",
+   "who": "sukuna",
+   "take": 1,
+   "start": 72.1,
+   "end": 73.711,
+   "ja": "いい声で鳴く。",
+   "en": "You cry so beautifully.",
+   "pan": 0.02,
+   "gain": -2.2
+  },
+  {
+   "id": "s05",
+   "who": "sukuna",
+   "take": 2,
+   "start": 73.85,
+   "end": 75.011,
+   "ja": "さあ、ひれ伏せ。",
+   "en": "Now. Kneel.",
+   "pan": 0.0,
+   "gain": -3.5
+  },
+  {
+   "id": "s06",
+   "who": "sukuna",
+   "take": 2,
+   "start": 75.35,
+   "end": 77.31,
+   "ja": "伏魔御廚子。",
+   "en": "Malevolent Shrine.",
+   "pan": 0.0,
+   "gain": -1.6
+  },
+  {
+   "id": "s07",
+   "who": "sukuna",
+   "take": 2,
+   "start": 78.15,
+   "end": 79.803,
+   "ja": "ハーッハッハッハッ！",
+   "en": "(laughs)",
+   "pan": 0.01,
+   "gain": 0.5
+  },
+  {
+   "id": "s08",
+   "who": "sukuna",
+   "take": 3,
+   "start": 82.3,
+   "end": 83.374,
+   "ja": "面白い。",
+   "en": "Interesting.",
+   "pan": -0.09,
+   "gain": 1.9
+  },
+  {
+   "id": "y12",
+   "who": "yuji",
+   "take": 2,
+   "start": 87.05,
+   "end": 89.127,
+   "ja": "まだ……立てる。",
+   "en": "I can... still stand.",
+   "pan": 0.03,
+   "gain": -2.3
+  },
+  {
+   "id": "y14",
+   "who": "yuji",
+   "take": 2,
+   "start": 90.05,
+   "end": 91.354,
+   "ja": "おおおおッ！",
+   "en": "(roar)",
+   "pan": -0.01,
+   "gain": -0.0
+  },
+  {
+   "id": "y15",
+   "who": "yuji",
+   "take": 1,
+   "start": 96.0,
+   "end": 97.091,
+   "ja": "これで、終わりだ！",
+   "en": "This ends it!",
+   "pan": -0.03,
+   "gain": -0.2
+  },
+  {
+   "id": "s09",
+   "who": "sukuna",
+   "take": 3,
+   "start": 97.0,
+   "end": 98.057,
+   "ja": "来い、小僧！",
+   "en": "Come on, brat!",
+   "pan": 0.03,
+   "gain": 0.9
+  },
+  {
+   "id": "y16",
+   "who": "yuji",
+   "take": 2,
+   "start": 97.9,
+   "end": 98.97,
+   "ja": "うおおおおおッ！",
+   "en": "(roar)",
+   "pan": -0.09,
+   "gain": 2.0
+  },
+  {
+   "id": "s10",
+   "who": "sukuna",
+   "take": 2,
+   "start": 99.35,
+   "end": 100.472,
+   "ja": "……つまらん。",
+   "en": "...How dull.",
+   "pan": 0.15,
+   "gain": -5.6
+  },
+  {
+   "id": "y17",
+   "who": "yuji",
+   "take": 2,
+   "start": 100.75,
+   "end": 101.948,
+   "ja": "終わった……",
+   "en": "It's over...",
+   "pan": -0.01,
+   "gain": -2.7
+  },
+  {
+   "id": "m02",
+   "who": "megumi",
+   "take": 1,
+   "start": 102.2,
+   "end": 102.903,
+   "ja": "虎杖。",
+   "en": "Itadori.",
+   "pan": -0.08,
+   "gain": -4.3
+  },
+  {
+   "id": "n04",
+   "who": "nobara",
+   "take": 2,
+   "start": 102.95,
+   "end": 104.514,
+   "ja": "何泣いてんのよ、バカ。",
+   "en": "What are you crying for, dummy?",
+   "pan": 0.11,
+   "gain": -3.7
+  },
+  {
+   "id": "m03",
+   "who": "megumi",
+   "take": 2,
+   "start": 104.6,
+   "end": 105.321,
+   "ja": "立てるか。",
+   "en": "Can you stand?",
+   "pan": -0.09,
+   "gain": -6.2
+  },
+  {
+   "id": "y18",
+   "who": "yuji",
+   "take": 1,
+   "start": 105.3,
+   "end": 106.5,
+   "ja": "うん……帰ろう。",
+   "en": "Yeah... let's go home.",
+   "pan": -0.0,
+   "gain": -8.5
+  },
+  {
+   "id": "g07",
+   "who": "gojo",
+   "take": 2,
+   "start": 106.85,
+   "end": 108.799,
+   "ja": "はーい！笑って〜！",
+   "en": "Okay, smile!",
+   "pan": 0.19,
+   "gain": -3.2
+  },
+  {
+   "id": "u01",
+   "who": "utahime",
+   "take": 1,
+   "start": 109.65,
+   "end": 110.446,
+   "ja": "おかえり。",
+   "en": "Welcome home.",
+   "pan": 0.11,
+   "gain": -8.8
+  },
+  {
+   "id": "g08",
+   "who": "gojo",
+   "take": 2,
+   "start": 111.75,
+   "end": 112.396,
+   "ja": "……ただいま。",
+   "en": "...I'm home.",
+   "pan": -0.06,
+   "gain": -7.8
+  },
+  {
+   "id": "y19",
+   "who": "yuji",
+   "take": 1,
+   "start": 113.8,
+   "end": 115.518,
+   "ja": "……また明日……",
+   "en": "...See you tomorrow...",
+   "pan": null,
+   "gain": -9.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "wheel",
+   "at": 0.0,
+   "gain": -8
+  },
+  {
+   "name": "red_energy",
+   "at": 3.0,
+   "gain": -10
+  },
+  {
+   "name": "title_hit",
+   "at": 4.5,
+   "gain": -7
+  },
+  {
+   "name": "brush#1",
+   "at": 4.56,
+   "gain": -11
+  },
+  {
+   "name": "brush#3",
+   "at": 5.02,
+   "gain": -10
+  },
+  {
+   "name": "butterfly",
+   "at": 6.2,
+   "gain": -17
+  },
+  {
+   "name": "sneaker#0",
+   "at": 9.025,
+   "gain": -15
+  },
+  {
+   "name": "sneaker#1",
+   "at": 9.147,
+   "gain": -16
+  },
+  {
+   "name": "sneaker#2",
+   "at": 9.238,
+   "gain": -17
+  },
+  {
+   "name": "sneaker#3",
+   "at": 9.513,
+   "gain": -15
+  },
+  {
+   "name": "sneaker#4",
+   "at": 9.608,
+   "gain": -16
+  },
+  {
+   "name": "sneaker#5",
+   "at": 9.667,
+   "gain": -17
+  },
+  {
+   "name": "sneaker#6",
+   "at": 10.001,
+   "gain": -15
+  },
+  {
+   "name": "sneaker#7",
+   "at": 10.07,
+   "gain": -16
+  },
+  {
+   "name": "sneaker#8",
+   "at": 10.096,
+   "gain": -17
+  },
+  {
+   "name": "sneaker#9",
+   "at": 10.489,
+   "gain": -15
+  },
+  {
+   "name": "sneaker#10",
+   "at": 10.525,
+   "gain": -16
+  },
+  {
+   "name": "sneaker#11",
+   "at": 10.532,
+   "gain": -17
+  },
+  {
+   "name": "sneaker#12",
+   "at": 10.955,
+   "gain": -15
+  },
+  {
+   "name": "sneaker#13",
+   "at": 10.977,
+   "gain": -16
+  },
+  {
+   "name": "sneaker#14",
+   "at": 10.994,
+   "gain": -17
+  },
+  {
+   "name": "sneaker#15",
+   "at": 11.384,
+   "gain": -15
+  },
+  {
+   "name": "sneaker#16",
+   "at": 11.455,
+   "gain": -16
+  },
+  {
+   "name": "sneaker#17",
+   "at": 11.464,
+   "gain": -17
+  },
+  {
+   "name": "sneaker#18",
+   "at": 11.813,
+   "gain": -15
+  },
+  {
+   "name": "sneaker#19",
+   "at": 11.917,
+   "gain": -16
+  },
+  {
+   "name": "sneaker#20",
+   "at": 11.952,
+   "gain": -17
+  },
+  {
+   "name": "cheek_split",
+   "at": 12.45,
+   "gain": -11
+  },
+  {
+   "name": "sleeve#2",
+   "at": 13.131,
+   "gain": -20
+  },
+  {
+   "name": "whoosh#2",
+   "at": 13.27,
+   "gain": -15
+  },
+  {
+   "name": "slap#0",
+   "at": 13.308,
+   "gain": -5
+  },
+  {
+   "name": "punchB#2",
+   "at": 13.31,
+   "gain": -15
+  },
+  {
+   "name": "cloth#1",
+   "at": 15.15,
+   "gain": -14
+  },
+  {
+   "name": "sleeve#3",
+   "at": 16.05,
+   "gain": -14
+  },
+  {
+   "name": "glass_crack",
+   "at": 16.75,
+   "gain": -13
+  },
+  {
+   "name": "shatter",
+   "at": 17.048,
+   "gain": -3
+  },
+  {
+   "name": "punchHeavy#0",
+   "at": 17.05,
+   "gain": -4
+  },
+  {
+   "name": "void",
+   "at": 17.1,
+   "gain": -8
+  },
+  {
+   "name": "shards_float",
+   "at": 17.2,
+   "gain": -12
+  },
+  {
+   "name": "infinity",
+   "at": 17.0,
+   "gain": -11
+  },
+  {
+   "name": "shards_float",
+   "at": 17.45,
+   "gain": -17
+  },
+  {
+   "name": "sleeve#4",
+   "at": 18.212,
+   "gain": -21
+  },
+  {
+   "name": "tick#2",
+   "at": 18.56,
+   "gain": -7
+  },
+  {
+   "name": "tick#3",
+   "at": 18.94,
+   "gain": -7
+  },
+  {
+   "name": "tick#4",
+   "at": 19.125,
+   "gain": -2
+  },
+  {
+   "name": "tick#5",
+   "at": 19.31,
+   "gain": -7
+  },
+  {
+   "name": "tick#6",
+   "at": 19.69,
+   "gain": -7
+  },
+  {
+   "name": "tick#7",
+   "at": 20.06,
+   "gain": -7
+  },
+  {
+   "name": "tick#8",
+   "at": 20.44,
+   "gain": -7
+  },
+  {
+   "name": "glass_crack",
+   "at": 19.13,
+   "gain": -22
+  },
+  {
+   "name": "lights_out",
+   "at": 24.05,
+   "gain": -13
+  },
+  {
+   "name": "veil",
+   "at": 25.8,
+   "gain": -10
+  },
+  {
+   "name": "eyes_hover",
+   "at": 27.4,
+   "gain": -13
+  },
+  {
+   "name": "whoosh#1",
+   "at": 28.5,
+   "gain": -21
+  },
+  {
+   "name": "heartbeat",
+   "at": 29.45,
+   "gain": -8
+  },
+  {
+   "name": "cloth#2",
+   "at": 31.13,
+   "gain": -22
+  },
+  {
+   "name": "cloth#4",
+   "at": 32.5,
+   "gain": -15
+  },
+  {
+   "name": "shards_float",
+   "at": 31.95,
+   "gain": -16
+  },
+  {
+   "name": "shadow_summon",
+   "at": 33.03,
+   "gain": -8
+  },
+  {
+   "name": "snarl#0",
+   "at": 33.45,
+   "gain": -9
+  },
+  {
+   "name": "snarl#1",
+   "at": 34.5,
+   "gain": -11
+  },
+  {
+   "name": "snarl#0",
+   "at": 34.85,
+   "gain": -8
+  },
+  {
+   "name": "whooshA#1",
+   "at": 35.6,
+   "gain": -10
+  },
+  {
+   "name": "bark#2",
+   "at": 35.3,
+   "gain": -10
+  },
+  {
+   "name": "snarl#5",
+   "at": 36.6,
+   "gain": -12
+  },
+  {
+   "name": "whooshA#2",
+   "at": 37.1,
+   "gain": -8
+  },
+  {
+   "name": "snarl#2",
+   "at": 37.45,
+   "gain": -7
+  },
+  {
+   "name": "block#0",
+   "at": 37.535,
+   "gain": -6
+  },
+  {
+   "name": "punchB#1",
+   "at": 37.54,
+   "gain": -12
+  },
+  {
+   "name": "nail_shot",
+   "at": 38.118,
+   "gain": -6
+  },
+  {
+   "name": "whooshA#3",
+   "at": 38.4,
+   "gain": -9
+  },
+  {
+   "name": "nail_hit",
+   "at": 38.633,
+   "gain": -8
+  },
+  {
+   "name": "body#3",
+   "at": 38.922,
+   "gain": -9
+  },
+  {
+   "name": "puddle#0",
+   "at": 34.391,
+   "gain": -8
+  },
+  {
+   "name": "puddle#1",
+   "at": 34.66,
+   "gain": -11
+  },
+  {
+   "name": "puddle#2",
+   "at": 34.879,
+   "gain": -11
+  },
+  {
+   "name": "puddle#3",
+   "at": 35.285,
+   "gain": -8
+  },
+  {
+   "name": "puddle#4",
+   "at": 35.411,
+   "gain": -8
+  },
+  {
+   "name": "puddle#5",
+   "at": 35.712,
+   "gain": -11
+  },
+  {
+   "name": "puddle#6",
+   "at": 35.809,
+   "gain": -11
+  },
+  {
+   "name": "puddle#7",
+   "at": 36.04,
+   "gain": -8
+  },
+  {
+   "name": "puddle#8",
+   "at": 36.125,
+   "gain": -8
+  },
+  {
+   "name": "puddle#9",
+   "at": 36.361,
+   "gain": -11
+  },
+  {
+   "name": "puddle#10",
+   "at": 36.446,
+   "gain": -11
+  },
+  {
+   "name": "puddle#11",
+   "at": 36.668,
+   "gain": -8
+  },
+  {
+   "name": "puddle#12",
+   "at": 36.753,
+   "gain": -8
+  },
+  {
+   "name": "puddle#13",
+   "at": 36.988,
+   "gain": -11
+  },
+  {
+   "name": "puddle#14",
+   "at": 37.074,
+   "gain": -11
+  },
+  {
+   "name": "puddle#0",
+   "at": 39.033,
+   "gain": -10.614
+  },
+  {
+   "name": "puddle#1",
+   "at": 39.241,
+   "gain": -9.788
+  },
+  {
+   "name": "puddle#2",
+   "at": 39.45,
+   "gain": -10.292
+  },
+  {
+   "name": "puddle#3",
+   "at": 39.658,
+   "gain": -9.788
+  },
+  {
+   "name": "puddle#4",
+   "at": 39.866,
+   "gain": -10.292
+  },
+  {
+   "name": "puddle#5",
+   "at": 40.075,
+   "gain": -9.732
+  },
+  {
+   "name": "puddle#6",
+   "at": 40.283,
+   "gain": -9.676
+  },
+  {
+   "name": "puddle#7",
+   "at": 40.491,
+   "gain": -8.99
+  },
+  {
+   "name": "puddle#8",
+   "at": 40.865,
+   "gain": -15.402000000000001
+  },
+  {
+   "name": "puddle#9",
+   "at": 40.865,
+   "gain": -14.324
+  },
+  {
+   "name": "puddle#10",
+   "at": 41.233,
+   "gain": -13.484
+  },
+  {
+   "name": "puddle#11",
+   "at": 41.268,
+   "gain": -14.618
+  },
+  {
+   "name": "puddle#12",
+   "at": 41.47,
+   "gain": -13.834
+  },
+  {
+   "name": "puddle#13",
+   "at": 41.615,
+   "gain": -12.588000000000001
+  },
+  {
+   "name": "puddle#14",
+   "at": 41.983,
+   "gain": -13.778
+  },
+  {
+   "name": "puddle#15",
+   "at": 42.26,
+   "gain": -10.208
+  },
+  {
+   "name": "puddle#16",
+   "at": 42.326,
+   "gain": -11.748
+  },
+  {
+   "name": "puddle#17",
+   "at": 42.365,
+   "gain": -11.762
+  },
+  {
+   "name": "puddle#18",
+   "at": 42.381,
+   "gain": -12.224
+  },
+  {
+   "name": "puddle#19",
+   "at": 42.733,
+   "gain": -13.442
+  },
+  {
+   "name": "puddle#20",
+   "at": 43.115,
+   "gain": -12.056000000000001
+  },
+  {
+   "name": "puddle#21",
+   "at": 43.115,
+   "gain": -14.394
+  },
+  {
+   "name": "puddle#22",
+   "at": 43.483,
+   "gain": -13.358
+  },
+  {
+   "name": "puddle#23",
+   "at": 43.483,
+   "gain": -12.812000000000001
+  },
+  {
+   "name": "puddle#24",
+   "at": 43.865,
+   "gain": -15.149999999999999
+  },
+  {
+   "name": "puddle#25",
+   "at": 43.865,
+   "gain": -14.772
+  },
+  {
+   "name": "puddle#26",
+   "at": 44.233,
+   "gain": -15.458
+  },
+  {
+   "name": "puddle#27",
+   "at": 44.233,
+   "gain": -15.052
+  },
+  {
+   "name": "puddle#28",
+   "at": 46.695,
+   "gain": -13.526
+  },
+  {
+   "name": "puddle#29",
+   "at": 46.695,
+   "gain": -13.54
+  },
+  {
+   "name": "puddle#30",
+   "at": 46.999,
+   "gain": -12.42
+  },
+  {
+   "name": "puddle#31",
+   "at": 46.999,
+   "gain": -12.406
+  },
+  {
+   "name": "puddle#32",
+   "at": 47.226,
+   "gain": -12.336
+  },
+  {
+   "name": "puddle#33",
+   "at": 47.226,
+   "gain": -12.350000000000001
+  },
+  {
+   "name": "sneaker#34",
+   "at": 90.033,
+   "gain": -10.488
+  },
+  {
+   "name": "puddle#35",
+   "at": 90.241,
+   "gain": -9.62
+  },
+  {
+   "name": "sneaker#36",
+   "at": 90.45,
+   "gain": -10.754000000000001
+  },
+  {
+   "name": "puddle#37",
+   "at": 90.658,
+   "gain": -12.504
+  },
+  {
+   "name": "sneaker#38",
+   "at": 90.8,
+   "gain": -10.866
+  },
+  {
+   "name": "puddle#39",
+   "at": 90.866,
+   "gain": -10.572000000000001
+  },
+  {
+   "name": "sneaker#40",
+   "at": 90.97,
+   "gain": -13.498
+  },
+  {
+   "name": "puddle#41",
+   "at": 91.646,
+   "gain": -12.168
+  },
+  {
+   "name": "sneaker#42",
+   "at": 91.682,
+   "gain": -10.992
+  },
+  {
+   "name": "puddle#43",
+   "at": 91.685,
+   "gain": -6.231999999999999
+  },
+  {
+   "name": "sneaker#44",
+   "at": 91.867,
+   "gain": -11.048000000000002
+  },
+  {
+   "name": "puddle#45",
+   "at": 91.867,
+   "gain": -12.868
+  },
+  {
+   "name": "sneaker#46",
+   "at": 92.057,
+   "gain": -15.024000000000001
+  },
+  {
+   "name": "puddle#47",
+   "at": 92.057,
+   "gain": -11.664
+  },
+  {
+   "name": "sneaker#48",
+   "at": 92.241,
+   "gain": -15.443999999999999
+  },
+  {
+   "name": "puddle#49",
+   "at": 92.242,
+   "gain": -10.292
+  },
+  {
+   "name": "sneaker#50",
+   "at": 92.413,
+   "gain": -11.174
+  },
+  {
+   "name": "puddle#51",
+   "at": 92.414,
+   "gain": -11.468
+  },
+  {
+   "name": "sneaker#52",
+   "at": 92.432,
+   "gain": -14.632
+  },
+  {
+   "name": "puddle#53",
+   "at": 92.616,
+   "gain": -14.533999999999999
+  },
+  {
+   "name": "sneaker#54",
+   "at": 92.807,
+   "gain": -9.521999999999998
+  },
+  {
+   "name": "puddle#55",
+   "at": 92.81,
+   "gain": -6.231999999999999
+  },
+  {
+   "name": "sneaker#56",
+   "at": 92.992,
+   "gain": -9.214
+  },
+  {
+   "name": "puddle#57",
+   "at": 92.992,
+   "gain": -11.622
+  },
+  {
+   "name": "sneaker#58",
+   "at": 93.182,
+   "gain": -12.014
+  },
+  {
+   "name": "puddle#59",
+   "at": 93.182,
+   "gain": -9.102
+  },
+  {
+   "name": "sneaker#60",
+   "at": 93.367,
+   "gain": -12.14
+  },
+  {
+   "name": "puddle#61",
+   "at": 93.367,
+   "gain": -9.102
+  },
+  {
+   "name": "sneaker#62",
+   "at": 93.557,
+   "gain": -11.943999999999999
+  },
+  {
+   "name": "puddle#63",
+   "at": 93.557,
+   "gain": -9.549999999999999
+  },
+  {
+   "name": "sneaker#64",
+   "at": 93.742,
+   "gain": -9.479999999999999
+  },
+  {
+   "name": "puddle#65",
+   "at": 93.742,
+   "gain": -11.411999999999999
+  },
+  {
+   "name": "sneaker#66",
+   "at": 93.932,
+   "gain": -12.336
+  },
+  {
+   "name": "puddle#67",
+   "at": 93.932,
+   "gain": -8.332
+  },
+  {
+   "name": "sneaker#68",
+   "at": 94.117,
+   "gain": -12.616
+  },
+  {
+   "name": "puddle#69",
+   "at": 94.117,
+   "gain": -14.394
+  },
+  {
+   "name": "puddle#3",
+   "at": 39.033,
+   "gain": -12
+  },
+  {
+   "name": "puddle#4",
+   "at": 39.242,
+   "gain": -12
+  },
+  {
+   "name": "puddle#5",
+   "at": 39.45,
+   "gain": -12
+  },
+  {
+   "name": "puddle#6",
+   "at": 39.658,
+   "gain": -12
+  },
+  {
+   "name": "puddle#7",
+   "at": 39.867,
+   "gain": -12
+  },
+  {
+   "name": "puddle#8",
+   "at": 40.075,
+   "gain": -12
+  },
+  {
+   "name": "sneaker#3",
+   "at": 90.033,
+   "gain": -12
+  },
+  {
+   "name": "sneaker#4",
+   "at": 90.242,
+   "gain": -12
+  },
+  {
+   "name": "sneaker#5",
+   "at": 90.45,
+   "gain": -12
+  },
+  {
+   "name": "sneaker#6",
+   "at": 90.658,
+   "gain": -12
+  },
+  {
+   "name": "sneaker#7",
+   "at": 90.867,
+   "gain": -12
+  },
+  {
+   "name": "whoosh#0",
+   "at": 40.48,
+   "gain": -16
+  },
+  {
+   "name": "block#0",
+   "at": 40.5,
+   "gain": -8
+  },
+  {
+   "name": "whoosh#1",
+   "at": 41.23,
+   "gain": -16
+  },
+  {
+   "name": "whooshA#3",
+   "at": 41.25,
+   "gain": -12
+  },
+  {
+   "name": "whoosh#2",
+   "at": 41.98,
+   "gain": -16
+  },
+  {
+   "name": "hitL#2",
+   "at": 42,
+   "gain": -6
+  },
+  {
+   "name": "punch#2",
+   "at": 42,
+   "gain": -11
+  },
+  {
+   "name": "whoosh#3",
+   "at": 42.73,
+   "gain": -16
+  },
+  {
+   "name": "block#3",
+   "at": 42.75,
+   "gain": -8
+  },
+  {
+   "name": "whoosh#4",
+   "at": 43.48,
+   "gain": -16
+  },
+  {
+   "name": "hitL#4",
+   "at": 43.5,
+   "gain": -6
+  },
+  {
+   "name": "punch#4",
+   "at": 43.5,
+   "gain": -11
+  },
+  {
+   "name": "whoosh#5",
+   "at": 44.23,
+   "gain": -16
+  },
+  {
+   "name": "block#5",
+   "at": 44.25,
+   "gain": -8
+  },
+  {
+   "name": "whoosh#6",
+   "at": 47.23,
+   "gain": -16
+  },
+  {
+   "name": "fin#0",
+   "at": 47.25,
+   "gain": -3
+  },
+  {
+   "name": "whooshH#0",
+   "at": 47.35,
+   "gain": -9
+  },
+  {
+   "name": "whoosh#7",
+   "at": 91.48,
+   "gain": -16
+  },
+  {
+   "name": "block#7",
+   "at": 91.5,
+   "gain": -4
+  },
+  {
+   "name": "whoosh#8",
+   "at": 91.855,
+   "gain": -16
+  },
+  {
+   "name": "whooshA#3",
+   "at": 91.875,
+   "gain": -12
+  },
+  {
+   "name": "whoosh#9",
+   "at": 92.23,
+   "gain": -16
+  },
+  {
+   "name": "block#9",
+   "at": 92.25,
+   "gain": -8
+  },
+  {
+   "name": "whoosh#10",
+   "at": 92.605,
+   "gain": -16
+  },
+  {
+   "name": "hitL#10",
+   "at": 92.625,
+   "gain": -6
+  },
+  {
+   "name": "punch#10",
+   "at": 92.625,
+   "gain": -11
+  },
+  {
+   "name": "whoosh#11",
+   "at": 92.98,
+   "gain": -16
+  },
+  {
+   "name": "hitH#11",
+   "at": 93,
+   "gain": -6
+  },
+  {
+   "name": "punch#11",
+   "at": 93,
+   "gain": -11
+  },
+  {
+   "name": "whoosh#12",
+   "at": 93.355,
+   "gain": -16
+  },
+  {
+   "name": "hitL#12",
+   "at": 93.375,
+   "gain": -6
+  },
+  {
+   "name": "punch#12",
+   "at": 93.375,
+   "gain": -11
+  },
+  {
+   "name": "whoosh#13",
+   "at": 93.73,
+   "gain": -16
+  },
+  {
+   "name": "hitH#13",
+   "at": 93.75,
+   "gain": -6
+  },
+  {
+   "name": "punch#13",
+   "at": 93.75,
+   "gain": -11
+  },
+  {
+   "name": "whoosh#14",
+   "at": 94.105,
+   "gain": -16
+  },
+  {
+   "name": "fin#0",
+   "at": 94.125,
+   "gain": -3
+  },
+  {
+   "name": "whooshH#0",
+   "at": 94.225,
+   "gain": -9
+  },
+  {
+   "name": "whoosh#15",
+   "at": 98.23,
+   "gain": -16
+  },
+  {
+   "name": "energy_charge",
+   "at": 46.2,
+   "gain": -8
+  },
+  {
+   "name": "blackflash",
+   "at": 47.25,
+   "gain": -6
+  },
+  {
+   "name": "puddle#2",
+   "at": 47.305,
+   "gain": -14
+  },
+  {
+   "name": "body#5",
+   "at": 47.869,
+   "gain": -16
+  },
+  {
+   "name": "redblue",
+   "at": 48.1,
+   "gain": -16
+  },
+  {
+   "name": "sleeve#5",
+   "at": 49.45,
+   "gain": -23
+  },
+  {
+   "name": "purple_merge",
+   "at": 50.483,
+   "gain": -9
+  },
+  {
+   "name": "void",
+   "at": 51.089,
+   "gain": -8
+  },
+  {
+   "name": "infinity",
+   "at": 52.2,
+   "gain": -12
+  },
+  {
+   "name": "cloth#6",
+   "at": 52.35,
+   "gain": -25
+  },
+  {
+   "name": "box_open",
+   "at": 54.05,
+   "gain": -5
+  },
+  {
+   "name": "eyes_hover",
+   "at": 54.5,
+   "gain": -17
+  },
+  {
+   "name": "box_clamp",
+   "at": 56.331,
+   "gain": -4
+  },
+  {
+   "name": "body#0",
+   "at": 56.4,
+   "gain": -10
+  },
+  {
+   "name": "dress#1",
+   "at": 57.182,
+   "gain": -12
+  },
+  {
+   "name": "dress#2",
+   "at": 57.977,
+   "gain": -12
+  },
+  {
+   "name": "dress#3",
+   "at": 58.702,
+   "gain": -12
+  },
+  {
+   "name": "sleeve#6",
+   "at": 58.345,
+   "gain": -22
+  },
+  {
+   "name": "sleeve#7",
+   "at": 60.98,
+   "gain": -25
+  },
+  {
+   "name": "tick#9",
+   "at": 61.136,
+   "gain": -24
+  },
+  {
+   "name": "sand_glasses",
+   "at": 62.584,
+   "gain": -10
+  },
+  {
+   "name": "butterfly",
+   "at": 63.74,
+   "gain": -15
+  },
+  {
+   "name": "soul_dissolve",
+   "at": 64.2,
+   "gain": -9
+  },
+  {
+   "name": "butterfly",
+   "at": 65.2,
+   "gain": -22
+  },
+  {
+   "name": "puddle#2",
+   "at": 66.2,
+   "gain": -11
+  },
+  {
+   "name": "puddle#3",
+   "at": 66.55,
+   "gain": -12
+  },
+  {
+   "name": "puddle#4",
+   "at": 66.9,
+   "gain": -11
+  },
+  {
+   "name": "body#2",
+   "at": 67.353,
+   "gain": -8
+  },
+  {
+   "name": "puddle#2",
+   "at": 67.36,
+   "gain": -9
+  },
+  {
+   "name": "heartbeat",
+   "at": 68.25,
+   "gain": -16
+  },
+  {
+   "name": "candle_paper",
+   "at": 72.0,
+   "gain": -20
+  },
+  {
+   "name": "candle_paper",
+   "at": 75.6,
+   "gain": -22
+  },
+  {
+   "name": "red_energy",
+   "at": 74.15,
+   "gain": -14
+  },
+  {
+   "name": "slap#1",
+   "at": 75.35,
+   "gain": -9
+  },
+  {
+   "name": "shrine_rise",
+   "at": 75.9,
+   "gain": -10
+  },
+  {
+   "name": "body#2",
+   "at": 77.15,
+   "gain": -10
+  },
+  {
+   "name": "fire_ignite",
+   "at": 78.15,
+   "gain": -9
+  },
+  {
+   "name": "detonation",
+   "at": 79.05,
+   "gain": -11
+  },
+  {
+   "name": "punchHeavy#0",
+   "at": 79.05,
+   "gain": -8
+  },
+  {
+   "name": "shadow_summon",
+   "at": 80.1,
+   "gain": -9
+  },
+  {
+   "name": "body#0",
+   "at": 81.12,
+   "gain": -8
+  },
+  {
+   "name": "punchHeavy#0",
+   "at": 81.15,
+   "gain": -8
+  },
+  {
+   "name": "wheel",
+   "at": 81.55,
+   "gain": -7
+  },
+  {
+   "name": "mahoraga_roar",
+   "at": 81.6,
+   "gain": -10
+  },
+  {
+   "name": "dress#4",
+   "at": 81.94,
+   "gain": -7
+  },
+  {
+   "name": "dress#5",
+   "at": 82.349,
+   "gain": -7
+  },
+  {
+   "name": "dress#6",
+   "at": 82.785,
+   "gain": -7
+  },
+  {
+   "name": "dress#7",
+   "at": 83.1,
+   "gain": -7
+  },
+  {
+   "name": "dress#8",
+   "at": 83.91,
+   "gain": -7
+  },
+  {
+   "name": "dress#12",
+   "at": 83.35,
+   "gain": -9
+  },
+  {
+   "name": "dress#13",
+   "at": 83.6,
+   "gain": -9
+  },
+  {
+   "name": "dress#14",
+   "at": 85.5,
+   "gain": -9
+  },
+  {
+   "name": "dress#15",
+   "at": 85.66,
+   "gain": -9
+  },
+  {
+   "name": "claw",
+   "at": 83.119,
+   "gain": -11
+  },
+  {
+   "name": "whooshA#1",
+   "at": 84.05,
+   "gain": -8
+  },
+  {
+   "name": "giant_hit",
+   "at": 84.5,
+   "gain": -8
+  },
+  {
+   "name": "punchHeavy#0",
+   "at": 84.5,
+   "gain": -10
+  },
+  {
+   "name": "body#1",
+   "at": 85.374,
+   "gain": -8
+  },
+  {
+   "name": "body#6",
+   "at": 85.435,
+   "gain": -12
+  },
+  {
+   "name": "slash",
+   "at": 85.95,
+   "gain": -11
+  },
+  {
+   "name": "wheel_break",
+   "at": 86.3,
+   "gain": -11
+  },
+  {
+   "name": "punchHeavy#0",
+   "at": 86.3,
+   "gain": -10
+  },
+  {
+   "name": "mahoraga_roar",
+   "at": 86.6,
+   "gain": -14
+  },
+  {
+   "name": "body#3",
+   "at": 87.1,
+   "gain": -10
+  },
+  {
+   "name": "dress#7",
+   "at": 87.697,
+   "gain": -19
+  },
+  {
+   "name": "sleeve#8",
+   "at": 88.07,
+   "gain": -21
+  },
+  {
+   "name": "sneaker#11",
+   "at": 88.902,
+   "gain": -19
+  },
+  {
+   "name": "cloth#7",
+   "at": 90.8,
+   "gain": -16
+  },
+  {
+   "name": "whoosh#0",
+   "at": 90.95,
+   "gain": -14
+  },
+  {
+   "name": "blackflash",
+   "at": 93.375,
+   "gain": -9
+  },
+  {
+   "name": "whooshH#0",
+   "at": 94.2,
+   "gain": -9
+  },
+  {
+   "name": "body#4",
+   "at": 95.324,
+   "gain": -6
+  },
+  {
+   "name": "body#7",
+   "at": 94.68,
+   "gain": -7
+  },
+  {
+   "name": "dress#20",
+   "at": 94.9,
+   "gain": -9
+  },
+  {
+   "name": "dress#21",
+   "at": 95.1,
+   "gain": -9
+  },
+  {
+   "name": "dress#22",
+   "at": 95.45,
+   "gain": -9
+  },
+  {
+   "name": "puddle#4",
+   "at": 95.416,
+   "gain": -12
+  },
+  {
+   "name": "energy_charge",
+   "at": 97.35,
+   "gain": -11
+  },
+  {
+   "name": "sneaker#20",
+   "at": 97.646,
+   "gain": -18
+  },
+  {
+   "name": "sneaker#21",
+   "at": 97.936,
+   "gain": -18
+  },
+  {
+   "name": "sneaker#22",
+   "at": 98.144,
+   "gain": -18
+  },
+  {
+   "name": "sneaker#20",
+   "at": 97.717,
+   "gain": -18
+  },
+  {
+   "name": "sneaker#21",
+   "at": 98.007,
+   "gain": -18
+  },
+  {
+   "name": "sneaker#22",
+   "at": 98.215,
+   "gain": -18
+  },
+  {
+   "name": "whoosh#0",
+   "at": 98.2,
+   "gain": -10
+  },
+  {
+   "name": "clash",
+   "at": 98.25,
+   "gain": -8
+  },
+  {
+   "name": "punchHeavy#0",
+   "at": 98.25,
+   "gain": -8
+  },
+  {
+   "name": "blackflash",
+   "at": 98.3,
+   "gain": -11
+  },
+  {
+   "name": "snow#0",
+   "at": 99.355,
+   "gain": -10
+  },
+  {
+   "name": "snow#1",
+   "at": 99.468,
+   "gain": -10
+  },
+  {
+   "name": "ash",
+   "at": 100.05,
+   "gain": -8
+  },
+  {
+   "name": "snow#2",
+   "at": 100.452,
+   "gain": -5
+  },
+  {
+   "name": "body#3",
+   "at": 100.455,
+   "gain": -20
+  },
+  {
+   "name": "snow#3",
+   "at": 102.1,
+   "gain": -8
+  },
+  {
+   "name": "snow#4",
+   "at": 102.38,
+   "gain": -8
+  },
+  {
+   "name": "snow#5",
+   "at": 103.128,
+   "gain": -8
+  },
+  {
+   "name": "snow#6",
+   "at": 103.215,
+   "gain": -8
+  },
+  {
+   "name": "sleeve#9",
+   "at": 103.15,
+   "gain": -21
+  },
+  {
+   "name": "sleeve#10",
+   "at": 104.417,
+   "gain": -22
+  },
+  {
+   "name": "snow#6",
+   "at": 104.593,
+   "gain": -9
+  },
+  {
+   "name": "snow#7",
+   "at": 105.525,
+   "gain": -8
+  },
+  {
+   "name": "cloth#8",
+   "at": 106.95,
+   "gain": -23
+  },
+  {
+   "name": "cloth#9",
+   "at": 108.15,
+   "gain": -23
+  },
+  {
+   "name": "camera#0",
+   "at": 109.45,
+   "gain": -11
+  },
+  {
+   "name": "camera_flash",
+   "at": 109.45,
+   "gain": -18
+  },
+  {
+   "name": "sleeve#11",
+   "at": 110.15,
+   "gain": -25
+  },
+  {
+   "name": "kiss#0",
+   "at": 110.812,
+   "gain": -15
+  },
+  {
+   "name": "butterfly",
+   "at": 113.65,
+   "gain": -19
+  },
+  {
+   "name": "butterfly",
+   "at": 114.7,
+   "gain": -21
+  },
+  {
+   "name": "brush#5",
+   "at": 115.75,
+   "gain": -16
+  },
+  {
+   "name": "brush#1",
+   "at": 116.25,
+   "gain": -16
+  },
+  {
+   "name": "brush#3",
+   "at": 117.05,
+   "gain": -16
+  },
+  {
+   "name": "brush#0",
+   "at": 117.85,
+   "gain": -16
+  },
+  {
+   "name": "stamp",
+   "at": 118.2,
+   "gain": -6
+  }
+ ],
+ "amb": [
+  {
+   "film": [
+    5.9,
+    9.0
+   ],
+   "rec": "meadow"
+  },
+  {
+   "film": [
+    9.0,
+    18.0
+   ],
+   "rec": "meadow"
+  },
+  {
+   "film": [
+    18.0,
+    21.0
+   ],
+   "rec": "rainShibuya"
+  },
+  {
+   "film": [
+    21.0,
+    24.0
+   ],
+   "rec": "wind"
+  },
+  {
+   "film": [
+    21.0,
+    24.0
+   ],
+   "rec": "train"
+  },
+  {
+   "film": [
+    24.0,
+    33.0
+   ],
+   "rec": "rainShibuya"
+  },
+  {
+   "film": [
+    33.0,
+    39.0
+   ],
+   "rec": "rainHeavy"
+  },
+  {
+   "film": [
+    33.0,
+    39.0
+   ],
+   "rec": "rainShibuya"
+  },
+  {
+   "film": [
+    39.0,
+    48.0
+   ],
+   "rec": "fire"
+  },
+  {
+   "film": [
+    48.0,
+    51.0
+   ],
+   "rec": "rainShibuya"
+  },
+  {
+   "film": [
+    54.0,
+    57.0
+   ],
+   "rec": "rainShibuya"
+  },
+  {
+   "film": [
+    57.0,
+    59.25
+   ],
+   "rec": "fire"
+  },
+  {
+   "film": [
+    58.9,
+    66.0
+   ],
+   "rec": "waves"
+  },
+  {
+   "film": [
+    66.0,
+    72.0
+   ],
+   "rec": "rainHeavy"
+  },
+  {
+   "film": [
+    78.0,
+    99.0
+   ],
+   "rec": "fire"
+  },
+  {
+   "film": [
+    99.0,
+    106.6
+   ],
+   "rec": "wind"
+  },
+  {
+   "film": [
+    106.5,
+    116.0
+   ],
+   "rec": "meadow"
+  },
+  {
+   "film": [
+    116.0,
+    120.0
+   ],
+   "rec": "meadow"
+  }
+ ]
+}

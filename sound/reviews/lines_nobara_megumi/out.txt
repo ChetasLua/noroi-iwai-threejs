@@ -1,0 +1,242 @@
+{
+  "lines": [
+    {
+      "id": "n01",
+      "takes": [
+        {
+          "n": 1,
+          "heard": "うわ、キッ",
+          "words_ok": false,
+          "same_voice": 8,
+          "acting": 6,
+          "clean": 2,
+          "note": "Hard cut-off mid-word after 「キ」, missing 「モッ」. Voice timbre matches ref_nobara, but unusable due to truncation."
+        },
+        {
+          "n": 2,
+          "heard": "うわ、キモッ！",
+          "words_ok": true,
+          "same_voice": 9,
+          "acting": 8,
+          "clean": 8,
+          "note": "Complete words and strong Nobara timbre with clear disgust, but pacing is slightly stretched (1.05s vs 0.90s window); trimming silence/tail helps, otherwise needs slight speedup (~1.08x)."
+        },
+        {
+          "n": 3,
+          "heard": "うわ、キモッ！",
+          "words_ok": true,
+          "same_voice": 9,
+          "acting": 9,
+          "clean": 9,
+          "note": "Exact words, spot-on ref_nobara pitch and punchy disgusted recoil; extra 0.05s over the 0.90s window is just natural tail, no speedup needed."
+        }
+      ],
+      "pick": 3,
+      "why": "Take 1 is cut off mid-word; take 3 is cleaner, tighter to the 0.8s fast-recoil direction than take 2, and fits the 0.90s window naturally without speedup."
+    },
+    {
+      "id": "n02",
+      "takes": [
+        {
+          "n": 1,
+          "heard": "そこッ！",
+          "words_ok": true,
+          "same_voice": 8,
+          "acting": 6,
+          "clean": 7,
+          "note": "Heavy audible pre-gasp and drawn-out vowel shout (1.26s vs 0.55s window); even after trimming the lead-in breath, the shout itself is too long and must be sped up."
+        },
+        {
+          "n": 2,
+          "heard": "そッ",
+          "words_ok": false,
+          "same_voice": 7,
+          "acting": 4,
+          "clean": 3,
+          "note": "Awkward strained pre-breath/choke followed by a hard cut-off that drops 「こ」; unusable."
+        },
+        {
+          "n": 3,
+          "heard": "そこッ！",
+          "words_ok": true,
+          "same_voice": 9,
+          "acting": 9,
+          "clean": 8,
+          "note": "Spot-on Nobara voice with a crisp, sharp attack shout. At 0.88s, the extra length over 0.55s is lead-in breath and natural tail; trimming the pre-breath fits the window without speedup."
+        }
+      ],
+      "pick": 3,
+      "why": "Take 2 cuts off 「こ」 and take 1 is over-sustained; take 3 delivers the sharp short attack shout in Nobara's exact voice and fits the 0.55s window once the lead-in breath is trimmed."
+    },
+    {
+      "id": "m01",
+      "takes": [
+        {
+          "n": 1,
+          "heard": "玉犬。",
+          "words_ok": true,
+          "same_voice": 9,
+          "acting": 7,
+          "clean": 9,
+          "note": "Exact pronunciation (ぎょくけん) and faithful ref_megumi timbre, cleanly within the 0.90s window (0.63s), but slightly too soft and understated for a beast-summoning command."
+        },
+        {
+          "n": 2,
+          "heard": "玉犬。",
+          "words_ok": true,
+          "same_voice": 9,
+          "acting": 9,
+          "clean": 9,
+          "note": "Exact words, deep focused cold authority matching ref_megumi's low-mid register; 0.75s hits the 0.8s target and fits the 0.90s window cleanly with no speedup needed."
+        },
+        {
+          "n": 3,
+          "heard": "玉犬。",
+          "words_ok": true,
+          "same_voice": 8,
+          "acting": 7,
+          "clean": 7,
+          "note": "Exact words and fits the 0.90s window (0.69s), but has a rougher, breathier, more strained onset that feels tense rather than cool and focused."
+        }
+      ],
+      "pick": 2,
+      "why": "Take 2 best nails the low, cold, commanding summon delivery while staying clean and right on timing (0.75s), whereas take 1 is slightly too flat and take 3 sounds strained."
+    },
+    {
+      "id": "n03",
+      "takes": [
+        {
+          "n": 1,
+          "heard": "今ッ！",
+          "words_ok": true,
+          "same_voice": 9,
+          "acting": 9,
+          "clean": 9,
+          "note": "Instant, razor-sharp urgent shout matching ref_nobara cleanly with no cutoff; 0.48s is virtually an exact fit for the 0.47s window (no speedup needed)."
+        },
+        {
+          "n": 2,
+          "heard": "今ッ！",
+          "words_ok": true,
+          "same_voice": 8,
+          "acting": 8,
+          "clean": 8,
+          "note": "Good urgent shout in Nobara's voice, but preceded by a noticeable intake breath (0.78s vs 0.47s window); trimming the pre-breath and tail brings it into window without speedup."
+        },
+        {
+          "n": 3,
+          "heard": "今ッ！",
+          "words_ok": true,
+          "same_voice": 8,
+          "acting": 8,
+          "clean": 8,
+          "note": "Clear urgent shout with a short pre-breath (0.62s vs 0.47s window; extra is breath/tail, no speedup needed), though slightly thinner and less punchy than take 1."
+        }
+      ],
+      "pick": 1,
+      "why": "Take 1 has the punchiest urgent attack, cleanest Nobara voice match, and fits the 0.47s window out of the box without needing pre-breath edits."
+    },
+    {
+      "id": "m02",
+      "takes": [
+        {
+          "n": 1,
+          "heard": "虎杖。",
+          "words_ok": true,
+          "same_voice": 9,
+          "acting": 9,
+          "clean": 9,
+          "note": "Exact words, spot-on ref_megumi timbre with genuine quiet relief and soft vocal warmth; 0.77s vs 0.75s window is purely natural tail, no speedup needed."
+        },
+        {
+          "n": 2,
+          "heard": "虎杖。",
+          "words_ok": true,
+          "same_voice": 8,
+          "acting": 7,
+          "clean": 9,
+          "note": "Clean articulation and fits the 0.75s window (0.73s), matching Megumi's voice well, but delivery feels slightly flatter and more neutral than relieved."
+        },
+        {
+          "n": 3,
+          "heard": "虎杖。",
+          "words_ok": true,
+          "same_voice": 8,
+          "acting": 8,
+          "clean": 8,
+          "note": "Quiet and relieved with natural tail (0.76s fits 0.75s window without speedup), though slightly more breathy and less crisp in timbre than take 1."
+        }
+      ],
+      "pick": 1,
+      "why": "Take 1 captures the quiet, relieved emotional truth most naturally in Megumi's exact voice while remaining crisp and clean right at the 0.75s window."
+    },
+    {
+      "id": "n04",
+      "takes": [
+        {
+          "n": 1,
+          "heard": "何泣いてんのよ。",
+          "words_ok": false,
+          "same_voice": 9,
+          "acting": 6,
+          "clean": 6,
+          "note": "Good soft Nobara voice, but completely omits 「バカ。」; unusable."
+        },
+        {
+          "n": 2,
+          "heard": "何泣いてんのよ、バカ。",
+          "words_ok": true,
+          "same_voice": 9,
+          "acting": 9,
+          "clean": 8,
+          "note": "Complete line with authentic ref_nobara timbre and warm, tearful smiling delivery. At 1.77s vs 1.50s window, the extra 0.27s is mainly breath/mid-pause/tail; tightening the pause or a gentle ~1.08x speedup fits cleanly."
+        },
+        {
+          "n": 3,
+          "heard": "何泣いてんのよ、バカ。",
+          "words_ok": true,
+          "same_voice": 8,
+          "acting": 7,
+          "clean": 7,
+          "note": "Complete line, but starts with a heavy sigh and runs slow at 1.96s (0.46s over window); requires trimming the opening sigh and noticeable speedup (~1.15-1.2x), and 「バカ。」 lands less warmly than take 2."
+        }
+      ],
+      "pick": 2,
+      "why": "Take 1 drops 「バカ。」 and take 3 is dragged out by a heavy opening sigh and slower pacing; take 2 delivers the exact soft, tearful-smiling warmth in Nobara's voice and needs minimal timing adjustment."
+    },
+    {
+      "id": "m03",
+      "takes": [
+        {
+          "n": 1,
+          "heard": "たたてるか。",
+          "words_ok": false,
+          "same_voice": 8,
+          "acting": 5,
+          "clean": 4,
+          "note": "Stutters on the first syllable (「たたてるか」); unusable despite matching Megumi's quiet tone."
+        },
+        {
+          "n": 2,
+          "heard": "立てるか。",
+          "words_ok": true,
+          "same_voice": 9,
+          "acting": 9,
+          "clean": 9,
+          "note": "Exact words, spot-on match to ref_megumi's quiet gentle timbre, warm and kind delivery, clean recording, and exact 0.75s fit for the 0.75s window with no speedup needed."
+        },
+        {
+          "n": 3,
+          "heard": "立てるか。",
+          "words_ok": true,
+          "same_voice": 8,
+          "acting": 7,
+          "clean": 9,
+          "note": "Clean and well within the 0.75s window (0.62s) with exact words, but slightly brisker and less tender/kind than take 2."
+        }
+      ],
+      "pick": 2,
+      "why": "Take 1 stutters on the opening syllable; take 2 has warmer, kinder acting truth than the slightly brisk take 3 and hits the 0.75s window cleanly."
+    }
+  ]
+}

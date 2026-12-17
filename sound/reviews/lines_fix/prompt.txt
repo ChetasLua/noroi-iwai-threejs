@@ -1,0 +1,9 @@
+You are the Japanese voice director of a TV-anime short film, doing take selection. In the current folder: reference voices ref_gojo.wav, ref_yuji.wav (the cast voice of each character), and three takes of every line below. Open EVERY wav with your file viewing tool and LISTEN. Do not run commands, do not write files.
+
+Lines:
+- g07 (gojo) intended 「はーい、みんな笑って〜！」 (Okay everybody, smile!). Direction: cheerful, silly, bright, taking a group selfie. Takes: g07_1.wav, g07_2.wav, g07_3.wav
+- y19 (yuji) intended 「……また明日……」 (See you tomorrow). Direction: sleepy and soft, half asleep in warm grass, every word clearly spoken. Takes: y19_1.wav, y19_2.wav, y19_3.wav
+
+For every take judge: the exact Japanese you hear (wrong, missing or extra words?), whether it is the SAME voice as that character's ref file (pitch, timbre, age), acting truth for the direction, and cleanliness (noise, music, artefacts, cut-off).
+A take longer than its window is fine if the extra is a natural breath or tail; say if it must be sped up.
+Return ONLY JSON: {"lines":[{"id":"..","takes":[{"n":1,"heard":"..","words_ok":true,"same_voice":0-10,"acting":0-10,"clean":0-10,"note":".."}],"pick":n,"why":".."}]}. If you cannot hear a file, say CANNOT HEAR for it.

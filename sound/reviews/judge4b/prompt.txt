@@ -1,0 +1,39 @@
+You are the supervising sound editor and a strict critic for a 120-second Japanese anime fan film (pure 3D animation, cut on a 160 BPM grid). In the current folder: film.mp4, film seconds 90-120 WITH the REVISED soundtrack (second mix, after a first review asked for: no lines across picture cuts, louder foley, quieter battle music, the music fading out under Gojo's blindfold reveal, and a gentler ending) (music, effects, ambience, Japanese dialogue). The number burned into the top-left corner is the film time; always use it. Also ref_*.wav: each character's cast voice, used for every line of that character in the whole film.
+Open film.mp4 with your file viewing tool, WATCH and LISTEN to all of it at least twice, and open every ref wav. Do not run commands, do not write files.
+
+What happens on screen:
+- 90.0-93.0 Yuji, Sukuna: Yuji sprints across a blazing ruined street and launches a flying high kick that Sukuna blocks before both drop into close-quarters combat stances.
+- 93.0-96.0 Yuji, Sukuna: Yuji blasts Sukuna in the jaw with a crimson-black cursed energy right punch, launching Sukuna through the air to crash and skid on all fours across the burning street.
+- 96.0-99.0 Yuji, Sukuna: After an intense close-up glare and standoff, Yuji and Sukuna charge into a final head-on punch clash that erupts in jagged crimson-black Black Flash lightning.
+- 99.0-102.0 Yuji, Sukuna: The inferno abruptly shifts to a silent snowy ruin where Sukuna staggers back and disintegrates into drifting black ash while Yuji drops to one knee exhausted and tearful
+- 102.0-106.5 Yuji, Megumi, Nobara: Megumi and Nobara step into the snow beside Yuji, gripping his arms and shoulders to lift him up as they share a tearful, smiling reunion before a bright white flash wash
+- 106.5-109.5 Megumi, Yuji, Nobara, Gojo: Under bright sunlit spring cherry blossoms, Megumi, Yuji, Nobara, and Gojo crowd together smiling, waving, and flashing peace signs for a joyful group photo.
+- 109.5-112.5 Gojo, Utahime: Beneath sunlit cherry blossoms, Utahime gently cups Gojo's cheek, leans in to kiss his cheek as he blushes, and draws back smiling warmly at him.
+- 112.5-115.5 Gojo, Yuji, Nobara, Megumi (chibi): Chibi versions of Gojo, Yuji, Nobara, and Megumi lie peacefully on their backs in sunlit wildflower grass while a glowing blue butterfly flutters from Gojo to Yuji to Meg
+- 115.5-120.0 none (title card, blue butterfly): Black sumi-e ink strokes paint the kanji '祝' across white textured paper with splatters, a red '心' seal stamps in the corner with credits, and the blue butterfly flies in
+
+Dialogue as placed (film time, speaker, line):
+- 90.05-91.35 YUJI: 「おおおおッ！」 ((roar))
+- 95.80-96.90 YUJI: 「これで、終わりだ！」 (This ends it!)
+- 97.00-98.06 SUKUNA: 「来い、小僧！」 (Come on, brat!)
+- 97.90-98.97 YUJI: 「うおおおおおッ！」 ((roar))
+- 99.35-100.47 SUKUNA: 「……つまらん。」 (...How dull.)
+- 100.75-101.95 YUJI: 「終わった……」 (It's over...)
+- 102.20-102.90 MEGUMI: 「虎杖。」 (Itadori.)
+- 102.95-104.51 NOBARA: 「何泣いてんのよ、バカ。」 (What are you crying for, dummy?)
+- 104.40-105.12 MEGUMI: 「立てるか。」 (Can you stand?)
+- 105.10-106.45 YUJI: 「うん……帰ろう。」 (Yeah... let's go home.)
+- 106.85-108.80 GOJO: 「はーい！笑って〜！」 (Okay, smile!)
+- 109.65-110.45 UTAHIME: 「おかえり。」 (Welcome home.)
+- 111.75-112.40 GOJO: 「……ただいま。」 (...I'm home.)
+- 113.80-115.52 YUJI: 「……また明日……」 (...See you tomorrow...)
+
+Music cuts at: 90.0, 100.5, 106.5, 111.4
+
+Judge strictly, from what you actually see and hear:
+1. Music: does each music section fit the scene's mood and energy, do music changes land on the picture cuts, any jarring edits, wrong key, or clashes?
+2. Effects: every visible action that should make a sound: is there one, does it match the material and weight, is it in sync (say early/late and by how many seconds), anything missing or fake-sounding?
+3. Dialogue: for each line, is it the character whose mouth moves or who is on screen, is the lip timing believable for anime (say early/late), does the voice match that character's ref voice exactly, is the emotion right for the picture, and is it intelligible over music and effects?
+4. Mix: loudness balance between dialogue, music, effects and ambience; anything too loud, too quiet, harsh, or muddy.
+Return ONLY JSON: {"score_music":0-10,"score_effects":0-10,"score_dialogue":0-10,"score_voice_consistency":0-10,"score_mix":0-10,"good":["..."],"fixes":[{"t":film_seconds,"what":"exact problem","fix":"exact fix with numbers (seconds, dB)","severity":1-3}]}
+List at most 12 fixes, most severe first. If you cannot open or hear the video, say CANNOT HEAR.

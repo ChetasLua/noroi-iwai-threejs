@@ -1,0 +1,445 @@
+{
+  "scenes": [
+    {
+      "t0": 57.0,
+      "t1": 59.0,
+      "who": "Nanami Kento",
+      "what_happens": "Wounded and exhausted, Nanami staggers forward through dark red burning ruins filled with drifting embers before transitioning into a daydream.",
+      "emotion": "exhausted resignation, quiet ache",
+      "music": "Sparse, fragile solo piano and soft muted strings holding melancholic sustained chords over the 160 BPM pulse fading into rubato feel; intensity 3/10.",
+      "ambience": "Low distant subterranean fire roar, smoldering embers crackling, and muffled rumble of burning ruins.",
+      "dialogue_fit": "Nanami on screen at 58.20-58.62 s (max open 0.29): fits 2-3 quiet, breathy syllables (e.g., an exhausted murmur like 'I'm tired' or 'Enough now') expressing weary acceptance."
+    },
+    {
+      "t0": 59.0,
+      "t1": 63.0,
+      "who": "Nanami Kento",
+      "what_happens": "Nanami walks onto a bright sunlit tropical beach, smiles peacefully, lifts his green glasses off his face, and lets them fall toward the sand.",
+      "emotion": "serene relief, bittersweet peace",
+      "music": "Warm acoustic guitar arpeggios, airy Rhodes/piano, and gentle high-register solo violin swelling softly with tender nostalgia; intensity 4/10.",
+      "ambience": "Gentle rhythmic ocean surf lapping onto sandy shore, warm coastal breeze, and distant rustling palm fronds.",
+      "dialogue_fit": "None on screen (mouth stays closed in a gentle smile); an optional soft off-screen internal voiceover from Nanami (6-10 calm syllables) wishing for a quiet life by the sea could fit 59.5-62.5 s, otherwise 'none'."
+    },
+    {
+      "t0": 63.0,
+      "t1": 66.0,
+      "who": "Nanami Kento, blue butterfly",
+      "what_happens": "A vivid blue butterfly rests on Nanami's raised fingers, then takes flight over the ocean as Nanami smiles and dissolves into glowing particles.",
+      "emotion": "transcendent farewell, heartbreaking serenity",
+      "music": "Solo piano and shimmering harp/celesta harmonics with airy legato strings slowly blooming then thinning to a single high sustained note as he vanishes; intensity 4/10 fading to 2/10.",
+      "ambience": "Soft ocean waves rolling below, light open sea breeze, and faint ethereal stillness.",
+      "dialogue_fit": "none"
+    },
+    {
+      "t0": 66.0,
+      "t1": 69.0,
+      "who": "Yuji Itadori",
+      "what_happens": "In a sudden torrential downpour, Yuji stumbles through rain-soaked puddles, collapses onto his right knee clutching his chest, and stares ahead with bloodied cheeks in stunned grief.",
+      "emotion": "devastated shock, suffocating grief",
+      "music": "Abrupt drop into hollow low cello drone and heavy sparse muffled heartbeat-like sub pulses on the 160 BPM half-time grid, dissonant sustained viola creeping in; intensity 5/10.",
+      "ambience": "Heavy pouring rain hammering wet asphalt, splashing puddle ripples, and cold dreary storm wind.",
+      "dialogue_fit": "Yuji on screen at 66.90-67.38 s (max open 0.41): 2-3 choked syllables (e.g., 'Nanami...' or a broken gasp) as his legs give out; Yuji on screen at 67.52-68.72 s (max open 0.48): 5-7 shaky, devastated syllables (e.g., 'No... why did this happen...') expressing raw disbelief."
+    },
+    {
+      "t0": 69.0,
+      "t1": 72.0,
+      "who": "Yuji Itadori",
+      "what_happens": "Tears stream down Yuji's scarred face as he squeezes his eyes shut, then throws his head back and lets out a raw, wide-mouthed scream into the rain.",
+      "emotion": "unbearable anguish, visceral breakdown",
+      "music": "Crescendoing anguished string tremolo, soaring mournful brass/horn swell, and pounding low taiko/timpani rolls driving toward the bar boundary at 72.0 s; intensity 8/10.",
+      "ambience": "Torrential downpour intensifying with gusting wind and mist sweeping past camera.",
+      "dialogue_fit": "Yuji on screen at 69.25-71.73 s (max open 1.00): 1 sustained raw agonized scream or 2-3 stretched syllables dissolving into a full-throat wail of grief and rage."
+    },
+    {
+      "t0": 72.0,
+      "t1": 75.0,
+      "who": "Ryomen Sukuna",
+      "what_happens": "Inside his crimson-lit shrine domain lined with black candles and swaying paper talismans, Sukuna stands calmly with eyes shut before snapping all four red eyes open in a sadistic grin.",
+      "emotion": "chilling malice, sadistic amusement",
+      "music": "Cold drop into ominous deep sub-bass drone, eerie bowed metallic textures, sinister shakuhachi breath bends, and ticking low pizzicato/woodblock on the 160 BPM grid; intensity 6/10.",
+      "ambience": "Cavernous dark shrine resonance, low spectral wind humming through crimson mist, and quiet flickering candle flames.",
+      "dialogue_fit": "none"
+    },
+    {
+      "t0": 75.0,
+      "t1": 78.0,
+      "who": "Ryomen Sukuna",
+      "what_happens": "Standing on reflective crimson water, Sukuna clasps his hands in his Domain Expansion mudra as the colossal fanged Malevolent Shrine rises from red fog behind him and yawns wide open.",
+      "emotion": "overwhelming dread, demonic majesty",
+      "music": "Massive dark orchestral brass blasts, low male/demonic choir stabs, rumbling taiko drums, and screeching dissonant strings building relentlessly on the 160 BPM rhythm; intensity 9/10.",
+      "ambience": "Oppressive subterranean rumble, surging crimson mist, and hollow cavernous shrine reverberation.",
+      "dialogue_fit": "Sukuna distant/small in wide shot at 75.0-77.8 s (no lip-read mouth data): fits 8-11 authoritative, resonant syllables delivered off-screen/wide-shot (e.g., 'Domain Expansion: Malevolent Shrine' / 'Ryoiki Tenkai: Fukuma Mizushi') to invoke the shrine."
+    },
+    {
+      "t0": 78.0,
+      "t1": 81.0,
+      "who": "Ryomen Sukuna, Mahoraga",
+      "what_happens": "In the fiery ruined city, Sukuna triggers a burning crater at his feet that explodes into a giant expanding ring of flames, followed by Mahoraga rising out of a swirling blue-black shadow vortex.",
+      "emotion": "explosive chaos, titanic confrontation",
+      "music": "Full-throttle 160 BPM battle score kicks in: pounding taiko and rock/industrial percussion, distorted bass/electric guitar riffs, aggressive low brass stabs, and frantic ostinato strings; intensity 9/10.",
+      "ambience": "Roaring citywide conflagration, crackling debris fires, and hot rushing drafts across shattered concrete.",
+      "dialogue_fit": "Sukuna on screen at 78.00-78.35 s (max open 0.41): fits 1-2 crisp, mocking or commanding syllables (e.g., 'Open' / 'Fuga' / 'Burn' / amused 'Hmph') right as the fiery crater ignites."
+    },
+    {
+      "t0": 81.0,
+      "t1": 84.0,
+      "who": "Ryomen Sukuna, Mahoraga",
+      "what_happens": "Towering Mahoraga looms beneath his golden Dharma wheel amid raging flames as Sukuna drops into a sprint and charges across the rubble with a wild grin.",
+      "emotion": "exhilarated bloodlust, high-stakes adrenaline",
+      "music": "Driving 160 BPM double-time percussion, jagged syncopated brass hits, shredding electric guitar/synth bass, and soaring aggressive string runs; intensity 10/10.",
+      "ambience": "Raging towering infernos, roaring flame walls, and swirling ash-filled wind.",
+      "dialogue_fit": "none"
+    },
+    {
+      "t0": 84.0,
+      "t1": 87.0,
+      "who": "Ryomen Sukuna, Mahoraga",
+      "what_happens": "Sukuna leaps up and drives a fierce punch straight into Mahoraga's chest, skids back into a low crouch, and unleashes a massive white-and-blue crescent energy slash across Mahoraga in the smoke.",
+      "emotion": "ferocious kinetic impact, ruthless power",
+      "music": "Peak 160 BPM combat intensity: slamming orchestral hits accented on the chest strike and slash, frantic snare/taiko fills, screaming brass, and distorted sub drops cutting hard at 87.0 s; intensity 10/10.",
+      "ambience": "Deafening blazing firestorms, billowing thick smoke, and crackling burning rubble.",
+      "dialogue_fit": "none"
+    },
+    {
+      "t0": 87.0,
+      "t1": 90.0,
+      "who": "Yuji Itadori",
+      "what_happens": "Back in control amid the blazing ruins, Yuji collapses on his knees on the glowing cracked pavement, pushes himself upright, and stares ahead through a glistening tear with hardened fury.",
+      "emotion": "crushing guilt hardening into burning resolve",
+      "music": "Battle percussion cuts out abruptly at 87.0 s into ringing dark strings and trembling low bass, then swells back with determined solo cello, resolute brass horn, and steady pulsing drums into 90.0 s; intensity 6/10 rising to 8/10.",
+      "ambience": "Roaring surrounding flames, popping sparks, and whistling hot wind across ruined city blocks.",
+      "dialogue_fit": "Yuji on screen at 87.00-88.47 s (max open 0.42): fits heavy ragged panting or 5-7 strained, guilt-ridden syllables (e.g., 'What did he do... no...') while collapsed; at 89.07-89.18 s (max open 0.14): 1 sharp breath or clenched syllable; at 89.78-89.98 s (max open 0.30): 1-2 fierce muttered syllables (e.g., 'Sukuna' or start of a vow) showing hardened resolve."
+    }
+  ],
+  "events": [
+    {
+      "t": 57.15,
+      "dur": 0.3,
+      "sound": "Heavy, dragging leather dress-shoe footstep crunching unevenly across loose concrete rubble and ash",
+      "on_screen": "Nanami staggering forward through dark burning ruins",
+      "importance": 2
+    },
+    {
+      "t": 57.5,
+      "dur": 0.4,
+      "sound": "Stiff wool suit-jacket fabric rustle and soft crease as a wounded arm shifts against the torso",
+      "on_screen": "Nanami bending his right arm near his chest while walking",
+      "importance": 1
+    },
+    {
+      "t": 57.7,
+      "dur": 1.2,
+      "sound": "Crisp sizzling crackle and dry pops of hot floating embers drifting closely past the air",
+      "on_screen": "Dense glowing orange embers swirling around Nanami in the fiery ruins",
+      "importance": 2
+    },
+    {
+      "t": 58.15,
+      "dur": 0.35,
+      "sound": "Weary off-balance dress-shoe step scraping grit and shattered stone",
+      "on_screen": "Nanami leaning heavily forward and to his right in the rubble",
+      "importance": 2
+    },
+    {
+      "t": 58.9,
+      "dur": 0.45,
+      "sound": "Soft warm airy transition whoosh dissolving ember crackle into open coastal breeze",
+      "on_screen": "Visual shift from dark fiery ruins directly onto the sunlit tropical beach",
+      "importance": 2
+    },
+    {
+      "t": 59.25,
+      "dur": 0.3,
+      "sound": "Soft muffled crunch of leather dress shoes stepping gently onto loose dry beach sand",
+      "on_screen": "Nanami continuing his stride along the sandy beach",
+      "importance": 2
+    },
+    {
+      "t": 59.5,
+      "dur": 1.5,
+      "sound": "Gentle turquoise ocean wave curling softly onto the shore and hissing smoothly as foam recedes",
+      "on_screen": "Calm foamy waves lapping the sandy shoreline behind Nanami",
+      "importance": 2
+    },
+    {
+      "t": 59.65,
+      "dur": 0.6,
+      "sound": "Light dry rustle of broad palm fronds swaying in a warm coastal breeze",
+      "on_screen": "Palm trees bending slightly on the left side of the beach",
+      "importance": 1
+    },
+    {
+      "t": 61.1,
+      "dur": 0.35,
+      "sound": "Soft tailored jacket sleeve rustle and faint leather watch-strap creak as wrist rises",
+      "on_screen": "Nanami lifting his left hand wearing a brown-strap wristwatch up to his brow",
+      "importance": 1
+    },
+    {
+      "t": 61.35,
+      "dur": 0.3,
+      "sound": "Delicate thin-metal glasses frame click and soft friction brush against skin and hair",
+      "on_screen": "Nanami pushing his round green-tinted glasses up onto his forehead with eyes closed",
+      "importance": 2
+    },
+    {
+      "t": 62.25,
+      "dur": 0.45,
+      "sound": "Faint airy tumble whisper of lightweight metal-and-glass spectacles dropping through air",
+      "on_screen": "Nanami's round green glasses falling downward between his dark suit trousers",
+      "importance": 1
+    },
+    {
+      "t": 62.7,
+      "dur": 0.25,
+      "sound": "Soft dull sand thud paired with a tiny delicate metal-hinge clink",
+      "on_screen": "Dropped glasses landing on the beach sand between Nanami's ankles",
+      "importance": 3
+    },
+    {
+      "t": 63.3,
+      "dur": 0.7,
+      "sound": "Ultra-delicate papery flutter of tiny butterfly wings opening and closing at close range",
+      "on_screen": "Vivid blue butterfly perched and flexing its wings on Nanami's raised right fingers",
+      "importance": 2
+    },
+    {
+      "t": 64.15,
+      "dur": 0.9,
+      "sound": "Soft rapid gossamer wing-beats lifting gently upward into open air",
+      "on_screen": "Blue butterfly taking flight off Nanami's hand toward the upper left",
+      "importance": 2
+    },
+    {
+      "t": 64.3,
+      "dur": 1.1,
+      "sound": "Ethereal glassy shimmer chime blended with a soft airy crystalline-dust dissolve hiss",
+      "on_screen": "Nanami's lower body and suit dissolving upward into bright golden-white translucent mist",
+      "importance": 3
+    },
+    {
+      "t": 65.25,
+      "dur": 0.75,
+      "sound": "Faint delicate butterfly wing flutters drifting further away into sea air",
+      "on_screen": "Lone blue butterfly flying across the sky over the ocean after Nanami has vanished",
+      "importance": 1
+    },
+    {
+      "t": 66.0,
+      "dur": 0.25,
+      "sound": "Abrupt percussive wall of heavy rain smashing onto flooded asphalt",
+      "on_screen": "Hard cut from serene sunny ocean directly into a heavy gray rainstorm",
+      "importance": 3
+    },
+    {
+      "t": 66.35,
+      "dur": 0.25,
+      "sound": "Heavy wet rubber-soled sneaker splashing sharply through a shallow concrete puddle",
+      "on_screen": "Yuji stumbling forward across flooded pavement in red sneakers",
+      "importance": 2
+    },
+    {
+      "t": 66.75,
+      "dur": 0.3,
+      "sound": "Rain-soaked cotton hoodie fabric snapping and flapping in cold storm gusts",
+      "on_screen": "Yuji's red hood and collar streaming sideways behind his neck",
+      "importance": 1
+    },
+    {
+      "t": 67.3,
+      "dur": 0.45,
+      "sound": "Heavy wet knee impact slamming onto flooded asphalt with a crisp outward spray of water droplets",
+      "on_screen": "Yuji dropping hard onto his right knee in a puddle, throwing white splash droplets around him",
+      "importance": 3
+    },
+    {
+      "t": 67.5,
+      "dur": 0.3,
+      "sound": "Soggy heavy uniform cloth bunching tightly under gripping fingers",
+      "on_screen": "Yuji's left hand clutching his dark wet jacket tightly over his chest",
+      "importance": 2
+    },
+    {
+      "t": 69.95,
+      "dur": 0.35,
+      "sound": "Sharp sweeping gust of rain-laden wind and mist whipping across close range",
+      "on_screen": "Heavy rain streaks and pale mist blowing violently across Yuji as he throws his head back",
+      "importance": 2
+    },
+    {
+      "t": 70.4,
+      "dur": 1.35,
+      "sound": "Wet fabric fluttering rapidly in brisk storm wind",
+      "on_screen": "Yuji's red hood whipping behind his neck while he screams upward",
+      "importance": 1
+    },
+    {
+      "t": 72.0,
+      "dur": 0.4,
+      "sound": "Deep pressurized sub-bass drop and hollow spectral air suction",
+      "on_screen": "Hard cut from rainstorm into Sukuna's glowing crimson shrine domain",
+      "importance": 3
+    },
+    {
+      "t": 72.4,
+      "dur": 1.2,
+      "sound": "Dry crisp paper shide talismans fluttering softly on taut braided rope alongside quiet candle-flame crackles",
+      "on_screen": "White folded paper shide swaying on the shimenawa rope and tall black candles burning behind Sukuna",
+      "importance": 1
+    },
+    {
+      "t": 74.15,
+      "dur": 0.35,
+      "sound": "Sharp sinister resonant metallic sting and subtle cursed-energy pulse",
+      "on_screen": "Sukuna's four crimson eyes snapping wide open with a wide sadistic grin",
+      "importance": 3
+    },
+    {
+      "t": 75.2,
+      "dur": 0.35,
+      "sound": "Crisp dry skin-on-skin palm and finger clap with a light baggy-trouser cloth shift",
+      "on_screen": "Sukuna raising and clasping his hands together into the Enmaten Domain Expansion mudra",
+      "importance": 3
+    },
+    {
+      "t": 75.4,
+      "dur": 0.6,
+      "sound": "Subtle dark glossy water surface ripple spreading beneath stationary feet",
+      "on_screen": "Reflective crimson-black liquid floor shimmering under Sukuna's stance",
+      "importance": 1
+    },
+    {
+      "t": 76.0,
+      "dur": 1.25,
+      "sound": "Colossal grinding ancient stone, heavy creaking dark timber, and subterranean demonic rumble",
+      "on_screen": "Massive Malevolent Shrine structure materializing out of thick crimson mist behind Sukuna",
+      "importance": 3
+    },
+    {
+      "t": 76.7,
+      "dur": 0.7,
+      "sound": "Dry hollow clattering of giant bone skulls and billowing rush of dense red fog",
+      "on_screen": "Skulls hanging from shrine eaves and giant skeletal ribs emerging amid surging mist",
+      "importance": 2
+    },
+    {
+      "t": 77.15,
+      "dur": 0.8,
+      "sound": "Cavernous bone-jaw grinding wide open with a deep guttural rush of hellish air",
+      "on_screen": "Malevolent Shrine's giant central fanged mouth gaping wide open behind Sukuna",
+      "importance": 3
+    },
+    {
+      "t": 78.15,
+      "dur": 0.75,
+      "sound": "Dense crackling cursed-fire orb ignition sizzling and fracturing dry cracked stone",
+      "on_screen": "Glowing dark-orange fiery sphere burning in a small crater right in front of Sukuna's feet",
+      "importance": 3
+    },
+    {
+      "t": 79.05,
+      "dur": 0.95,
+      "sound": "Massive concussive blast wave, roaring circular wall of flames rushing outward, and pavement cracking radially",
+      "on_screen": "Giant expanding ring of orange fire blasting outward across shattered stone around Sukuna",
+      "importance": 3
+    },
+    {
+      "t": 80.1,
+      "dur": 0.85,
+      "sound": "Deep churning liquid-shadow vortex roar and swirling cursed-energy hum erupting from stone",
+      "on_screen": "Swirling circular dark blue-black Ten Shadows portal opening on the ground to Sukuna's right",
+      "importance": 3
+    },
+    {
+      "t": 80.45,
+      "dur": 0.55,
+      "sound": "Heavy towering body rising rapidly through dense viscous shadow energy with heavy cloth rustle",
+      "on_screen": "Mahoraga ascending straight upward out of the spinning blue-black vortex",
+      "importance": 2
+    },
+    {
+      "t": 81.1,
+      "dur": 0.65,
+      "sound": "Heavy seismic thud of massive bare feet planting onto cracked concrete with fading electric-blue crackle",
+      "on_screen": "Giant gray-skinned Mahoraga standing fully manifested atop the glowing blue circle",
+      "importance": 3
+    },
+    {
+      "t": 81.55,
+      "dur": 0.75,
+      "sound": "Resonant low golden-metal hum and heavy mechanical ratchet shift",
+      "on_screen": "Huge golden eight-handled Dharma wheel hovering and tilting behind Mahoraga's head",
+      "importance": 2
+    },
+    {
+      "t": 82.35,
+      "dur": 0.3,
+      "sound": "Explosive bare/wrapped-foot push-off crunching loose stone chunks and kicking up dust",
+      "on_screen": "Sukuna dropping low on the left and launching forward toward Mahoraga",
+      "importance": 2
+    },
+    {
+      "t": 83.1,
+      "dur": 0.85,
+      "sound": "Rapid powerful sprinting footsteps grinding concrete rubble, loose cloth snapping, and rushing wind",
+      "on_screen": "Sukuna dashing at full speed across debris-covered ground amid blazing flames",
+      "importance": 2
+    },
+    {
+      "t": 84.1,
+      "dur": 0.3,
+      "sound": "Tight high-velocity air whoosh of a leaping fighter cutting through hot smoke",
+      "on_screen": "Sukuna vaulting upward directly toward Mahoraga's chest",
+      "importance": 2
+    },
+    {
+      "t": 84.35,
+      "dur": 0.45,
+      "sound": "Crushing heavy bare-knuckle impact slamming into dense giant muscle, deep sub-bass thump, and heavy wooden prayer beads clacking violently",
+      "on_screen": "Sukuna driving his right punch dead-center into Mahoraga's chest between his large beaded necklace",
+      "importance": 3
+    },
+    {
+      "t": 85.2,
+      "dur": 0.45,
+      "sound": "Crisp heavy touchdown thud followed by gritty shoe-and-rubble skid across cracked pavement",
+      "on_screen": "Sukuna landing and sliding back into a low crouch on the left side of the burning street",
+      "importance": 2
+    },
+    {
+      "t": 86.2,
+      "dur": 0.75,
+      "sound": "Razor-sharp supersonic blade-wave shriek, violently ripping air, and crackling electric-blue spark burst",
+      "on_screen": "Gigantic glowing white-and-cyan crescent energy slash arcing across Mahoraga amid dark smoke and fire",
+      "importance": 3
+    },
+    {
+      "t": 87.1,
+      "dur": 0.4,
+      "sound": "Heavy exhausted thud of knees and braced fist pressing down onto hot gritty cracked concrete",
+      "on_screen": "Yuji collapsed on his knees and right hand on glowing cracked pavement in the burning ruins",
+      "importance": 3
+    },
+    {
+      "t": 87.55,
+      "dur": 1.2,
+      "sound": "Close roaring orange fire walls surging and hot embers popping sharply in the heat",
+      "on_screen": "Towering flames and fast-drifting sparks engulfing the ruins directly behind Yuji",
+      "importance": 2
+    },
+    {
+      "t": 88.2,
+      "dur": 0.45,
+      "sound": "Heavy uniform jacket cloth stretching and rubber sneaker sole gripping charred rubble while rising",
+      "on_screen": "Yuji pushing himself upward off his knee to stand and look right across the devastation",
+      "importance": 2
+    },
+    {
+      "t": 89.1,
+      "dur": 0.85,
+      "sound": "Warm rushing heat draft and fine ember crackles drifting past close-up air",
+      "on_screen": "Glowing sparks floating across the blazing fire behind Yuji's fierce close-up",
+      "importance": 1
+    }
+  ]
+}

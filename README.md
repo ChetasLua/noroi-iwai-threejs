@@ -7,6 +7,8 @@ There are no models, textures, images, motion capture, samples or text-to-speech
 
 The whole film is a function of time. Ask for second 43.5 and you get the same frame every time, with the same cloth, the same hair and the same rain.
 
+A second soundtrack lives in [`sound/`](sound/): a generated score, Japanese voices for all seven characters and recorded effects, made on Higgsfield and mixed to picture in Python. Only its recipe is here, not its audio.
+
 ## Play it
 
 You need Node 22 or newer, Python 3.9 or newer, and a desktop browser with WebGL2.
@@ -66,6 +68,7 @@ On a headless Linux box with an NVIDIA card, Chrome only found the GPU with `--u
 | `score.py` | the song, the voice, the effects and the mix ([SONG.md](SONG.md) has the lyric and how the voice works) |
 | `render.mjs` `print.mjs` | frame-exact capture and encoding |
 | `check/` | tests that measure the poses: fists touch, feet stay planted, hands hold sleeves, sound cues match |
+| `sound/` | the second soundtrack: dialogue script, generation jobs, mouth table, mixer and review record ([sound/README.md](sound/README.md)) |
 
 ## Tests
 

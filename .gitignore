@@ -8,3 +8,9 @@ build/
 *.zip
 *.wav
 .DS_Store
+*.mp3
+*.npy
+sound/gen/
+sound/cache/
+sound/data/ledger.jsonl
+__pycache__/

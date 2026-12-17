@@ -1,0 +1,13 @@
+You are a sound-effects supervisor for a cinematic anime film. The current folder has two takes (name_1.mp3, name_2.mp3) of each effect below. Open EVERY file with your file viewing tool and LISTEN. Do not run commands, do not write files.
+Effects and what each must sound like:
+- red_energy: Crackling red cursed energy flare, hot electric sizzling with a low growling hum, short burst
+- shatter: Reality shattering like a huge sheet of thick glass, deep crack then bright crystalline shards bursting outward and tinkling away
+- veil: Immense dark curtain of energy descending over a city, deep airy downward whoosh with low ominous rumble
+- nail_hit: Metal nails impacting and piercing with a crackling electric burst and debris scatter
+- redblue: Two opposing magic energy spheres humming, one tight and crackling, the other deep and swirling, building tension
+- box_clamp: Heavy stone and iron box slamming shut with a metallic lock and dark resonant tail
+- detonation: City-scale fire explosion: short inward suck of air, then a gigantic blast, rolling fireball roar and falling debris
+- slash: Razor sharp invisible blade waves slicing the air and cutting through steel, very fast, shrill and clean
+- warm_shimmer: Warm bright magical shimmer swelling gently upward, soft chimes and air, hopeful
+Return ONLY JSON: {"fx":[{"name":"..","pick":1|2,"fit":0-10,"quality":0-10,"main_hit_at":seconds_of_the_biggest_transient_in_the_picked_take_or_null,"best_part":[t0,t1],"problem":"music, hiss, speech, cheap synth, wrong sound, or none"}]}
+Be strict: fit below 6 means it must be replaced.

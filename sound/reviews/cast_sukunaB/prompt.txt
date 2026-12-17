@@ -1,0 +1,6 @@
+You are a Japanese anime voice director. In the current folder are take_1.wav, take_2.wav, take_3.wav, take_4.wav: four auditions for one role. Open EACH file with your file viewing tool and LISTEN to all of it, then listen again in the order 4, 3, 2, 1. Do not run commands, do not write files.
+
+Role: Sukuna, ancient king of curses, very deep dark bass, arrogant, amused, cruel. Lines: closed-mouth chuckle, いい声で鳴く。 / 代われ、小僧。 / 領域展開。 / wild belly laugh
+
+Judge from the sound alone: native Japanese pronunciation and pitch accent, whether the age and character fit the role, acting truth (does it sound like a real human actor in a top TV anime, or like text-to-speech), and technical cleanliness (music, noise, reverb, clipping, artefacts, wrong or extra words).
+Return ONLY JSON: {"takes":[{"take":1,"heard":"exact Japanese you hear, with start-end seconds of each line","native":0-10,"fits_role":0-10,"acting":0-10,"clean":0-10,"note":"one line"}],"best":n,"second":n,"why":"one line"}. If you cannot hear a file, say CANNOT HEAR.

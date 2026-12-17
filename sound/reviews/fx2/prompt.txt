@@ -1,0 +1,13 @@
+You are a sound-effects supervisor for a cinematic anime film. The current folder has two takes (name_1.mp3, name_2.mp3) of each effect below. Open EVERY file with your file viewing tool and LISTEN. Do not run commands, do not write files.
+Effects and what each must sound like:
+- mahoraga_roar: Gigantic demonic creature roar, deep layered inhuman bellow with chest rumble and breath, distant echo in a burning city
+- cheek_split: Small wet fleshy mouth opening, sticky skin parting and a tiny tongue click, creepy, close
+- lights_out: Big city electric lights shutting down one after another, heavy power breaker thunks and falling electrical hum, distant
+- nail_shot: Hammer striking an iron nail once, sharp metallic ping, then a fast crackling cyan energy projectile whoosh flying away
+- blackflash: Explosive black lightning punch: razor sharp electric crack, distorted thunder snap and massive sub-bass boom with debris
+- box_open: Ancient cursed stone box unfolding with heavy clacks, wet fleshy tendrils snapping tight
+- shrine_rise: Giant demonic shrine rising from blood water, grinding stone, creaking huge timber, bone rattle and deep rumble
+- giant_hit: Crushing punch into a giant monster's chest, deep meaty boom with bone crack and shockwave
+- ash: Body crumbling into dry ash and blowing away on a soft cold wind, sandy hiss
+Return ONLY JSON: {"fx":[{"name":"..","pick":1|2,"fit":0-10,"quality":0-10,"main_hit_at":seconds_of_the_biggest_transient_in_the_picked_take_or_null,"best_part":[t0,t1],"problem":"music, hiss, speech, cheap synth, wrong sound, or none"}]}
+Be strict: fit below 6 means it must be replaced.

@@ -1,0 +1,17 @@
+You are the Japanese voice director of a TV-anime short film, doing take selection. In the current folder: reference voices ref_sukuna.wav (the cast voice of each character), and three takes of every line below. Open EVERY wav with your file viewing tool and LISTEN. Do not run commands, do not write files.
+
+Lines:
+- s01 (sukuna) intended 「ククク……」 ((low chuckle)). Direction: a low, closed-mouth, amused chuckle only, no words, about 1.2 seconds. Room: inner. Window on screen: 1.28 s. Takes: s01_1.wav 1.28s, s01_2.wav 1.56s, s01_3.wav 1.58s
+- s02 (sukuna) intended 「俺にも食わせろ、小僧。」 (Feed me too, brat.). Direction: quick, low, greedy and mocking, 1.1 seconds in total. Room: cheek. Window on screen: 1.22 s. Takes: s02_1.wav 2.10s, s02_2.wav 1.65s, s02_3.wav 1.55s
+- s03 (sukuna) intended 「代われ、小僧。」 (Trade with me, brat.). Direction: a close dark whisper inside someone's head, tempting, 1.1 seconds in total. Room: inner. Window on screen: 1.10 s. Takes: s03_1.wav 1.35s, s03_2.wav 1.32s, s03_3.wav 1.42s
+- s04 (sukuna) intended 「いい声で鳴く。」 (You cry so beautifully.). Direction: quiet, savouring, cruel, 1.3 seconds in total. Room: shrine. Window on screen: 1.40 s. Takes: s04_1.wav 1.63s, s04_2.wav 1.63s, s04_3.wav 1.50s
+- s05 (sukuna) intended 「さあ、ひれ伏せ。」 (Now. Kneel.). Direction: solemn, terrible, low, 1.2 seconds in total. Room: shrine. Window on screen: 1.35 s. Takes: s05_1.wav 1.16s, s05_2.wav 1.23s, s05_3.wav 1.16s
+- s06 (sukuna) intended 「伏魔御廚子。」 (Malevolent Shrine.). Direction: slow, immense, ritual, very low, 1.9 seconds in total. Room: shrinebig. Window on screen: 2.15 s. Takes: s06_1.wav 2.05s, s06_2.wav 2.08s, s06_3.wav 2.19s
+- s07 (sukuna) intended 「ハーッハッハッハッ！」 ((laughs)). Direction: a wild booming belly laugh, 1.6 seconds. Room: ruinbig. Window on screen: 1.65 s. Takes: s07_1.wav 3.85s, s07_2.wav 1.96s, s07_3.wav 1.94s
+- s08 (sukuna) intended 「面白い。」 (Interesting.). Direction: low, delighted growl, 0.8 seconds. Room: ruin. Window on screen: 0.90 s. Takes: s08_1.wav 1.34s, s08_2.wav 1.17s, s08_3.wav 1.13s
+- s09 (sukuna) intended 「来い、小僧！」 (Come on, brat!). Direction: roaring with joy, fast, 0.8 seconds in total. Room: ruin. Window on screen: 0.90 s. Takes: s09_1.wav 0.84s, s09_2.wav 0.76s, s09_3.wav 1.08s
+- s10 (sukuna) intended 「……つまらん。」 (...How dull.). Direction: fading to ash, hollow breath, almost amused, 1.1 seconds. Room: snow. Window on screen: 1.25 s. Takes: s10_1.wav 1.12s, s10_2.wav 1.19s, s10_3.wav 1.31s
+
+For every take judge: the exact Japanese you hear (wrong, missing or extra words?), whether it is the SAME voice as that character's ref file (pitch, timbre, age), acting truth for the direction, and cleanliness (noise, music, artefacts, cut-off).
+A take longer than its window is fine if the extra is a natural breath or tail; say if it must be sped up.
+Return ONLY JSON: {"lines":[{"id":"..","takes":[{"n":1,"heard":"..","words_ok":true,"same_voice":0-10,"acting":0-10,"clean":0-10,"note":".."}],"pick":n,"why":".."}]}. If you cannot hear a file, say CANNOT HEAR for it.

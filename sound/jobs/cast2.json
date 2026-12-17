@@ -1,0 +1,66 @@
+[
+ {
+  "out": "gen/voice/cast/yujiB_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is an adult MAN, about 25, with a low-mid tenor-baritone male voice, playing a strong 16-year-old high-school boy. Voice fully broken, solid chest resonance, slightly rough and husky, natural, warm, down-to-earth, never shrill, never childish. First he chats cheerfully: 「なあ、きょうも肉くおうぜ、肉！」 Pause. Then, breaking down in tears, voice cracking and low: 「なんで……おれだけ……」 Pause. Then a powerful, rough battle shout from the chest: 「みんなを、かえせ！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/yujiB_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is an adult MAN, about 25, with a low-mid tenor-baritone male voice, playing a strong 16-year-old high-school boy. Voice fully broken, solid chest resonance, slightly rough and husky, natural, warm, down-to-earth, never shrill, never childish. First he chats cheerfully: 「なあ、きょうも肉くおうぜ、肉！」 Pause. Then, breaking down in tears, voice cracking and low: 「なんで……おれだけ……」 Pause. Then a powerful, rough battle shout from the chest: 「みんなを、かえせ！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/yujiB_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is an adult MAN, about 25, with a low-mid tenor-baritone male voice, playing a strong 16-year-old high-school boy. Voice fully broken, solid chest resonance, slightly rough and husky, natural, warm, down-to-earth, never shrill, never childish. First he chats cheerfully: 「なあ、きょうも肉くおうぜ、肉！」 Pause. Then, breaking down in tears, voice cracking and low: 「なんで……おれだけ……」 Pause. Then a powerful, rough battle shout from the chest: 「みんなを、かえせ！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/yujiB_4.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is an adult MAN, about 25, with a low-mid tenor-baritone male voice, playing a strong 16-year-old high-school boy. Voice fully broken, solid chest resonance, slightly rough and husky, natural, warm, down-to-earth, never shrill, never childish. First he chats cheerfully: 「なあ、きょうも肉くおうぜ、肉！」 Pause. Then, breaking down in tears, voice cracking and low: 「なんで……おれだけ……」 Pause. Then a powerful, rough battle shout from the chest: 「みんなを、かえせ！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/sukunaB_1.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is a MAN of about 45 with a huge, very deep, dark, rough bass voice. Character: an ancient king of curses, arrogant, unhurried, amused and cruel, speaking with total control like a predator. He gives a low closed-mouth chuckle, then savours the words: 「いいこえで、なく。」 Pause. Then quiet and commanding: 「かわれ、こぞう。」 Pause. Then solemn and terrible: 「りょういき、てんかい。」 Pause. Then a full, wild, human belly laugh: 「ハーッハッハッハッハ！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/sukunaB_2.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is a MAN of about 45 with a huge, very deep, dark, rough bass voice. Character: an ancient king of curses, arrogant, unhurried, amused and cruel, speaking with total control like a predator. He gives a low closed-mouth chuckle, then savours the words: 「いいこえで、なく。」 Pause. Then quiet and commanding: 「かわれ、こぞう。」 Pause. Then solemn and terrible: 「りょういき、てんかい。」 Pause. Then a full, wild, human belly laugh: 「ハーッハッハッハッハ！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/sukunaB_3.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is a MAN of about 45 with a huge, very deep, dark, rough bass voice. Character: an ancient king of curses, arrogant, unhurried, amused and cruel, speaking with total control like a predator. He gives a low closed-mouth chuckle, then savours the words: 「いいこえで、なく。」 Pause. Then quiet and commanding: 「かわれ、こぞう。」 Pause. Then solemn and terrible: 「りょういき、てんかい。」 Pause. Then a full, wild, human belly laugh: 「ハーッハッハッハッハ！」",
+   "sample_rate": "48000"
+  }
+ },
+ {
+  "out": "gen/voice/cast/sukunaB_4.wav",
+  "model": "seed_audio_1_5",
+  "params": {
+   "prompt": "Clean dry close studio recording of one professional Japanese anime voice actor, native Tokyo Japanese. Voice only: no music, no sound effects, no background noise, no reverb. The actor is a MAN of about 45 with a huge, very deep, dark, rough bass voice. Character: an ancient king of curses, arrogant, unhurried, amused and cruel, speaking with total control like a predator. He gives a low closed-mouth chuckle, then savours the words: 「いいこえで、なく。」 Pause. Then quiet and commanding: 「かわれ、こぞう。」 Pause. Then solemn and terrible: 「りょういき、てんかい。」 Pause. Then a full, wild, human belly laugh: 「ハーッハッハッハッハ！」",
+   "sample_rate": "48000"
+  }
+ }
+]

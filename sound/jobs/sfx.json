@@ -1,0 +1,594 @@
+[
+ {
+  "out": "gen/sfx/wheel_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "A colossal ancient golden wheel slowly rotating with heavy stone-on-metal grinding, then locking with a deep metallic clunk and long resonant bell tail, dark cavern",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/wheel_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "A colossal ancient golden wheel slowly rotating with heavy stone-on-metal grinding, then locking with a deep metallic clunk and long resonant bell tail, dark cavern",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/mahoraga_roar_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Gigantic demonic creature roar, deep layered inhuman bellow with chest rumble and breath, distant echo in a burning city",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/mahoraga_roar_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Gigantic demonic creature roar, deep layered inhuman bellow with chest rumble and breath, distant echo in a burning city",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/red_energy_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Crackling red cursed energy flare, hot electric sizzling with a low growling hum, short burst",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/red_energy_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Crackling red cursed energy flare, hot electric sizzling with a low growling hum, short burst",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/title_hit_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "One enormous taiko drum hit with deep sub and a wet splash of thick ink, long low reverb tail",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/title_hit_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "One enormous taiko drum hit with deep sub and a wet splash of thick ink, long low reverb tail",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/butterfly_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Very close delicate papery butterfly wing flutters, soft and airy, quiet",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/butterfly_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Very close delicate papery butterfly wing flutters, soft and airy, quiet",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/cheek_split_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Small wet fleshy mouth opening, sticky skin parting and a tiny tongue click, creepy, close",
+   "duration": "2"
+  }
+ },
+ {
+  "out": "gen/sfx/cheek_split_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Small wet fleshy mouth opening, sticky skin parting and a tiny tongue click, creepy, close",
+   "duration": "2"
+  }
+ },
+ {
+  "out": "gen/sfx/shatter_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Reality shattering like a huge sheet of thick glass, deep crack then bright crystalline shards bursting outward and tinkling away",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/shatter_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Reality shattering like a huge sheet of thick glass, deep crack then bright crystalline shards bursting outward and tinkling away",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/infinity_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Vast cosmic low drone with slow shimmering glass harmonics, weightless, infinite space",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/infinity_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Vast cosmic low drone with slow shimmering glass harmonics, weightless, infinite space",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/shards_float_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Slow floating glass shards gently tinkling in mid-air, sparse, crystalline, magical",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/shards_float_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Slow floating glass shards gently tinkling in mid-air, sparse, crystalline, magical",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/lights_out_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Big city electric lights shutting down one after another, heavy power breaker thunks and falling electrical hum, distant",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/lights_out_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Big city electric lights shutting down one after another, heavy power breaker thunks and falling electrical hum, distant",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/veil_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Immense dark curtain of energy descending over a city, deep airy downward whoosh with low ominous rumble",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/veil_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Immense dark curtain of energy descending over a city, deep airy downward whoosh with low ominous rumble",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/eyes_hover_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Creepy floating cursed eyeballs, faint wet squelches and a low supernatural hum, unsettling, quiet",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/eyes_hover_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Creepy floating cursed eyeballs, faint wet squelches and a low supernatural hum, unsettling, quiet",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/heartbeat_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Two deep slow human heartbeats, muffled and close, inside the body",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/heartbeat_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Two deep slow human heartbeats, muffled and close, inside the body",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/nail_shot_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Hammer striking an iron nail once, sharp metallic ping, then a fast crackling cyan energy projectile whoosh flying away",
+   "duration": "2"
+  }
+ },
+ {
+  "out": "gen/sfx/nail_shot_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Hammer striking an iron nail once, sharp metallic ping, then a fast crackling cyan energy projectile whoosh flying away",
+   "duration": "2"
+  }
+ },
+ {
+  "out": "gen/sfx/nail_hit_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Metal nails impacting and piercing with a crackling electric burst and debris scatter",
+   "duration": "2"
+  }
+ },
+ {
+  "out": "gen/sfx/nail_hit_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Metal nails impacting and piercing with a crackling electric burst and debris scatter",
+   "duration": "2"
+  }
+ },
+ {
+  "out": "gen/sfx/shadow_summon_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Dark liquid shadow rising from wet ground, low bubbling surge and a ghostly growl swelling",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/shadow_summon_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Dark liquid shadow rising from wet ground, low bubbling surge and a ghostly growl swelling",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/energy_charge_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Crimson energy charging around a clenched fist, electric crackle rising in pitch and intensity",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/energy_charge_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Crimson energy charging around a clenched fist, electric crackle rising in pitch and intensity",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/blackflash_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Explosive black lightning punch: razor sharp electric crack, distorted thunder snap and massive sub-bass boom with debris",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/blackflash_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Explosive black lightning punch: razor sharp electric crack, distorted thunder snap and massive sub-bass boom with debris",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/redblue_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Two opposing magic energy spheres humming, one tight and crackling, the other deep and swirling, building tension",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/redblue_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Two opposing magic energy spheres humming, one tight and crackling, the other deep and swirling, building tension",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/purple_merge_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Two energies sucked together into silence, then a colossal violet plasma beam blast with deep sub roar",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/purple_merge_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Two energies sucked together into silence, then a colossal violet plasma beam blast with deep sub roar",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/void_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Sudden vacuum silence, then an endless soft shimmering cosmic hum with deep gravity rumble",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/void_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Sudden vacuum silence, then an endless soft shimmering cosmic hum with deep gravity rumble",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/box_open_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Ancient cursed stone box unfolding with heavy clacks, wet fleshy tendrils snapping tight",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/box_open_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Ancient cursed stone box unfolding with heavy clacks, wet fleshy tendrils snapping tight",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/box_clamp_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Heavy stone and iron box slamming shut with a metallic lock and dark resonant tail",
+   "duration": "2"
+  }
+ },
+ {
+  "out": "gen/sfx/box_clamp_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Heavy stone and iron box slamming shut with a metallic lock and dark resonant tail",
+   "duration": "2"
+  }
+ },
+ {
+  "out": "gen/sfx/soul_dissolve_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Body dissolving into glowing dust, soft glassy shimmer and airy crystalline hiss, gentle, bittersweet",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/soul_dissolve_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Body dissolving into glowing dust, soft glassy shimmer and airy crystalline hiss, gentle, bittersweet",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/candle_paper_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Quiet dark temple: candle flames fluttering and dry paper talismans rustling softly, hollow room tone",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/candle_paper_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Quiet dark temple: candle flames fluttering and dry paper talismans rustling softly, hollow room tone",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/shrine_rise_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Giant demonic shrine rising from blood water, grinding stone, creaking huge timber, bone rattle and deep rumble",
+   "duration": "5"
+  }
+ },
+ {
+  "out": "gen/sfx/shrine_rise_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Giant demonic shrine rising from blood water, grinding stone, creaking huge timber, bone rattle and deep rumble",
+   "duration": "5"
+  }
+ },
+ {
+  "out": "gen/sfx/detonation_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "City-scale fire explosion: short inward suck of air, then a gigantic blast, rolling fireball roar and falling debris",
+   "duration": "5"
+  }
+ },
+ {
+  "out": "gen/sfx/detonation_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "City-scale fire explosion: short inward suck of air, then a gigantic blast, rolling fireball roar and falling debris",
+   "duration": "5"
+  }
+ },
+ {
+  "out": "gen/sfx/fire_ignite_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Huge flame arrow igniting, gas whoosh into roaring fire",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/fire_ignite_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Huge flame arrow igniting, gas whoosh into roaring fire",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/claw_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Giant claw swiping through air and tearing through concrete, huge whoosh and rip",
+   "duration": "2"
+  }
+ },
+ {
+  "out": "gen/sfx/claw_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Giant claw swiping through air and tearing through concrete, huge whoosh and rip",
+   "duration": "2"
+  }
+ },
+ {
+  "out": "gen/sfx/giant_hit_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Crushing punch into a giant monster's chest, deep meaty boom with bone crack and shockwave",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/giant_hit_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Crushing punch into a giant monster's chest, deep meaty boom with bone crack and shockwave",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/slash_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Razor sharp invisible blade waves slicing the air and cutting through steel, very fast, shrill and clean",
+   "duration": "2"
+  }
+ },
+ {
+  "out": "gen/sfx/slash_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Razor sharp invisible blade waves slicing the air and cutting through steel, very fast, shrill and clean",
+   "duration": "2"
+  }
+ },
+ {
+  "out": "gen/sfx/wheel_break_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Giant golden wheel cracking and breaking apart, metal shrieking, heavy pieces crashing down",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/wheel_break_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Giant golden wheel cracking and breaking apart, metal shrieking, heavy pieces crashing down",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/clash_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Two supreme fists colliding: instant of silence, then thunderous shockwave, black lightning crackle, ground splitting, long tail",
+   "duration": "5"
+  }
+ },
+ {
+  "out": "gen/sfx/clash_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Two supreme fists colliding: instant of silence, then thunderous shockwave, black lightning crackle, ground splitting, long tail",
+   "duration": "5"
+  }
+ },
+ {
+  "out": "gen/sfx/ash_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Body crumbling into dry ash and blowing away on a soft cold wind, sandy hiss",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/ash_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Body crumbling into dry ash and blowing away on a soft cold wind, sandy hiss",
+   "duration": "4"
+  }
+ },
+ {
+  "out": "gen/sfx/warm_shimmer_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Warm bright magical shimmer swelling gently upward, soft chimes and air, hopeful",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/warm_shimmer_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Warm bright magical shimmer swelling gently upward, soft chimes and air, hopeful",
+   "duration": "3"
+  }
+ },
+ {
+  "out": "gen/sfx/stamp_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Stone name seal pressed firmly onto paper on a wooden desk, one soft solid thump",
+   "duration": "1"
+  }
+ },
+ {
+  "out": "gen/sfx/stamp_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Stone name seal pressed firmly onto paper on a wooden desk, one soft solid thump",
+   "duration": "1"
+  }
+ },
+ {
+  "out": "gen/sfx/sand_glasses_1.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Small metal glasses falling softly onto dry beach sand, dull tiny thud with a light hinge click",
+   "duration": "2"
+  }
+ },
+ {
+  "out": "gen/sfx/sand_glasses_2.mp3",
+  "model": "mirelo_text_to_audio",
+  "params": {
+   "prompt": "Small metal glasses falling softly onto dry beach sand, dull tiny thud with a light hinge click",
+   "duration": "2"
+  }
+ }
+]

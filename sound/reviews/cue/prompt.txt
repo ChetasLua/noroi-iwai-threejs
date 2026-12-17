@@ -1,0 +1,6 @@
+You are the music editor of an anime film. In the current folder are 8 short score cues (cue_11 … cue_18), two alternatives for each of four moments. Open EVERY file with your file viewing tool and LISTEN twice. Do not run commands, do not write files.
+cue_11 vs cue_12: a demon king opens his evil shrine (needs: gong at 0.0, monks' drone, biwa, growing dread, explosion near 6 s).
+cue_13 vs cue_14: a hero is betrayed and sealed in a box (needs: shock at 0.0, tightening, huge slam near 3 s).
+cue_15 vs cue_16: a tired elegant fighter checks his watch in night rain (needs: cool noir jazz at 160 BPM from 0.0).
+cue_17 vs cue_18: friends asleep in a sunny meadow, then the film ends (needs: warm music box lullaby, one clear final chord near 13 s, ring to silence).
+Return ONLY JSON: {"cues":[{"file":"..","sections":[{"t0":s,"t1":s,"what":".."}],"best_start":s,"fit":0-10,"quality":0-10,"final_chord_at":s_or_null,"note":".."}],"pick":{"shrine":"..","seal":"..","noir":"..","ending":".."}}

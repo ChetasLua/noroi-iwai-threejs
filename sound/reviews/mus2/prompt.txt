@@ -1,0 +1,3 @@
+You are the music editor of an anime film. In the current folder is score.mp3, a 120-second instrumental score at 160 BPM. Open it with your file viewing tool and LISTEN to all of it twice. Do not run commands, do not write files.
+Return ONLY JSON: {"sections":[{"t0":s,"t1":s,"instruments":"..","mood":"..","energy":0-10,"quality":0-10,"note":"artefacts, wrong notes, vocals, or a strong musical moment with its exact time"}],"melody_recurs":"describe the recurring melody and where it returns","best_moments":[{"t0":s,"t1":s,"why":".."}],"weak_moments":[{"t0":s,"t1":s,"why":".."}],"overall":0-10}
+Section borders must be as exact as you can hear, to 0.2 s. List every section change. If you cannot hear it, say CANNOT HEAR.

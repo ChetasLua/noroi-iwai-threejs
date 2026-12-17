@@ -1,0 +1,390 @@
+{
+ "scenes": [
+  {
+   "t0": 90.0,
+   "t1": 93.0,
+   "who": "Yuji, Sukuna",
+   "what_happens": "Yuji sprints across a blazing ruined street and launches a flying high kick that Sukuna blocks before both drop into close-quarters combat stances.",
+   "emotion": "fierce determination, high-stakes urgency",
+   "music": "Driving 160 BPM battle climax with pounding taiko and drum kit, chugging distorted electric guitars, frantic string ostinato, and punchy brass stabs (intensity 9/10).",
+   "ambience": "Roaring inferno firestorm, crackling burning debris, and rushing hot wind with flying embers.",
+   "dialogue_fit": "Sukuna on-screen at 92.88-93.08 s (max open 1.00): 1 syllable sharp battle snarl or shout as they square off at close range."
+  },
+  {
+   "t0": 93.0,
+   "t1": 96.0,
+   "who": "Yuji, Sukuna",
+   "what_happens": "Yuji blasts Sukuna in the jaw with a crimson-black cursed energy right punch, launching Sukuna through the air to crash and skid on all fours across the burning street.",
+   "emotion": "explosive rage, visceral triumph",
+   "music": "Full orchestral-rock impact with a massive sub-bass drop and brass hit on the 93.45 s punch, surging percussion and aggressive strings carrying the launch (intensity 10/10).",
+   "ambience": "Raging flames, billowing smoke rumble, and sizzling sparks across the smooth stone floor.",
+   "dialogue_fit": "Yuji on-screen at 93.02-93.38 s (1-2 syllable kiai windup), 93.45-93.72 s (1-2 syllable fierce exertion shout through the punch), and 93.88-93.97 s (short sharp exhale); Sukuna on-screen at 93.27-93.37 s (brief recoil grunt on jaw impact)."
+  },
+  {
+   "t0": 96.0,
+   "t1": 99.0,
+   "who": "Yuji, Sukuna",
+   "what_happens": "After an intense close-up glare and standoff, Yuji and Sukuna charge into a final head-on punch clash that erupts in jagged crimson-black Black Flash lightning.",
+   "emotion": "unyielding resolve, climactic tension",
+   "music": "Brief rhythmic tension hold with pulsing bass and rising string tremolo at 96.0-97.5 s (intensity 8/10), crescendoing with snare rolls and brass swells to a peak impact hit at 98.45 s (intensity 10/10).",
+   "ambience": "Deep roaring fire, crackling cursed energy hum, and scorching wind.",
+   "dialogue_fit": "Yuji on-screen close-up at 96.00-96.70 s (3-4 syllables, fierce resolute declaration like 'This ends right now'); Sukuna on-screen wide shot at 96.72-97.45 s (3-4 syllables, defiant snarl or challenge as he braces to lunge)."
+  },
+  {
+   "t0": 99.0,
+   "t1": 102.0,
+   "who": "Yuji, Sukuna",
+   "what_happens": "The inferno abruptly shifts to a silent snowy ruin where Sukuna staggers back and disintegrates into drifting black ash while Yuji drops to one knee exhausted and tearful.",
+   "emotion": "shocking stillness, hollow exhaustion, quiet relief",
+   "music": "Abrupt cut-out of battle drums at 99.0 s leaving a fading reverb tail, followed by sparse fragile solo piano notes over a whisper-quiet high string pad (intensity 2/10).",
+   "ambience": "Cold hollow winter wind whistling softly across snowy ruins with gentle snowfall stillness.",
+   "dialogue_fit": "Yuji on-screen at 100.17-101.02 s (ragged breathless exhale or 3-4 syllable quiet whisper of disbelief/relief as he kneels) and close-up at 101.50-101.98 s (1-2 soft shaky syllables or tearful sigh)."
+  },
+  {
+   "t0": 102.0,
+   "t1": 106.5,
+   "who": "Yuji, Megumi, Nobara",
+   "what_happens": "Megumi and Nobara step into the snow beside Yuji, gripping his arms and shoulders to lift him up as they share a tearful, smiling reunion before a bright white flash washes over them.",
+   "emotion": "overwhelming warmth, gratitude, comforting reunion",
+   "music": "Warm solo piano joined by legato cellos and soaring major-key violins swelling emotionally from intensity 4/10 to 7/10, blooming with harp glissando and shimmer on the 106.45 s white flash.",
+   "ambience": "Soft winter breeze gently fading out beneath falling snow and quiet footsteps, giving way to airy warmth at the flash.",
+   "dialogue_fit": "Yuji on-screen at 102.50-103.95 s (5-7 syllables, emotional relieved greeting calling their names), 104.27-105.78 s (5-7 syllables, heartfelt thanks looking between them), and 105.93-106.18 s (1-syllable soft chuckle/breath); Nobara on-screen at 103.48-104.08 s (2-3 syllables, warm reassuring remark with subtle mouth movement)."
+  },
+  {
+   "t0": 106.5,
+   "t1": 109.5,
+   "who": "Megumi, Yuji, Nobara, Gojo",
+   "what_happens": "Under bright sunlit spring cherry blossoms, Megumi, Yuji, Nobara, and Gojo crowd together smiling, waving, and flashing peace signs for a joyful group photo.",
+   "emotion": "pure joy, carefree warmth, celebration",
+   "music": "Uplifting sunlit pop-orchestral chorus with bright acoustic guitar strums, lively piano chords, warm strings, and a light half-time snare/shaker groove (intensity 6/10).",
+   "ambience": "Bright spring park air with gentle rustling cherry blossom leaves and faint distant birdsong.",
+   "dialogue_fit": "Nobara (106.68-109.48 s), Yuji (106.80-109.48 s), and Gojo (106.90-109.48 s) all on-screen wide-mouthed in unison: sustained ~2.7 s celebratory group cheer, extended 'Cheeeese!', or exuberant shared laughter."
+  },
+  {
+   "t0": 109.5,
+   "t1": 112.5,
+   "who": "Gojo, Utahime",
+   "what_happens": "Beneath sunlit cherry blossoms, Utahime gently cups Gojo's cheek, leans in to kiss his cheek as he blushes, and draws back smiling warmly at him.",
+   "emotion": "tender affection, shy surprise, gentle romance",
+   "music": "Percussion drops out into intimate solo piano, delicate harp arpeggios, and a warm singing solo violin melody (intensity 4/10).",
+   "ambience": "Quiet warm spring breeze rustling cherry blossom petals.",
+   "dialogue_fit": "Utahime on-screen at 109.73-110.08 s (1-2 very soft whispered syllables, e.g. 'Satoru' or a tender murmur before leaning in); Gojo on-screen at 110.40-110.48 s (tiny surprised intake of breath as her hand cups his face)."
+  },
+  {
+   "t0": 112.5,
+   "t1": 115.5,
+   "who": "Gojo, Yuji, Nobara, Megumi (chibi)",
+   "what_happens": "Chibi versions of Gojo, Yuji, Nobara, and Megumi lie peacefully on their backs in sunlit wildflower grass while a glowing blue butterfly flutters from Gojo to Yuji to Megumi.",
+   "emotion": "whimsical serenity, peaceful rest",
+   "music": "Dreamy lullaby feel with delicate celesta/glockenspiel notes, soft acoustic guitar harmonics, and a warm airy string pad (intensity 3/10).",
+   "ambience": "Warm afternoon meadow breeze gently swaying tall grass and wildflowers.",
+   "dialogue_fit": "none"
+  },
+  {
+   "t0": 115.5,
+   "t1": 120.0,
+   "who": "none (title card, blue butterfly)",
+   "what_happens": "Black sumi-e ink strokes paint the kanji '祝' across white textured paper with splatters, a red '心' seal stamps in the corner with credits, and the blue butterfly flies in to land atop the kanji.",
+   "emotion": "reverent gratitude, peaceful closure",
+   "music": "Serene sustained major string chord with a resonant piano and koto resolving cadence as the kanji and red seal finish, fading softly into silence by 120.0 s (intensity 3/10 decaying to 1/10).",
+   "ambience": "Quiet airy room tone with subtle open natural decay.",
+   "dialogue_fit": "none"
+  }
+ ],
+ "events": [
+  {
+   "t": 90.15,
+   "dur": 0.15,
+   "sound": "Heavy rubber-soled sneaker sprint slap on hard damp stone pavement",
+   "on_screen": "Yuji sprinting right across the burning street",
+   "importance": 2
+  },
+  {
+   "t": 90.45,
+   "dur": 0.15,
+   "sound": "Fast rubber-soled sneaker footstep with gritty debris scuff on stone",
+   "on_screen": "Yuji pushing off mid-stride through flying embers",
+   "importance": 2
+  },
+  {
+   "t": 90.75,
+   "dur": 0.2,
+   "sound": "Sharp cloth whip and trailing scarf snap mixed with forceful jump push-off",
+   "on_screen": "Yuji launching upward off the street into a flying kick",
+   "importance": 2
+  },
+  {
+   "t": 91.2,
+   "dur": 0.25,
+   "sound": "Fast airy leg whoosh cutting through hot air",
+   "on_screen": "Yuji extending his right leg high toward Sukuna",
+   "importance": 2
+  },
+  {
+   "t": 91.45,
+   "dur": 0.2,
+   "sound": "Heavy dull flesh-and-rubber thud with sharp forearm bone impact crack",
+   "on_screen": "Yuji's red boot slamming directly into Sukuna's raised blocking forearm",
+   "importance": 3
+  },
+  {
+   "t": 92.35,
+   "dur": 0.2,
+   "sound": "Heavy two-foot rubber boot landing slap with shallow wet puddle splash and fine grit skid",
+   "on_screen": "Yuji dropping back into fighting crouch as water and dust splash under his red shoes",
+   "importance": 2
+  },
+  {
+   "t": 92.5,
+   "dur": 0.2,
+   "sound": "Crisp heavy uniform cloth snap and fist clench rustle",
+   "on_screen": "Yuji and Sukuna tightening their close-quarters guard stances",
+   "importance": 1
+  },
+  {
+   "t": 93.25,
+   "dur": 0.25,
+   "sound": "Crackling crimson-black cursed energy surge paired with rapid heavy punch whoosh",
+   "on_screen": "Black-and-red lightning streaks wrapping Yuji's cocked right arm as he swings forward",
+   "importance": 3
+  },
+  {
+   "t": 93.45,
+   "dur": 0.35,
+   "sound": "Thunderous bone-crushing punch impact layered with sharp distorted electrical Black Flash crack and low sub-bass shockwave",
+   "on_screen": "Yuji's cursed-energy right fist smashing straight into Sukuna's jaw, snapping his head back",
+   "importance": 3
+  },
+  {
+   "t": 94.2,
+   "dur": 0.45,
+   "sound": "Low percussive ground dust burst and heavy body-launch air whoosh",
+   "on_screen": "Sukuna flying horizontally backward through the air as dark dust and rubble puff beneath him",
+   "importance": 3
+  },
+  {
+   "t": 95.15,
+   "dur": 0.25,
+   "sound": "Heavy meaty palms and booted knees slamming onto hard smooth stone",
+   "on_screen": "Sukuna crashing down on all fours onto the reflective street",
+   "importance": 3
+  },
+  {
+   "t": 95.35,
+   "dur": 0.45,
+   "sound": "Gritty stone-and-ash friction skid scraping across polished pavement",
+   "on_screen": "Sukuna sliding backward on hands and knees, kicking up dust and ash",
+   "importance": 2
+  },
+  {
+   "t": 96.1,
+   "dur": 0.6,
+   "sound": "Fierce close-up fire flare and hot ember crackle",
+   "on_screen": "Bright roaring flames surging behind Yuji's intense close-up face",
+   "importance": 1
+  },
+  {
+   "t": 97.3,
+   "dur": 0.2,
+   "sound": "Heavy booted foot plant scraping hard pavement",
+   "on_screen": "Yuji driving forward in a low charge stance on the left",
+   "importance": 2
+  },
+  {
+   "t": 97.45,
+   "dur": 0.5,
+   "sound": "Low resonant cursed-energy ground hum rising in pitch",
+   "on_screen": "Glowing orange-red energy ring expanding on the floor between Yuji and Sukuna",
+   "importance": 2
+  },
+  {
+   "t": 98.2,
+   "dur": 0.25,
+   "sound": "Twin high-velocity punch whooshes converging with cloth whip",
+   "on_screen": "Yuji and Sukuna lunging forward with straight punches toward each other",
+   "importance": 2
+  },
+  {
+   "t": 98.45,
+   "dur": 0.55,
+   "sound": "Massive explosive Black Flash shockwave with jagged high-voltage lightning crackle and deep sub-bass thunder",
+   "on_screen": "Giant vertical crimson-black lightning arcs erupting between Yuji's and Sukuna's clashing punches",
+   "importance": 3
+  },
+  {
+   "t": 99.0,
+   "dur": 0.3,
+   "sound": "Sudden vacuum-like fire cut-out dropping into cold airy winter silence",
+   "on_screen": "Abrupt scene transition from the blazing inferno to the quiet snow-covered ruined street",
+   "importance": 3
+  },
+  {
+   "t": 99.3,
+   "dur": 0.35,
+   "sound": "Heavy muffled boot stagger and cloth-covered knees sinking into packed snow",
+   "on_screen": "Sukuna stumbling backward and dropping onto his knees in the snow",
+   "importance": 2
+  },
+  {
+   "t": 100.05,
+   "dur": 0.9,
+   "sound": "Dry sandy hissing and airy crystalline ash dispersion swirling away on wind",
+   "on_screen": "Sukuna disintegrating into a swirling cloud of black ash particles drifting across the snowy street",
+   "importance": 3
+  },
+  {
+   "t": 100.3,
+   "dur": 0.25,
+   "sound": "Soft heavy knee crunch into fresh powdery snow with uniform cloth rustle",
+   "on_screen": "Yuji dropping exhausted onto one knee in the snow",
+   "importance": 2
+  },
+  {
+   "t": 100.45,
+   "dur": 0.6,
+   "sound": "Light knit wool scarf fluttering gently in cold winter breeze",
+   "on_screen": "Yuji's red scarf streaming backward in the wind as he bows his head",
+   "importance": 1
+  },
+  {
+   "t": 102.15,
+   "dur": 0.4,
+   "sound": "Paired crisp shoe crunches stepping quickly through soft snow",
+   "on_screen": "Megumi and Nobara walking in and bending down on either side of kneeling Yuji",
+   "importance": 2
+  },
+  {
+   "t": 103.15,
+   "dur": 0.45,
+   "sound": "Firm heavy wool uniform sleeve rustle and hand-grip cloth creak",
+   "on_screen": "Megumi and Nobara grabbing Yuji's forearms and shoulders to lift him up",
+   "importance": 2
+  },
+  {
+   "t": 103.55,
+   "dur": 0.25,
+   "sound": "Soft snow boot shift as weight rises off the snowy ground",
+   "on_screen": "Yuji being pulled up onto his feet between Megumi and Nobara",
+   "importance": 1
+  },
+  {
+   "t": 104.35,
+   "dur": 0.3,
+   "sound": "Gentle uniform cloth pat and shoulder fabric rustle",
+   "on_screen": "Megumi and Nobara resting their hands firmly on Yuji's shoulders",
+   "importance": 1
+  },
+  {
+   "t": 106.25,
+   "dur": 0.45,
+   "sound": "Warm airy bright light-swell shimmer rising cleanly",
+   "on_screen": "Full-frame warm white flash washing over Yuji, Megumi, and Nobara into the spring scene",
+   "importance": 3
+  },
+  {
+   "t": 106.95,
+   "dur": 0.3,
+   "sound": "Brisk uniform sleeve rustle and airy hand wave",
+   "on_screen": "Yuji and Gojo raising peace signs and Gojo waving behind the group in the sunlight",
+   "importance": 1
+  },
+  {
+   "t": 108.15,
+   "dur": 0.25,
+   "sound": "Light uniform fabric rustle as arms lift into final photo pose",
+   "on_screen": "Gojo raising a second peace sign while Nobara winks and leans closer",
+   "importance": 1
+  },
+  {
+   "t": 109.45,
+   "dur": 0.15,
+   "sound": "Crisp mechanical 35mm camera shutter click",
+   "on_screen": "Megumi, Yuji, Nobara, and Gojo holding their smiling peace-sign group photo pose facing the lens right before the cut",
+   "importance": 3
+  },
+  {
+   "t": 110.15,
+   "dur": 0.3,
+   "sound": "Very soft silk sleeve rustle and delicate fingertip brush against skin",
+   "on_screen": "Utahime lifting her hand to tenderly cup Gojo's right cheek under cherry blossoms",
+   "importance": 2
+  },
+  {
+   "t": 111.3,
+   "dur": 0.25,
+   "sound": "Soft warm intimate lip-to-cheek kiss",
+   "on_screen": "Utahime gently kissing Gojo's blushing cheek with eyes closed",
+   "importance": 3
+  },
+  {
+   "t": 112.05,
+   "dur": 0.3,
+   "sound": "Delicate fabric and long hair whisper as weight shifts back",
+   "on_screen": "Utahime pulling back slightly from Gojo's cheek while smiling warmly",
+   "importance": 1
+  },
+  {
+   "t": 113.65,
+   "dur": 0.75,
+   "sound": "Feather-light rapid butterfly wing flutter with faint airy sparkle",
+   "on_screen": "Glowing blue butterfly lifting off chibi Gojo's cheek and fluttering onto chibi Yuji's hair",
+   "importance": 2
+  },
+  {
+   "t": 114.7,
+   "dur": 0.75,
+   "sound": "Delicate papery butterfly wing flutters drifting softly across the meadow",
+   "on_screen": "Blue butterfly flying from chibi Yuji's head over to chibi Megumi's shoulder",
+   "importance": 2
+  },
+  {
+   "t": 115.75,
+   "dur": 0.55,
+   "sound": "Dry horsehair calligraphy brush sweeping circular arc across textured washi paper",
+   "on_screen": "Faint circular dry-brush ink wash sweeping across the white paper background",
+   "importance": 2
+  },
+  {
+   "t": 116.25,
+   "dur": 0.45,
+   "sound": "Bold wet sumi-e ink brush strokes dragging heavily over rough paper with tiny wet splatter flicks",
+   "on_screen": "Thick black rectangular strokes and scattered ink droplets painted onto the paper",
+   "importance": 3
+  },
+  {
+   "t": 117.05,
+   "dur": 0.5,
+   "sound": "Fluid sweeping wet ink brush glide with crisp tapered flick and fine ink mist",
+   "on_screen": "Curving lower strokes and top accent stroke of the kanji '祝' brushing smoothly across the paper",
+   "importance": 3
+  },
+  {
+   "t": 117.85,
+   "dur": 0.35,
+   "sound": "Decisive final thick ink brush pull across textured paper",
+   "on_screen": "Final left-side vertical and sweeping strokes completing the kanji '祝'",
+   "importance": 3
+  },
+  {
+   "t": 118.2,
+   "dur": 0.2,
+   "sound": "Crisp weighted stone-on-paper stamp thump",
+   "on_screen": "Red square hanko seal '心' appearing stamped in the bottom-right corner",
+   "importance": 3
+  },
+  {
+   "t": 118.4,
+   "dur": 0.85,
+   "sound": "Tiny delicate butterfly wing flutters approaching across quiet air",
+   "on_screen": "Glowing blue butterfly flying in from the top-left corner toward the completed kanji '祝'",
+   "importance": 2
+  },
+  {
+   "t": 119.35,
+   "dur": 0.2,
+   "sound": "Microscopic papery wing fold settling softly onto ink paper",
+   "on_screen": "Blue butterfly landing gently atop the upper stroke of the kanji '祝'",
+   "importance": 2
+  }
+ ]
+}

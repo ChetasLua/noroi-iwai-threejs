@@ -1,0 +1,149 @@
+{
+  "sections": [
+    {
+      "t0": 0.0,
+      "t1": 6.0,
+      "instruments": "muted low plucked strings/bass, dark ambient reverb drone, handclaps entering at 5.4s",
+      "mood": "mysterious, sparse, tense",
+      "energy": 2,
+      "quality": 6,
+      "note": "Jarring handclap pickup at 5.4s-6.0s abruptly breaks the dark atmospheric opening."
+    },
+    {
+      "t0": 6.0,
+      "t1": 30.0,
+      "instruments": "strummed acoustic guitar, handclaps, shaker, light pop kick/drums, bass, bright piano/marimba chords",
+      "mood": "upbeat, cheerful, carefree, corporate-pop",
+      "energy": 5,
+      "quality": 4,
+      "note": "Severe tonal mismatch for an anime film score; sounds like a repetitive royalty-free stock jingle looping from 6.0s to 30.0s with static dynamics and no melodic arc."
+    },
+    {
+      "t0": 30.0,
+      "t1": 35.0,
+      "instruments": "sparse dark low plucked strings, rain/vinyl-crackle ambience, subtle low riser",
+      "mood": "abruptly subdued, suspenseful, transitional",
+      "energy": 2,
+      "quality": 5,
+      "note": "Abrupt cut out of the acoustic pop at 30.0s back to the 0.0s plucks (30.0s-31.8s) over slightly hissy rain/crackle noise; feels spliced rather than organically composed."
+    },
+    {
+      "t0": 35.0,
+      "t1": 48.0,
+      "instruments": "heavy distorted electric guitars, punchy rock drums, electric bass, rhythmic synth/string accents",
+      "mood": "driving, urgent, determined, action-rock",
+      "energy": 8,
+      "quality": 8,
+      "note": "Aggressive distorted guitar chug and drum fill slam in at 35.0s, locking into the tight 160 BPM driving anime-rock groove right on 36.0s."
+    },
+    {
+      "t0": 48.0,
+      "t1": 60.0,
+      "instruments": "soaring lead strings and bright synth/lead guitar over distorted rhythm guitars, driving rock drums, bass",
+      "mood": "heroic, triumphant, exhilarating",
+      "energy": 9,
+      "quality": 9,
+      "note": "Strong musical moment: the soaring main heroic anime melody enters cleanly at 48.0s with great melodic lift and tight rock-orchestral balance."
+    },
+    {
+      "t0": 60.0,
+      "t1": 66.0,
+      "instruments": "solo acoustic piano, soft rain ambience",
+      "mood": "intimate, bittersweet, melancholic, reflective",
+      "energy": 2,
+      "quality": 8,
+      "note": "Dramatic hard drop at 60.0s from full rock band straight into delicate solo piano arpeggios and rain; slightly abrupt reverb cutoff at 60.0s, but emotionally effective."
+    },
+    {
+      "t0": 66.0,
+      "t1": 72.0,
+      "instruments": "solo piano, swelling lush orchestral strings, rain ambience, cinematic riser/impact",
+      "mood": "emotional, hopeful, building tension",
+      "energy": 5,
+      "quality": 9,
+      "note": "Strong musical moment: warm orchestral strings enter smoothly at 66.0s beneath the piano, building a sweeping crescendo into a cinematic riser at 71.2s-72.0s."
+    },
+    {
+      "t0": 72.0,
+      "t1": 78.0,
+      "instruments": "epic wordless choir vocals, booming cinematic percussion/taiko, low brass, dark string ostinato",
+      "mood": "epic, dramatic, rallying, ominous-heroic",
+      "energy": 7,
+      "quality": 7,
+      "note": "Vocals present despite instrumental brief: prominent chanting choir ('oh-oh-oh') enters at 72.0s with slightly synthetic/processed choral timbre."
+    },
+    {
+      "t0": 78.0,
+      "t1": 90.0,
+      "instruments": "distorted electric guitars, pounding rock and cinematic drums, staccato strings, brass hits, chanting choir vocals, bass",
+      "mood": "intense, aggressive, high-stakes battle",
+      "energy": 9,
+      "quality": 8,
+      "note": "Full hybrid rock-orchestral-choir battle section hits at 78.0s; rhythmic choir vocals continue underneath, with mild upper-mid compression and cymbal density."
+    },
+    {
+      "t0": 90.0,
+      "t1": 102.0,
+      "instruments": "full soaring epic choir vocals, high legato strings, heroic brass, distorted electric guitars, crashing rock drums, bass",
+      "mood": "grandiose, cathartic, triumphant climax",
+      "energy": 10,
+      "quality": 8,
+      "note": "Strong climax at 90.0s as the 48.0s heroic melody returns doubled by soaring choir vocals and full orchestra; noticeable brickwall compression and slight choral harshness around 96.0s-101.6s before a sharp hit at 102.0s."
+    },
+    {
+      "t0": 102.0,
+      "t1": 120.0,
+      "instruments": "solo acoustic piano with warm hall reverb",
+      "mood": "tender, wistful, peaceful resolution",
+      "energy": 2,
+      "quality": 9,
+      "note": "Poignant drop at 102.0s cleanly reprising the 60.0s piano theme without rain; settles onto a resonant final chord at 114.6s and decays naturally to silence at 120.0s."
+    }
+  ],
+  "melody_recurs": "Three motifs recur across the cue: (1) the primary soaring heroic anime melody is introduced by high strings/synth lead over rock band at 48.0s-60.0s and returns at peak symphonic-rock scale doubled by full choir vocals at 90.0s-102.0s; (2) the tender arpeggiated piano motif introduced over rain and strings at 60.0s-72.0s returns verbatim on clean solo piano as the outro at 102.0s-120.0s; and (3) the sparse dark plucked bass motif from 0.0s-5.4s briefly returns at 30.0s-31.8s as a bridge, while the rhythmic 'oh-oh-oh' choir chant from 72.0s-78.0s persists through 78.0s-90.0s.",
+  "best_moments": [
+    {
+      "t0": 48.0,
+      "t1": 60.0,
+      "why": "First full statement of the soaring heroic anime theme—memorable melody, tight 160 BPM rock-orchestral drive, and clean mix."
+    },
+    {
+      "t0": 66.0,
+      "t1": 72.0,
+      "why": "Lush orchestral strings blooming under the delicate rain-soaked piano creates the most genuinely cinematic emotional swell in the score."
+    },
+    {
+      "t0": 90.0,
+      "t1": 102.0,
+      "why": "Cathartic grand reprise of the main heroic theme at full orchestral-choral-rock intensity, delivering a true anime climax."
+    },
+    {
+      "t0": 102.0,
+      "t1": 120.0,
+      "why": "Clean, bittersweet solo piano callback to the 60.0s theme that resolves gracefully on the 114.6s final chord."
+    }
+  ],
+  "weak_moments": [
+    {
+      "t0": 6.0,
+      "t1": 30.0,
+      "why": "24 seconds of repetitive, cheerful corporate/stock acoustic guitar and handclaps that completely clash with the dramatic anime score and stall narrative momentum."
+    },
+    {
+      "t0": 30.0,
+      "t1": 35.0,
+      "why": "Spliced-sounding transition cutting abruptly from stock pop to brief dark plucks and noisy rain crackle before suddenly slamming into heavy rock guitars at 35.0s."
+    },
+    {
+      "t0": 72.0,
+      "t1": 78.0,
+      "why": "Introduces prominent chanting choir vocals in a cue briefed as instrumental, with a slightly synthetic vocal texture."
+    },
+    {
+      "t0": 96.0,
+      "t1": 101.6,
+      "why": "Heavy limiting and mix congestion at peak loudness cause mild pumping and upper-mid harshness between cymbals, guitars, and synthetic choir."
+    }
+  ],
+  "overall": 7
+}

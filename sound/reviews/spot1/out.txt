@@ -1,0 +1,406 @@
+{
+  "scenes": [
+    {
+      "t0": 0.0,
+      "t1": 3.0,
+      "who": "Mahoraga",
+      "what_happens": "Camera pulls back from Mahoraga's spinning glowing eight-spoked dharma wheel to reveal its winged head, fanged grin, and muscular torso in a dark void.",
+      "emotion": "ominous, mythic dread",
+      "music": "Deep sub-bass drone and bowed contrabass swells with sparse metallic bell overtones building on the 160 BPM pulse, intensity 6 rising to 8",
+      "ambience": "Hollow cosmic void wind with faint low-frequency energy hum",
+      "dialogue_fit": "none"
+    },
+    {
+      "t0": 3.0,
+      "t1": 4.5,
+      "who": "Sukuna",
+      "what_happens": "Extreme close-up of Sukuna's four glaring crimson eyes pulls back slightly as his face widens into a sinister grin amid rushing red energy streaks.",
+      "emotion": "menacing, predatory",
+      "music": "Sharp distorted taiko/percussion hit on the downbeat with aggressive low brass and screeching strings accelerating toward the title cut, intensity 9",
+      "ambience": "Crackling high-pressure cursed-energy wind",
+      "dialogue_fit": "none"
+    },
+    {
+      "t0": 4.5,
+      "t1": 6.0,
+      "who": "Title card",
+      "what_happens": "Bold white brush-calligraphy kanji '呪' splatters across a deep crimson background above the subtitle 'NOROI / IWAI'.",
+      "emotion": "stark, impactful, transitional",
+      "music": "Hard orchestral stop on a dry taiko strike and resonant shamisen pluck, decaying into brief airy silence before the bright shift, intensity 8 dropping to 2",
+      "ambience": "Dry papery room stillness with faint resonant tail",
+      "dialogue_fit": "none"
+    },
+    {
+      "t0": 6.0,
+      "t1": 9.0,
+      "who": "Chibi Gojo",
+      "what_happens": "Overhead view of chibi Gojo lying spread-eagle on sunlit wildflower grass as a blue butterfly flutters across his face and hair, ending with him smiling.",
+      "emotion": "whimsical, peaceful, playful",
+      "music": "Light bouncy acoustic guitar, pizzicato strings, and glockenspiel melody entering softly on the 160 BPM grid, intensity 3",
+      "ambience": "Warm daytime meadow breeze rustling soft grass and faint distant songbirds",
+      "dialogue_fit": "none"
+    },
+    {
+      "t0": 9.0,
+      "t1": 12.0,
+      "who": "Megumi, Yuji, Nobara",
+      "what_happens": "The trio walks briskly toward camera along a cherry-blossom-lined school road; Nobara raises a hand chatting while Yuji walks with hands behind his head and laughs widely.",
+      "emotion": "cheerful, carefree camaraderie",
+      "music": "Upbeat J-rock anime opening groove kicks in with crisp drums, bright electric guitar strums, and driving bass at 160 BPM, intensity 6",
+      "ambience": "Sunny suburban Japanese school street with light breeze through cherry trees and distant neighborhood air",
+      "dialogue_fit": "On-screen overlapping banter: Yuji 10.50-12.28s (wide open mouth, ~6-8 syllables, enthusiastic laugh or upbeat exclamation about hanging out) and Nobara 10.78-11.98s (~4-6 syllables, lighthearted teasing or chime-in)"
+    },
+    {
+      "t0": 12.0,
+      "t1": 13.5,
+      "who": "Yuji, Sukuna (cheek mouth)",
+      "what_happens": "Close-up on deadpan Yuji as Sukuna's fanged mouth manifests open on his left cheek; Yuji swings his hand up and slaps his own cheek to shut it.",
+      "emotion": "comedic annoyance, sudden disruption",
+      "music": "Groove briefly ducks with a cheeky bass slide and crisp snare punctuation synced to the cheek slap, intensity 5",
+      "ambience": "Quiet sunny street air pulled tight for close-up intimacy",
+      "dialogue_fit": "On-screen: Yuji's prior line trails off by 12.28s; Sukuna's visible cheek mouth opens ~12.10-13.20s (~3-4 syllables, snarky interruption); Yuji 12.40-13.05s (~2-4 syllables, annoyed tell-off) and 13.37-13.47s (1-syllable wince/grunt on the slap)"
+    },
+    {
+      "t0": 13.5,
+      "t1": 15.0,
+      "who": "Megumi, Yuji, Nobara",
+      "what_happens": "Cut back to three-shot: Nobara glares and raises her fist scolding Yuji, Yuji sheepishly holds his reddened cheek, and Megumi closes his eyes in exasperation.",
+      "emotion": "playful exasperation, comedic scolding",
+      "music": "Upbeat J-rock band snaps back in with bright guitar chords and upbeat snare fills leading into Gojo's cut, intensity 6",
+      "ambience": "Sunny suburban school street breeze and light neighborhood air",
+      "dialogue_fit": "On-screen: Nobara 13.48-14.53s (~5-7 syllables, sharp indignant scolding at Yuji) overlapping into Yuji 14.17-14.57s (~2-3 syllables, sheepish apology or stammered excuse)"
+    },
+    {
+      "t0": 15.0,
+      "t1": 16.9,
+      "who": "Gojo",
+      "what_happens": "Outdoors against blue sky, Gojo raises his hands and lifts his black blindfold with two fingers to unveil one glowing cyan Six Eye with a confident smirk.",
+      "emotion": "cool, confident, charismatic",
+      "music": "Groove tightens into slick bassline, shimmering synth pads, and rising crystalline arpeggio building anticipation, intensity 7",
+      "ambience": "Open daytime outdoor breeze fading quickly into hushed magical tension",
+      "dialogue_fit": "On-screen: Gojo 16.43-16.83s (~2-3 syllables, cool playful boast or quiet domain cue right before reality shatters)"
+    },
+    {
+      "t0": 16.9,
+      "t1": 18.0,
+      "who": "Gojo",
+      "what_happens": "Reality shatters into jagged icy-blue glass shards exploding around Gojo as a dark starry cosmic vortex swirls behind his exposed glowing Six Eye.",
+      "emotion": "awe-inspiring, transcendent power",
+      "music": "Full-spectrum orchestral-rock swell with soaring synth choir, heavy sub-drop, and sparkling high bells, intensity 9",
+      "ambience": "Vast resonant zero-gravity cosmic void hum",
+      "dialogue_fit": "none"
+    },
+    {
+      "t0": 18.0,
+      "t1": 21.0,
+      "who": "Nanami",
+      "what_happens": "On a rainy neon-lit city street, Nanami raises his wrist to inspect his wristwatch hitting 6:00 on the red second hand, then looks forward with a stern expression.",
+      "emotion": "composed, weary resolve, cool authority",
+      "music": "Noir jazz-inflected break: tight walking bass, brushed ride cymbal, moody Rhodes/piano chords, and muted brass over the 160 BPM pulse, intensity 6",
+      "ambience": "Steady city night rain on wet pavement, muffled neon street hum, and distant umbrella pedestrians",
+      "dialogue_fit": "On-screen: Nanami 20.07-20.52s (~2-4 crisp syllables, deadpan remark that work hours are over / overtime begins)"
+    },
+    {
+      "t0": 21.0,
+      "t1": 24.0,
+      "who": "Megumi, Yuji, Gojo, Nobara, Nanami",
+      "what_happens": "From behind at a pedestrian bridge railing overlooking Tokyo at golden sunset, the five stand together as Yuji flashes a peace sign, Gojo gestures playfully, and a commuter train passes on the left.",
+      "emotion": "warm, nostalgic, bittersweet camaraderie",
+      "music": "Expansive emotional anthem chorus with soaring electric guitar melody, warm lush strings, and steady driving drums, intensity 8",
+      "ambience": "Warm evening urban breeze rustling cherry blossoms with distant city skyline wash",
+      "dialogue_fit": "none"
+    },
+    {
+      "t0": 24.0,
+      "t1": 27.0,
+      "who": "Shibuya crowd",
+      "what_happens": "High aerial view pushes slowly over rain-slicked Shibuya Scramble Crossing at night as umbrella crowds cross beneath glowing billboards including a huge blue eye screen, darkening at the end.",
+      "emotion": "foreboding, cinematic, atmospheric tension",
+      "music": "Drums drop to deep pulsing synth bass and haunting minor piano/string motif echoing the blue eye, swelling and tapering into suspense, intensity 7 fading to 5",
+      "ambience": "Dense nighttime rainfall across wet asphalt and umbrellas with distant Tokyo traffic and neon hum",
+      "dialogue_fit": "none"
+    }
+  ],
+  "events": [
+    {
+      "t": 0.0,
+      "dur": 1.4,
+      "sound": "Heavy resonant stone-and-metal wheel rotation layered with a shimmering low cursed-energy hum",
+      "on_screen": "Mahoraga's glowing eight-spoked dharma wheel spinning in tight close-up with white light trails",
+      "importance": 3
+    },
+    {
+      "t": 1.35,
+      "dur": 0.45,
+      "sound": "Deep metallic-stone locking chime with a heavy hollow click",
+      "on_screen": "Dharma wheel settles upright inside the curved halo above Mahoraga's winged head",
+      "importance": 3
+    },
+    {
+      "t": 1.5,
+      "dur": 1.5,
+      "sound": "Low ominous airy pullback whoosh and dense sub-frequency energy rumble",
+      "on_screen": "Camera pulls back revealing Mahoraga's four-winged head, fanged grin, and grey torso in the dark void",
+      "importance": 2
+    },
+    {
+      "t": 3.0,
+      "dur": 0.4,
+      "sound": "Sharp visceral low-end impact sting with crackling crimson energy flare",
+      "on_screen": "Hard cut to extreme close-up of Sukuna's glaring four crimson eyes",
+      "importance": 3
+    },
+    {
+      "t": 3.05,
+      "dur": 1.45,
+      "sound": "Rushing hot fiery wind and crisp ember hiss",
+      "on_screen": "Fast diagonal crimson energy streaks and glowing red particles whipping past Sukuna's face",
+      "importance": 2
+    },
+    {
+      "t": 4.0,
+      "dur": 0.5,
+      "sound": "Fast tight airy whoosh with a dark rising pressure swell",
+      "on_screen": "Camera pulls back slightly as Sukuna's mouth widens into a menacing toothy grin with radial speed lines",
+      "importance": 2
+    },
+    {
+      "t": 4.5,
+      "dur": 0.45,
+      "sound": "Crisp wet horsehair calligraphy brush scraping briskly across rough thick paper",
+      "on_screen": "First white ink brush strokes of the kanji '呪' appearing on the crimson title card",
+      "importance": 3
+    },
+    {
+      "t": 5.0,
+      "dur": 0.55,
+      "sound": "Broad sweeping wet ink brush stroke on coarse paper ending in sharp liquid splatter droplets",
+      "on_screen": "Final heavy calligraphic strokes of '呪' and bursts of white ink splatter around the character",
+      "importance": 3
+    },
+    {
+      "t": 6.0,
+      "dur": 3.0,
+      "sound": "Soft dry rustle of slender green grass blades and wildflowers swaying lightly",
+      "on_screen": "Sunlit grass and tiny blossoms moving gently around chibi Gojo lying on his back",
+      "importance": 1
+    },
+    {
+      "t": 6.2,
+      "dur": 2.6,
+      "sound": "Delicate papery insect wing-flutters panning gently left to right",
+      "on_screen": "Bright blue butterfly fluttering from the upper-left grass, hovering near chibi Gojo's face, and flitting across his hair to the right",
+      "importance": 2
+    },
+    {
+      "t": 9.15,
+      "dur": 0.2,
+      "sound": "Light staggered footsteps of rubber-soled sneakers and hard leather school shoes on paved stone walkway",
+      "on_screen": "Megumi, Yuji, and Nobara stepping forward together along the school road",
+      "importance": 2
+    },
+    {
+      "t": 9.6,
+      "dur": 0.2,
+      "sound": "Staggered casual footsteps of sneakers and loafers on dry pavement with light wool uniform rustle",
+      "on_screen": "The trio continuing their stride down the hydrangea-lined path",
+      "importance": 2
+    },
+    {
+      "t": 10.05,
+      "dur": 0.35,
+      "sound": "Crisp light fabric swish of a fitted uniform sleeve lifting",
+      "on_screen": "Nobara raises her left hand into a playful gesture while walking",
+      "importance": 1
+    },
+    {
+      "t": 10.15,
+      "dur": 0.2,
+      "sound": "Staggered sneaker and hard-sole school shoe footsteps on stone path",
+      "on_screen": "Megumi, Yuji, and Nobara walking closer to camera",
+      "importance": 2
+    },
+    {
+      "t": 10.7,
+      "dur": 0.2,
+      "sound": "Brisk trio footsteps on paved walkway accompanied by subtle uniform skirt and jacket cloth movement",
+      "on_screen": "All three advancing forward as Yuji and Nobara start talking",
+      "importance": 2
+    },
+    {
+      "t": 11.25,
+      "dur": 0.2,
+      "sound": "Light energetic footsteps on pavement with soft fabric rustle",
+      "on_screen": "Yuji tilting his head up laughing with hands behind his head while walking beside Megumi and Nobara",
+      "importance": 2
+    },
+    {
+      "t": 11.75,
+      "dur": 0.2,
+      "sound": "Staggered sneaker and school-shoe footsteps on dry stone",
+      "on_screen": "The trio continuing forward toward the end of the tracking shot",
+      "importance": 1
+    },
+    {
+      "t": 12.1,
+      "dur": 0.35,
+      "sound": "Eerie wet fleshy split and subtle jaw-pop",
+      "on_screen": "Sukuna's fanged mouth manifests wide open on Yuji's left cheek in close-up",
+      "importance": 3
+    },
+    {
+      "t": 13.05,
+      "dur": 0.2,
+      "sound": "Quick airy hand and uniform-sleeve whoosh",
+      "on_screen": "Yuji swings his left hand rapidly upward toward his face",
+      "importance": 2
+    },
+    {
+      "t": 13.25,
+      "dur": 0.2,
+      "sound": "Sharp dry fleshy palm-on-cheek smack",
+      "on_screen": "Yuji's hand slaps firmly onto his left cheek over Sukuna's mouth, leaving a red mark",
+      "importance": 3
+    },
+    {
+      "t": 13.6,
+      "dur": 0.35,
+      "sound": "Brisk stiff uniform sleeve rustle",
+      "on_screen": "Nobara glares at Yuji and raises her clenched left fist up by her collar",
+      "importance": 2
+    },
+    {
+      "t": 13.95,
+      "dur": 0.55,
+      "sound": "Soft dry skin-on-skin pat and light collar cloth brush",
+      "on_screen": "Yuji sheepishly holds and touches his reddened left cheek while looking at Nobara",
+      "importance": 1
+    },
+    {
+      "t": 15.15,
+      "dur": 0.4,
+      "sound": "Smooth medium-weight dark uniform jacket cloth rustle",
+      "on_screen": "Gojo lifts his arms across his chest against the daytime sky",
+      "importance": 2
+    },
+    {
+      "t": 16.05,
+      "dur": 0.35,
+      "sound": "Taut soft black fabric stretch and gentle elastic tug",
+      "on_screen": "Gojo hooks two fingers under the edge of his blindfold and pulls it up over his left eye",
+      "importance": 2
+    },
+    {
+      "t": 16.25,
+      "dur": 0.55,
+      "sound": "Bright crystalline glass-bell shimmer and high luminous energy hum",
+      "on_screen": "Gojo's radiant cyan Six Eye is unveiled in tight close-up",
+      "importance": 3
+    },
+    {
+      "t": 16.9,
+      "dur": 0.7,
+      "sound": "Explosive heavy shatter of thick tempered glass bursting into cascading icy shards",
+      "on_screen": "Jagged blue glass fragments erupt outward across the frame around Gojo",
+      "importance": 3
+    },
+    {
+      "t": 16.95,
+      "dur": 1.05,
+      "sound": "Massive swirling cosmic sub-bass vortex whoosh and hollow dimensional resonance",
+      "on_screen": "Dark starry circular void vortex opens behind Gojo",
+      "importance": 3
+    },
+    {
+      "t": 17.5,
+      "dur": 0.5,
+      "sound": "Delicate crystalline tinkling of suspended glass slivers spinning in midair",
+      "on_screen": "Blue glass shards drifting and rotating around Gojo in the dark void",
+      "importance": 2
+    },
+    {
+      "t": 18.0,
+      "dur": 3.0,
+      "sound": "Steady medium-weight rainfall pattering on wet city asphalt and fabric umbrellas",
+      "on_screen": "Rainy neon-lit Japanese street with pedestrians walking under umbrellas behind Nanami",
+      "importance": 2
+    },
+    {
+      "t": 18.2,
+      "dur": 0.45,
+      "sound": "Crisp structured wool suit-sleeve rustle and cotton cuff brush",
+      "on_screen": "Nanami raises his left forearm to check his wristwatch",
+      "importance": 2
+    },
+    {
+      "t": 19.0,
+      "dur": 0.85,
+      "sound": "Clean close-mic metallic wristwatch ticks with crisp mechanical precision",
+      "on_screen": "Extreme macro close-up of Nanami's silver analog watch face with sweeping red second hand",
+      "importance": 3
+    },
+    {
+      "t": 19.5,
+      "dur": 0.15,
+      "sound": "Distinct sharp metallic clockwork click accentuated on the hour mark",
+      "on_screen": "Red second hand locks vertically onto 12 aligning with the hands at 6:00",
+      "importance": 3
+    },
+    {
+      "t": 19.95,
+      "dur": 0.35,
+      "sound": "Subtle heavy wool suit jacket shift",
+      "on_screen": "Cut back to Nanami's face as he lowers his arm and gazes straight ahead",
+      "importance": 1
+    },
+    {
+      "t": 21.0,
+      "dur": 3.0,
+      "sound": "Gentle warm evening wind rustling leafy cherry blossom branches",
+      "on_screen": "Blooming pink sakura tree swaying along the right edge of the sunset overpass",
+      "importance": 1
+    },
+    {
+      "t": 21.15,
+      "dur": 0.45,
+      "sound": "Soft casual uniform-fabric pat and sleeve rustle",
+      "on_screen": "Gojo rests his hand on Yuji's shoulder while Megumi leans beside Yuji at the bridge railing",
+      "importance": 1
+    },
+    {
+      "t": 21.75,
+      "dur": 0.45,
+      "sound": "Light quick jacket-sleeve swish",
+      "on_screen": "Yuji raises his left arm high making a peace sign and Gojo gestures playfully beside him",
+      "importance": 1
+    },
+    {
+      "t": 22.1,
+      "dur": 1.9,
+      "sound": "Distant heavy steel wheels rolling rhythmically over elevated rail joints with soft electric motor hum",
+      "on_screen": "Commuter train entering from the left and gliding across the elevated viaduct beyond the bridge railing",
+      "importance": 2
+    },
+    {
+      "t": 24.0,
+      "dur": 3.0,
+      "sound": "Dense steady nighttime rainfall splashing across broad wet asphalt and dozens of taut nylon umbrellas",
+      "on_screen": "High aerial shot of rain-soaked Shibuya Scramble Crossing filled with pedestrians holding umbrellas",
+      "importance": 3
+    },
+    {
+      "t": 24.1,
+      "dur": 2.9,
+      "sound": "Soft diffuse swish of hundreds of wet shoe soles crossing rain-slicked crosswalks",
+      "on_screen": "Pedestrian crowds streaming in multiple directions across the illuminated Shibuya intersection",
+      "importance": 2
+    },
+    {
+      "t": 24.5,
+      "dur": 2.5,
+      "sound": "Low electric neon-billboard hum with a subtle ominous resonant pulse",
+      "on_screen": "Giant central 'シネマ' building screen glowing intensely with a luminous blue eclipse-eye ring over the darkening street",
+      "importance": 2
+    }
+  ]
+}

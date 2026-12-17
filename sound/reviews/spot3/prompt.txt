@@ -1,0 +1,16 @@
+You are the sound spotter for a 120-second anime fan film (Jujutsu Kaisen world, pure 3D animation, cut on a 160 BPM grid, 3 s = 2 bars). In the current folder is clip.mp4, a SILENT part of the film. The number burned in the top-left corner is the FILM time in seconds; always use that number. Open clip.mp4 with your file viewing tool and watch it carefully, several times. Do not run commands and do not write files.
+
+Frame-exact mouth data from the animation file, big enough and facing camera to be lip-read (these are the only moments an on-screen mouth is open):
+yuji: 66.90-67.38 s (max open 0.41)
+yuji: 67.52-68.72 s (max open 0.48)
+yuji: 69.25-71.73 s (max open 1.00)
+yuji: 87.00-88.47 s (max open 0.42)
+yuji: 89.07-89.18 s (max open 0.14)
+yuji: 89.78-89.98 s (max open 0.30)
+nanami: 58.20-58.62 s (max open 0.29)
+sukuna: 78.00-78.35 s (max open 0.41)
+
+Return ONLY a JSON object:
+{"scenes":[{"t0":..,"t1":..,"who":"..","what_happens":"one line","emotion":"..","music":"what the score should do here, with instruments and intensity 0-10","ambience":"continuous background sound","dialogue_fit":"who could plausibly speak here, how many syllables fit the mouth movement, on or off screen, and the intent of the line; or 'none'"}],
+ "events":[{"t":film_time_to_0.05s,"dur":..,"sound":"precise description of one sound effect incl. material and weight","on_screen":"what you see making it","importance":1-3}]}
+Rules: list EVERY visible event that would make a sound (steps, cloth, hits, blocks, whooshes, magic, shatters, landings, paper ink strokes, watch, waves, camera shutter, wings...). Film times must come from the burned-in clock. Never invent events you do not see. If you cannot open the video, say CANNOT SEE.

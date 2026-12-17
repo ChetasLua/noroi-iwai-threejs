@@ -1,0 +1,14 @@
+You are the Japanese voice director of a TV-anime short film, doing take selection. In the current folder: reference voices ref_megumi.wav, ref_nobara.wav (the cast voice of each character), and three takes of every line below. Open EVERY wav with your file viewing tool and LISTEN. Do not run commands, do not write files.
+
+Lines:
+- n01 (nobara) intended 「うわ、キモッ！」 (Ugh, gross!). Direction: fast, disgusted recoil, 0.8 seconds in total. Room: street. Window on screen: 0.90 s. Takes: n01_1.wav 0.87s, n01_2.wav 1.05s, n01_3.wav 0.95s
+- n02 (nobara) intended 「そこッ！」 (There!). Direction: one sharp short attack shout, 0.4 seconds. Room: rain. Window on screen: 0.55 s. Takes: n02_1.wav 1.26s, n02_2.wav 1.20s, n02_3.wav 0.88s
+- m01 (megumi) intended 「玉犬。」 (Divine Dogs.). Direction: low, focused, cold command to summon a beast, 0.8 seconds in total. Room: rain. Window on screen: 0.90 s. Takes: m01_1.wav 0.63s, m01_2.wav 0.75s, m01_3.wav 0.69s
+- n03 (nobara) intended 「今ッ！」 (Now!). Direction: one sharp urgent shout, 0.4 seconds. Room: rain. Window on screen: 0.47 s. Takes: n03_1.wav 0.48s, n03_2.wav 0.78s, n03_3.wav 0.62s
+- m02 (megumi) intended 「虎杖。」 (Itadori.). Direction: quiet, relieved, 0.6 seconds. Room: snow. Window on screen: 0.75 s. Takes: m02_1.wav 0.77s, m02_2.wav 0.73s, m02_3.wav 0.76s
+- n04 (nobara) intended 「何泣いてんのよ、バカ。」 (What are you crying for, dummy?). Direction: soft, close to tears herself, smiling, 1.4 seconds in total. Room: snow. Window on screen: 1.50 s. Takes: n04_1.wav 1.32s, n04_2.wav 1.77s, n04_3.wav 1.96s
+- m03 (megumi) intended 「立てるか。」 (Can you stand?). Direction: quiet and kind, 0.7 seconds. Room: snow. Window on screen: 0.75 s. Takes: m03_1.wav 0.82s, m03_2.wav 0.75s, m03_3.wav 0.62s
+
+For every take judge: the exact Japanese you hear (wrong, missing or extra words?), whether it is the SAME voice as that character's ref file (pitch, timbre, age), acting truth for the direction, and cleanliness (noise, music, artefacts, cut-off).
+A take longer than its window is fine if the extra is a natural breath or tail; say if it must be sped up.
+Return ONLY JSON: {"lines":[{"id":"..","takes":[{"n":1,"heard":"..","words_ok":true,"same_voice":0-10,"acting":0-10,"clean":0-10,"note":".."}],"pick":n,"why":".."}]}. If you cannot hear a file, say CANNOT HEAR for it.

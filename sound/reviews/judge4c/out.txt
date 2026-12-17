@@ -1,0 +1,81 @@
+{
+  "score_music": 6,
+  "score_effects": 6,
+  "score_dialogue": 7,
+  "score_voice_consistency": 9,
+  "score_mix": 7,
+  "good": [
+    "All six cast voices (Yuji, Sukuna, Megumi, Nobara, Gojo, Utahime) closely match their ref_*.wav timbres and registers across the full 90.0-120.0 segment.",
+    "The abrupt silence/cold-wind drop at 99.0 into the snowy ruin creates strong dramatic contrast, and the tender piano/strings entry at 100.5 supports Yuji's tearful '終わった……' well.",
+    "The delicate music-box/celesta cue from 109.5-120.0 delivers a genuinely gentle ending, and the sumi-e calligraphy brush strokes (115.5-117.8), red '心' seal stamp thud (~118.0), and group-photo camera shutter click (~109.1) are crisp and well-synced.",
+    "Dialogue remains intelligible throughout the battle sequence (96.0-99.0), with well-matched performances on Sukuna's '来い、小僧！', Nobara's '何泣いてんのよ、バカ。', Megumi's lines, and Utahime's 'おかえり。'."
+  ],
+  "fixes": [
+    {
+      "t": 109.5,
+      "what": "Jarring 3-second musical whiplash: the upbeat acoustic-pop spring cue enters abruptly at 106.5 and hard-cuts after only 3.0s at 109.5 into a slow music-box/celesta cue with a noticeable key, tempo, and energy clash.",
+      "fix": "Replace 106.5-109.5 with a warmer, brighter variation in the same key/palette as the 100.5 piano and 109.5 celesta, or crossfade 106.2-106.8 (0.6s) and fade the spring track down by -6 dB over 108.7-109.5 with a soft chime decay bridging into the 109.5 music box.",
+      "severity": 3
+    },
+    {
+      "t": 91.5,
+      "what": "Prominent sung rock vocals in the battle music (91.5-95.9) clutter the 1-4 kHz midrange and mask the flying kick block, jaw punch, and Sukuna's crash/skid SFX.",
+      "fix": "Swap 90.0-99.0 to an instrumental stem of the battle track, or dip 1-4 kHz by -4.5 dB and lower overall battle music by -3 dB from 91.5-96.0 so impact foley cuts through cleanly.",
+      "severity": 3
+    },
+    {
+      "t": 94.7,
+      "what": "Sukuna crashes and skids on all fours across the burning street kicking up sparks and debris (94.7-95.7), but there is almost no audible body-slam thud or gritty concrete/stone scraping skid foley.",
+      "fix": "Add a heavy body-impact thud at 94.70 (-7 dBFS peak) followed by a gritty asphalt/stone slide and debris-scatter foley from 94.80-95.70 (-10 dBFS, +3 dB boost around 2-5 kHz).",
+      "severity": 3
+    },
+    {
+      "t": 105.3,
+      "what": "Yuji's 'うん……帰ろう。' (105.30-106.50) is emotionally too punchy/bright and sits ~3-4 dB too loud compared to Megumi's gentle '立てるか。' right before it and the tearful, exhausted expression on screen.",
+      "fix": "Lower Yuji's line by -3.5 dB, soften the hard attack on 'うん' with a 20 ms fade-in and light 3:1 compression (or pick a softer tearful take), and trim/shift to 105.38-106.38 so it breathes cleanly after Megumi (105.32) and clears the 106.50 cut.",
+      "severity": 2
+    },
+    {
+      "t": 96.0,
+      "what": "Yuji's 'これで、終わりだ！' (96.00-97.09) crosses the 97.0 picture cut by 0.09s and overlaps the start of Sukuna's '来い、小僧！' (97.00-98.06), while Yuji's mouth stays nearly clenched in the 96.46 close-up.",
+      "fix": "Tighten the internal pause after 'これで、' by 0.18s (or time-compress ~8%) so the line finishes cleanly by 96.90 (0.10s before the 97.0 cut), and nudge Sukuna's start +0.05s to 97.05-98.00 so it clears Yuji's charge roar at 97.95.",
+      "severity": 2
+    },
+    {
+      "t": 102.0,
+      "what": "Snow footsteps, knee-drop, and uniform cloth-grip foley are missing across the snowy ruin and reunion (Yuji kneeling at ~100.2, Megumi and Nobara walking up at 102.0-102.8, gripping his sleeves/shoulders to lift him at 103.0-105.4).",
+      "fix": "Add a heavy snow knee-drop crunch at 100.20-100.50 (-16 dBFS), crisp snow footsteps at 102.00-102.80 (-18 dBFS), and heavy uniform fabric-grab/lift rustles at 103.10-105.20 (-20 dBFS).",
+      "severity": 2
+    },
+    {
+      "t": 90.0,
+      "what": "Opening battle foley is buried or missing: Yuji's sprinting footsteps across the wet burning street (90.0-90.8), the weight of Sukuna's forearm kick block (~91.3), and both fighters' wet-surface landing/skid into stances (92.3-92.7).",
+      "fix": "Add wet-pavement sprinting footsteps at 90.00-90.80 (-14 dBFS), reinforce the kick block at 91.30 with a sharper forearm/guard impact (+3 dB), and add wet landing skid + cloth-snap foley at 92.30-92.70 (-12 dBFS).",
+      "severity": 2
+    },
+    {
+      "t": 115.5,
+      "what": "Yuji's final line '……また明日……' (113.80-115.52) trails across the 115.5 picture cut into the sumi-e title card and collides slightly with the opening ink brush stroke SFX.",
+      "fix": "Shift Yuji's line earlier by 0.30s to 113.50-115.22 so it finishes with a 0.28s peaceful breath before the 115.5 cut and brush strokes begin.",
+      "severity": 2
+    },
+    {
+      "t": 99.0,
+      "what": "Battle rock track stops abruptly and dryly at 99.0, and the Black Flash punch clash at 98.3-98.9 lacks a razor-sharp electric whip-crack and sub-drop to bridge cleanly into the snowy silence.",
+      "fix": "Layer a sharp high-voltage crack transient at 98.40 (+3 dB) with a 50 Hz sub-drop peaking at 98.95, and let a 0.40s filtered shockwave/reverb tail decay from 99.00-99.40 (-12 dB fade) into the cold wind.",
+      "severity": 2
+    },
+    {
+      "t": 99.4,
+      "what": "Sukuna's '……つまらん。' (99.35-100.47) remains completely dry and close-mic'd right up to 100.47 even though his body has already disintegrated into black ash by 100.46.",
+      "fix": "Shift the line 0.15s earlier to 99.20-100.32 and automate a -4 dB level fade plus +15% dark hall reverb send across the final syllable (99.90-100.35) so his voice dissolves with the ash.",
+      "severity": 1
+    },
+    {
+      "t": 110.5,
+      "what": "Close-up cheek cup and kiss (110.4-111.6) and the spring cherry-blossom sequence (106.5-115.5) lack subtle organic ambience and foley, and the 105.8-106.5 white flash wash lacks a transition shimmer; Gojo's 106.85 line also peaks slightly bright while 111.75 sits slightly low.",
+      "fix": "Add an airy white-flash swell at 105.80-106.55 (-18 dBFS), soft spring breeze/sakura ambience across 106.5-115.5 (-27 dBFS), a very subtle cheek-touch/kiss breath at 110.90-111.40 (-24 dBFS), trim Gojo 106.85 by -2.0 dB, and lift Gojo 111.75 by +1.5 dB while ducking the music box -1.5 dB during 111.7-112.4.",
+      "severity": 1
+    }
+  ]
+}

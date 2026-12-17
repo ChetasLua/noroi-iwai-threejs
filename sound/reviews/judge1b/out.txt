@@ -1,0 +1,88 @@
+{
+  "score_music": 7,
+  "score_effects": 5,
+  "score_dialogue": 6,
+  "score_voice_consistency": 9,
+  "score_mix": 6,
+  "good": [
+    "Voice consistency across all five cast members (Sukuna, Yuji, Nobara, Gojo, Nanami) closely matches their ref_*.wav recordings across all 13 lines.",
+    "Music mood shifts land accurately on the 6.0, 18.0, 21.0, and 24.0 picture cuts and match each scene's emotional pivot well (dark opening, sunny school pop, noir rainy Nanami, warm sunset bridge, ominous Shibuya).",
+    "Opening battle/tension bed (0.0-6.0) stays restrained enough for Sukuna's chuckle (3.22-4.27) and the punchy ink-brush title splatter (4.5-5.8) to read clearly.",
+    "Yuji's cheek slap around 13.25s is crisp, well-synced, and cuts off Sukuna's cheek-mouth line with strong comedic timing.",
+    "Gojo's 'また明日。' (23.00-23.68) leaves a clean 0.32s breath before the dramatic 24.00 cut to Shibuya."
+  ],
+  "fixes": [
+    {
+      "t": 28.9,
+      "what": "Sukuna's line '代われ、小僧。' (28.90-30.23) overlaps Yuji's tail (27.60-29.03) by 0.13s, crosses the 30.00 cut, and is brutally truncated mid-word ('小—') at 30.00; it is also completely dry despite being an internal voice over Yuji's eye close-up.",
+      "fix": "Tighten/shift Yuji's line to 27.48-28.60s (ending 0.30s earlier), move Sukuna's line to 28.65-29.90s (time-compress ~4% if needed to finish 0.10s before 30.00s), and add internal-headspace reverb (18% wet, 1.2s decay) with +1.5 dB at 2.5 kHz.",
+      "severity": 3
+    },
+    {
+      "t": 16.9,
+      "what": "Gojo's line '下がってて。' (16.10-17.03) crosses the 16.90 reality-shatter cut by 0.13s, causing the final syllable '-te' to collide with and get buried under the loud glass shatter.",
+      "fix": "Shift Gojo's line earlier by 0.35s to 15.75-16.68s so it plays cleanly over the blindfold reveal and ends 0.22s before the 16.90s shatter impact.",
+      "severity": 3
+    },
+    {
+      "t": 11.95,
+      "what": "Yuji's line (10.34-12.01) crosses the 12.00 cut while Sukuna's cheek-mouth line (11.95-13.30) starts 0.05s early on the trio wide shot, causing both cut-crossing violations and a 0.06s vocal collision; Sukuna's cheek mouth also manifests with no foley.",
+      "fix": "Pull Yuji's line earlier by 0.20s to 10.14-11.81s, delay Sukuna's line by 0.15s to 12.10-13.28s (preserving the comedic cheek-slap cutoff at ~13.28s), and add a wet fleshy mouth-manifestation pop at 12.02-12.20s at -12 dB.",
+      "severity": 3
+    },
+    {
+      "t": 19.6,
+      "what": "Nanami's line '残業ですね。' (19.60-21.04) crosses the 21.00 cut into the golden sunset bridge shot by 0.04s, and his deep baritone sits ~2-3 dB recessed against the rain and low-mid piano bed.",
+      "fix": "Shift Nanami's line earlier by 0.20s to 19.40-20.84s (ending 0.16s before 21.00s), boost vocal clarity +2.5 dB at 2-4 kHz, and dip the piano/rain bus by -2.5 dB between 180-350 Hz during 19.40-20.85s.",
+      "severity": 3
+    },
+    {
+      "t": 16.9,
+      "what": "The reality-shatter SFX (16.90-18.00) sounds harsh and thin like a brittle window pane (peaking in 3-8 kHz) without dimensional sub-bass weight or cosmic vortex ambience to match the starry vortex, and cuts off abruptly at 18.00.",
+      "fix": "Attenuate harsh 4-7 kHz glass frequencies by -3.5 dB, layer a sub-bass dimensional impact (-6 dB peak at 45-80 Hz) at 16.90s plus a swirling cosmic vortex bed (-14 dB) across 16.90-17.95s, and add a 0.12s tail crossfading into 18.00s.",
+      "severity": 2
+    },
+    {
+      "t": 15.0,
+      "what": "The upbeat school-walk music stays at full energy for ~0.8s into Gojo's solo blindfold reveal (15.00-15.80) before fading out late, and the ensuing quiet (15.80-16.90) exposes missing foley for lifting the blindfold and the glowing cyan Six Eye.",
+      "fix": "Begin fading the upbeat music immediately on the 15.00s cut (-18 dB by 15.65s, silent by 15.85s), add fabric-slide foley at 15.55-16.10s (-16 dB), and layer a shimmering Six Eye crystalline hum rising from -18 dB to -10 dB across 16.05-16.88s.",
+      "severity": 2
+    },
+    {
+      "t": 19.0,
+      "what": "On the extreme macro close-up of Nanami's wristwatch hitting 6:00 (18.80-19.90), watch ticking is far too faint/indistinct beneath the rain and music, and his arm raise (18.10-18.80) lacks suit-cuff foley.",
+      "fix": "Add crisp mechanical watch ticks synced to the red second hand at 18.90s and 19.45s (-10 dB, +3 dB at 4-6 kHz) with a firmer 6:00 tick at 19.55s (-8 dB), plus subtle wool suit-cuff rustle at 18.20-18.70s (-18 dB).",
+      "severity": 2
+    },
+    {
+      "t": 9.0,
+      "what": "Megumi, Yuji, and Nobara walk briskly along a paved school road (9.00-12.00) with essentially no audible footsteps, making their movement feel detached from the ground.",
+      "fix": "Add multi-character sneaker and school-shoe footsteps on asphalt synced to their stride across 9.05-11.95s at -15 dB relative to dialogue, high-passed at 120 Hz so they cut cleanly under the music.",
+      "severity": 2
+    },
+    {
+      "t": 6.45,
+      "what": "Yuji's off-screen shout '先生ー！ 起きてー！' (6.45-8.93) is mixed completely dry, close-mic'd, and ~3 dB louder than surrounding lines, breaking off-screen distance perspective; butterfly/grass micro-foley is also absent during 7.00-8.60.",
+      "fix": "Reduce Yuji's shout by -3.0 dB, apply slight outdoor distance EQ (-2 dB shelf above 8 kHz) and 12% wet outdoor ambience reverb, pull timing slightly earlier to 6.35-8.83s (0.17s pad before 9.00s), and add subtle grass breeze/flutter at 7.00-8.60s (-22 dB).",
+      "severity": 2
+    },
+    {
+      "t": 13.5,
+      "what": "Nobara's 'うわ、キモッ！' (13.50-14.40) hits dead on the 13.50 cut frame with zero pre-roll, overlaps Yuji's 'わりぃ！' (14.28-15.00) by 0.12s, and Yuji's line runs flush into the 15.00 cut.",
+      "fix": "Delay Nobara's entry by 0.08s to 13.58-14.32s (trimming tail by 0.16s), place Yuji's 'わりぃ！' at 14.36-14.90s for clean 0.04s separation and 0.10s pad before 15.00s, and add a light sleeve/fist motion rustle at 13.60s (-18 dB).",
+      "severity": 2
+    },
+    {
+      "t": 27.45,
+      "what": "The cut from aerial Shibuya Crossing (24.00-27.45) to street-level Yuji surrounded by floating cursed eyes (27.45-30.00) keeps a static rain perspective, and the floating cursed eyes and Yuji's sudden eye-widen (29.35) have no dedicated foley.",
+      "fix": "Shift rain perspective at 27.45s by adding closer pavement-splash detail (+3 dB above 3 kHz), add subtle stereo-panned eerie cursed-eye whisper/flutter SFX across 27.50-29.30s (-16 dB), and place a quiet sharp breath gasp + sub-pulse at 29.35s (-12 dB).",
+      "severity": 2
+    },
+    {
+      "t": 24.75,
+      "what": "Nanami's voiceover '渋谷に、帳が降りました。' (24.75-26.68) suffers mild low-mid muddiness against the heavy Shibuya rain and dark bass drone; additionally, the sunset bridge shot (21.00-24.00) lacks distant commuter train/wind ambience while Yuji's wide back-shot line (21.10-22.91) sounds too close.",
+      "fix": "Notch -3.0 dB at 160-300 Hz on the Shibuya music/rain bus during 24.75-26.70s and boost Nanami +1.5 dB at 2.5 kHz; on 21.00-24.00s, lower Yuji by -2.0 dB with 10% outdoor reverb and layer distant commuter train rumble (-19 dB) and evening breeze (-22 dB).",
+      "severity": 1
+    }
+  ]
+}
